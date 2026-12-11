@@ -10,7 +10,7 @@ ROOT=Path(__file__).resolve().parents[1]
 def audit():
     m=json.loads((ROOT/'sources/manifest.json').read_text())
     raw=(ROOT/'data.js').read_text();data=json.loads(raw[raw.index('{'):raw.rindex('}')+1])
-    with fitz.open(ROOT/m['sources'][m['parseSource']]['file']) as doc:
+    with fitz.open(ROOT/m.get('octoberLayoutFile',m['sources'][m['parseSource']]['file'])) as doc:
         words=doc[0].get_text('words')
     central=next(r for r in data['routes'] if r['id']=='central'); count=0
     for d in central['directions']:

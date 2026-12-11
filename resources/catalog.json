@@ -15,11 +15,11 @@
             "en": "Tanegashima Yakushima Kotsu timetable (Japanese)"
           },
           "sourceRef": "bus:taneyaku",
-          "url": "https://yakukan.jp/wp-content/uploads/2026/09/2b161555d2a768da24648735b71d8390.pdf",
+          "url": "https://yakukan.jp/wp-content/uploads/2026/12/d381d2cbe33dac07f2581c9ced111da9.pdf",
           "note": {
-            "ja": "改定 2026-10-01 · 確認 2026-11-24",
-            "zh": "改订 2026-10-01 · 核查 2026-11-24",
-            "en": "Revised 2026-10-01 · Checked 2026-11-24"
+            "ja": "改定 2026-12-01 · 確認 2026-12-11",
+            "zh": "改订 2026-12-01 · 核查 2026-12-11",
+            "en": "Revised 2026-12-01 · Checked 2026-12-11"
           }
         },
         {
@@ -29,11 +29,11 @@
             "en": "Tanegashima Yakushima Kotsu timetable (English)"
           },
           "sourceRef": "bus:taneyakuEn",
-          "url": "https://yakukan.jp/wp-content/uploads/2026/09/3791b74916c1e22726378f29c90f1568.pdf",
+          "url": "https://yakukan.jp/wp-content/uploads/2026/12/yakushimakotsu-timetable-20261201-en.pdf",
           "note": {
-            "ja": "改定 2026-10-01 · 確認 2026-11-24",
-            "zh": "改订 2026-10-01 · 核查 2026-11-24",
-            "en": "Revised 2026-10-01 · Checked 2026-11-24"
+            "ja": "改定 2026-12-01 · 確認 2026-12-11",
+            "zh": "改订 2026-12-01 · 核查 2026-12-11",
+            "en": "Revised 2026-12-01 · Checked 2026-12-11"
           }
         },
         {
@@ -43,11 +43,11 @@
             "en": "Matsubanda Kotsu timetable"
           },
           "sourceRef": "bus:matsubanda",
-          "url": "https://yakukan.jp/wp-content/uploads/2026/03/matsubanda-timetable-20260301.pdf",
+          "url": "https://yakukan.jp/wp-content/uploads/2026/12/matsubanda-timetable-20261201.pdf",
           "note": {
-            "ja": "改定 2026-03-01 · 確認 2026-11-24",
-            "zh": "改订 2026-03-01 · 核查 2026-11-24",
-            "en": "Revised 2026-03-01 · Checked 2026-11-24"
+            "ja": "改定 2026-12-01 · 確認 2026-12-11",
+            "zh": "改订 2026-12-01 · 核查 2026-12-11",
+            "en": "Revised 2026-12-01 · Checked 2026-12-11"
           }
         }
       ]
@@ -176,20 +176,11 @@
       },
       "items": [
         {
-          "url": "https://yakukan.jp/topics/19545.html",
-          "label": {
-            "ja": "10/16〜28は橋梁点検による一部町道の通行止めがあります",
-            "zh": "10月16–28日部分町道因桥梁检查封闭，涉及千寻瀑布方向；具体日期、路段和绕行以官方公告为准",
-            "en": "Some town roads close for bridge inspections Oct 16–28, including access toward Senpiro Falls"
-          },
-          "rel": "noopener"
-        },
-        {
           "url": "https://y-rekumori.com/",
           "label": {
-            "zh": "白谷已恢复部分开放，飞流桥、飞流步道及第二停车场入口至⑫的部分路段仍封闭",
-            "en": "Shiratani has partially reopened",
-            "ja": "白谷雲水峡は一部開園しています"
+            "ja": "白谷雲水峡は一部開園",
+            "zh": "白谷已部分开放",
+            "en": "Shiratani has partially reopened"
           },
           "rel": "noopener"
         },

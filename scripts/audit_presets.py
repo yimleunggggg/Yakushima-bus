@@ -13,7 +13,9 @@ import json
 import re
 import subprocess
 import sys
+from datetime import datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -166,9 +168,15 @@ def main() -> int:
     ap.add_argument("--json", action="store_true")
     args = ap.parse_args()
 
-    from parse_pdf import PDF as pdf_path
+    from parse_pdf import PDF as pdf_path, MANIFEST
     words = load_pdf_words(pdf_path)
-    west_trips = parse_side_x(words, "west")
+    if MANIFEST.get("layout") == "2026-10-01":
+        from lib.timetable_october import parse_october
+        month = datetime.now(ZoneInfo("Asia/Tokyo")).month
+        west_trips = [trip for trip in parse_october(words, "west")
+                      if trip.get("season") != "3-11" or 3 <= month <= 11]
+    else:
+        west_trips = parse_side_x(words, "west")
     report = audit(load_data(), west_trips)
 
     if args.json:

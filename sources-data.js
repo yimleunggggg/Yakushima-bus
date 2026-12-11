@@ -20,11 +20,11 @@ window.SOURCES_DATA = {
             "en": "Tanegashima Yakushima Kotsu timetable (Japanese)"
           },
           "sourceRef": "bus:taneyaku",
-          "url": "https://yakukan.jp/wp-content/uploads/2026/09/2b161555d2a768da24648735b71d8390.pdf",
+          "url": "https://yakukan.jp/wp-content/uploads/2026/12/d381d2cbe33dac07f2581c9ced111da9.pdf",
           "note": {
-            "ja": "改定 2026-10-01 · 確認 2026-11-24",
-            "zh": "改订 2026-10-01 · 核查 2026-11-24",
-            "en": "Revised 2026-10-01 · Checked 2026-11-24"
+            "ja": "改定 2026-12-01 · 確認 2026-12-11",
+            "zh": "改订 2026-12-01 · 核查 2026-12-11",
+            "en": "Revised 2026-12-01 · Checked 2026-12-11"
           }
         },
         {
@@ -34,11 +34,11 @@ window.SOURCES_DATA = {
             "en": "Tanegashima Yakushima Kotsu timetable (English)"
           },
           "sourceRef": "bus:taneyakuEn",
-          "url": "https://yakukan.jp/wp-content/uploads/2026/09/3791b74916c1e22726378f29c90f1568.pdf",
+          "url": "https://yakukan.jp/wp-content/uploads/2026/12/yakushimakotsu-timetable-20261201-en.pdf",
           "note": {
-            "ja": "改定 2026-10-01 · 確認 2026-11-24",
-            "zh": "改订 2026-10-01 · 核查 2026-11-24",
-            "en": "Revised 2026-10-01 · Checked 2026-11-24"
+            "ja": "改定 2026-12-01 · 確認 2026-12-11",
+            "zh": "改订 2026-12-01 · 核查 2026-12-11",
+            "en": "Revised 2026-12-01 · Checked 2026-12-11"
           }
         },
         {
@@ -48,11 +48,11 @@ window.SOURCES_DATA = {
             "en": "Matsubanda Kotsu timetable"
           },
           "sourceRef": "bus:matsubanda",
-          "url": "https://yakukan.jp/wp-content/uploads/2026/03/matsubanda-timetable-20260301.pdf",
+          "url": "https://yakukan.jp/wp-content/uploads/2026/12/matsubanda-timetable-20261201.pdf",
           "note": {
-            "ja": "改定 2026-03-01 · 確認 2026-11-24",
-            "zh": "改订 2026-03-01 · 核查 2026-11-24",
-            "en": "Revised 2026-03-01 · Checked 2026-11-24"
+            "ja": "改定 2026-12-01 · 確認 2026-12-11",
+            "zh": "改订 2026-12-01 · 核查 2026-12-11",
+            "en": "Revised 2026-12-01 · Checked 2026-12-11"
           }
         }
       ]
@@ -268,9 +268,9 @@ window.SOURCES_DATA = {
           "sourceRef": "bus:serviceStatus",
           "url": "https://yakushima.co.jp/route_bus/",
           "note": {
-            "ja": "確認 2026-11-03",
-            "zh": "核查 2026-11-03",
-            "en": "Checked 2026-11-03"
+            "ja": "確認 2026-12-11",
+            "zh": "核查 2026-12-11",
+            "en": "Checked 2026-12-11"
           }
         },
         {
@@ -308,9 +308,9 @@ window.SOURCES_DATA = {
           "sourceRef": "bus:notice",
           "url": "https://yakukan.jp/on-island.html",
           "note": {
-            "ja": "確認 2026-11-24",
-            "zh": "核查 2026-11-24",
-            "en": "Checked 2026-11-24"
+            "ja": "確認 2026-12-11",
+            "zh": "核查 2026-12-11",
+            "en": "Checked 2026-12-11"
           }
         },
         {

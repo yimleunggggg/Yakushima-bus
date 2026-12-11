@@ -1,35 +1,35 @@
 {
-  "revision": "2026-10-01",
-  "validFrom": "2026-10-01",
-  "validTo": "2026-11-30",
-  "updatedAt": "2026-10-24",
+  "revision": "2026-12-01",
+  "validFrom": "2026-12-01",
+  "validTo": "2027-01-05",
+  "updatedAt": "2026-12-11",
   "sources": {
     "taneyaku": {
-      "url": "https://yakukan.jp/wp-content/uploads/2026/09/2b161555d2a768da24648735b71d8390.pdf",
-      "file": "assets/pdf/taneyaku-20261001.pdf",
+      "url": "https://yakukan.jp/wp-content/uploads/2026/12/d381d2cbe33dac07f2581c9ced111da9.pdf",
+      "file": "assets/pdf/taneyaku-20261201.pdf",
       "role": "timetable",
       "operator": "taneyaku",
-      "sha256": "f23cb07ff2b19e9e8e03577cb2383ed7a9965b1d23c4084d0642a31a24967a62",
-      "revision": "2026-10-01",
-      "checkedAt": "2026-11-24"
+      "sha256": "5011fea87abe44f9b916fba7936a2584e82ea617a1a3184027951a7f69beb433",
+      "revision": "2026-12-01",
+      "checkedAt": "2026-12-11"
     },
     "taneyakuEn": {
-      "url": "https://yakukan.jp/wp-content/uploads/2026/09/3791b74916c1e22726378f29c90f1568.pdf",
-      "file": "assets/pdf/taneyaku-en-20261001.pdf",
+      "url": "https://yakukan.jp/wp-content/uploads/2026/12/yakushimakotsu-timetable-20261201-en.pdf",
+      "file": "assets/pdf/taneyaku-en-20261201.pdf",
       "role": "timetable-i18n",
       "operator": "taneyaku",
-      "sha256": "0c8dbc4a9fb138debd68fdfaf8b91d16f69aa43c2155f85eef75e05f2a5e5f77",
-      "revision": "2026-10-01",
-      "checkedAt": "2026-11-24"
+      "sha256": "ef527cb098c91830bcd84adfcccd953909d4088aee415f9a5717c61c9113f407",
+      "revision": "2026-12-01",
+      "checkedAt": "2026-12-11"
     },
     "matsubanda": {
-      "url": "https://yakukan.jp/wp-content/uploads/2026/03/matsubanda-timetable-20260301.pdf",
-      "file": "assets/pdf/matsubanda-20260301.pdf",
+      "url": "https://yakukan.jp/wp-content/uploads/2026/12/matsubanda-timetable-20261201.pdf",
+      "file": "assets/pdf/matsubanda-20261201.pdf",
       "role": "timetable",
       "operator": "matsubanda",
-      "sha256": "0f11b9afeecbbe9dd24185b72d44b914873ed2fe9df16aebad29c3427b08be40",
-      "revision": "2026-03-01",
-      "checkedAt": "2026-11-24"
+      "sha256": "04fcc78546119e6636c92199b764b5727ff856ec891f16532c79bd1e95d06383",
+      "revision": "2026-12-01",
+      "checkedAt": "2026-12-11"
     },
     "fare": {
       "url": "https://yakukan.jp/wp-content/uploads/2024/12/yakushimabus-map-unchin.pdf",
@@ -50,12 +50,12 @@
     "notice": {
       "url": "https://yakukan.jp/on-island.html",
       "role": "index",
-      "checkedAt": "2026-11-24"
+      "checkedAt": "2026-12-11"
     },
     "serviceStatus": {
       "url": "https://yakushima.co.jp/route_bus/",
       "role": "status",
-      "checkedAt": "2026-11-03"
+      "checkedAt": "2026-12-11"
     },
     "arakawaX": {
       "url": "https://x.com/yakusansharyou",
@@ -64,6 +64,15 @@
     "pass": {
       "url": "https://yakushima.co.jp/yuttari/",
       "role": "pass"
+    },
+    "matsubandaEn": {
+      "url": "https://yakukan.jp/wp-content/uploads/2026/12/matsubanda-timetable-20261201-en.pdf",
+      "file": "assets/pdf/matsubanda-en-20261201.pdf",
+      "role": "timetable-i18n",
+      "operator": "matsubanda",
+      "sha256": "417a4aaa05aa01fb33976c59792d44e95eeaf5eb86e7526b061c2222192b9cb0",
+      "revision": "2026-12-01",
+      "checkedAt": "2026-12-11"
     }
   },
   "outputs": {
@@ -71,9 +80,11 @@
     "map": "map-data.js"
   },
   "overridesDir": "sources/overrides",
-  "checkedAt": "2026-11-24",
-  "reviewAfter": "2026-11-30",
+  "checkedAt": "2026-12-11",
+  "reviewAfter": "2026-12-24",
   "parseSource": "taneyakuEn",
   "layout": "2026-10-01",
-  "validityNote": "Official PDF states 2026-10-01 onward. 2026-11-30 is our conservative verified display horizon before winter operations, not an official expiry date."
+  "validityNote": "The December Taneyaku PDFs retain the active central runs and mark seasonal columns inactive. The shared verified window ends January 5, the end date of the published Matsubanda timetable.",
+  "octoberLayoutFile": "assets/pdf/taneyaku-en-20261001.pdf",
+  "octoberLayoutSha256": "0c8dbc4a9fb138debd68fdfaf8b91d16f69aa43c2155f85eef75e05f2a5e5f77"
 }

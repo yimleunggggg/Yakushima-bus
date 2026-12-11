@@ -8,7 +8,7 @@ function runtime(){
  vm.createContext(c);
  for(const f of ['transport-data.js','transport-status.js','data.js','map-data.js','meta-data.js','app-core.js','access-data.js','access-schedule.js','pdf-viewer.js','trekking-data.js','without-car-data.js'])vm.runInContext(fs.readFileSync(path.join(__dirname,'..',f),'utf8'),c);
  vm.runInContext('this.core=AppCore;this.bus=BUS_DATA;this.access=ACCESS_DATA;this.schedule=AccessSchedule',c);
- c.core.japanParts=()=>({iso:'2026-10-09',weekday:5});
+ c.core.japanParts=()=>({iso:'2026-12-11',weekday:5});
  return c;
 }
 test('suspension does not silently reopen when a review is overdue',()=>{
@@ -22,7 +22,7 @@ test('suspension does not silently reopen when a review is overdue',()=>{
 test('unknown or expired bus validity fails closed in both search and stop departures',()=>{
  const {core,window:w}=runtime();
  assert.ok(core.findTrips('miyanoura_port','airport','sunday_holiday').length>0);
- core.japanParts=()=>({iso:'2026-12-01',weekday:2});
+ core.japanParts=()=>({iso:'2027-01-06',weekday:3});
  assert.equal(core.findTrips('miyanoura_port','airport','weekday').length,0);
  assert.equal(core.getStopDepartures('airport','weekday').length,0);
  delete w.TRANSPORT_DATA;
@@ -34,7 +34,9 @@ test('ferry cancellations and new fares follow travel date across month boundari
  for(const date of ['2026-10-09','2026-10-11','2026-12-27']) assert.equal(schedule.sections(access,date).find(s=>s.id==='ferry').rows.length,2);
  assert.equal(schedule.sections(access,'2026-09-30').find(s=>s.id==='ferry_fare').rows.length,0);
  assert.equal(schedule.sections(access,'2026-10-01').find(s=>s.id==='ferry_fare').rows[0].adult,'¥7,000');
- assert.equal(schedule.ferry(access,'2027-02-01').period,null);
+ assert.equal(schedule.ferry(access,'2027-02-28').suspended,false);
+ assert.ok(schedule.ferry(access,'2027-02-28').period);
+ assert.equal(schedule.ferry(access,'2027-03-01').period,null);
 });
 test('weekend service preserves daily columns, with only school-day columns excluded',()=>{
  const {bus}=runtime();
@@ -66,7 +68,7 @@ test('both in-page PDF languages resolve to new mirrors and content-addressed pr
  const {window:w,bus}=runtime();
  for(const key of ['taneyaku','taneyakuEn']){
   const url=bus.meta.sources[key],asset=w.TRANSPORT_DATA.pdfAssets[url];
-  assert.match(asset.mirror,/20261001\.pdf$/);
+  assert.match(asset.mirror,/20261201\.pdf$/);
   assert.ok(w.pdfPreviewPages(url).length>0);
   assert.ok(w.pdfPreviewPages(url).every(p=>p.includes(asset.sha256.slice(0,8))&&!p.includes('20260301')));
  }
@@ -97,7 +99,6 @@ test('without-car route table stores pairs only and shares timetable and fare so
 
 test('October reopening restores Taneyaku without reopening Matsubanda Shiratani',()=>{
  const {core,window:w}=runtime();
- core.japanParts=()=>({iso:'2026-10-24',weekday:6});
  assert.ok(core.findTrips('shiratani','miyanoura_port','saturday').length>0);
  assert.equal(w.TransportStatus.blocked({id:'matsubanda_shiratani',operator:'matsubanda'},'2026-10-24'),true);
  assert.equal(w.TransportStatus.forStop('shiratani','2026-10-24').some(a=>a.status==='suspended'),false);

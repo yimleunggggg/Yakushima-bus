@@ -6,7 +6,7 @@
 
 - [Yakushima Bus Timetable 2026: Next Bus & Fares | YakuBus](https://yakushimabus.com/): Find your next Yakushima bus, timetables, routes and fares with YakuBus. Plan port, airport and trailhead connections, explore the island map, and find ferry booking links and travel guides. Independent free tool based on official sources.
 - [Yakushima Bus Fares 2026: Route Map & Day Passes | YakuBus](https://yakushimabus.com/fare/): View official Yakushima bus route maps and fare PDFs. Select stops for adult one-way fare estimates, day pass information and suspended-route notices. Fare-table revisions are separate from timetable revisions.
-- [Yakushima Ferry Tickets | Kagoshima Jetfoil Booking & Offers](https://yakushimabus.com/ferry/): Book Kagoshima–Yakushima Toppy/Rocket tickets on Klook, check offer terms or use HIS. Independent guide to official timetable and fare references, Miyanoura/Anbo ports and bus connections. Confirm same-day sailings with the operator.
+- [Kagoshima to Yakushima Ferry & Jetfoil: Timetable, Fares and Booking](https://yakushimabus.com/ferry/): Compare Kagoshima–Yakushima jetfoil and ferry timetables, fares and booking options. Check your Miyanoura or Anbo port and verify sailings with the operator.
 - [Yakushima Island Map: Attractions, Hot Springs & Bus Stops | YakuBus](https://yakushimabus.com/map/): Explore Yakushima hot springs, beaches, historic sites, supermarkets, pharmacies, ATMs and bus stops. Read place descriptions, open navigation and follow links to bus timetables. Check road notices for mountain destinations.
 - [Yakushima Tours: Guided Hikes, Snorkeling & Day Trips | YakuBus](https://yakushimabus.com/trekking/): Also explore sea turtle snorkeling and guided forest walks. Compare Viator and Klook Yakushima tours, forest walks, Tachudake treks, stays and Kagoshima day trips. See tour reviews separately from Tripadvisor operator reviews, with official road notices and bus connections.
 - [Yakushima without a car: plan two nights and three days | YakuBus](https://yakushimabus.com/without-car/): Plan two nights on Yakushima without a car. Check port-to-airport buses, the return from Shiratani Unsuikyo and the transfer for Arakawa Trailhead.
@@ -19,15 +19,15 @@
 
 ## Data scope and dates
 
-Timetable revision: 2026-10-01; fare revision: 2024-03-01; checked 2026-11-24; review due 2026-11-30. Recheck official information before travel.
+Timetable revision: 2026-12-01; fare revision: 2024-03-01; checked 2026-12-11; review due 2026-12-24. Recheck official information before travel.
 All times use Japan Standard Time (JST, UTC+9). Choose the actual travel day and check each conditional service note.
 The internal display horizon is a conservative review policy, not an official PDF expiry date.
 The bus homepage / is Japanese; use /?lang=zh or /?lang=en for Chinese or English. The legacy /?lang=ja URL resolves to /. Other pages retain their ?lang=ja, ?lang=zh and ?lang=en URLs.
 
 ## Official sources
 
-- [taneyaku](https://yakukan.jp/wp-content/uploads/2026/09/2b161555d2a768da24648735b71d8390.pdf) — revision 2026-10-01
-- [taneyakuEn](https://yakukan.jp/wp-content/uploads/2026/09/3791b74916c1e22726378f29c90f1568.pdf) — revision 2026-10-01
+- [taneyaku](https://yakukan.jp/wp-content/uploads/2026/12/d381d2cbe33dac07f2581c9ced111da9.pdf) — revision 2026-12-01
+- [taneyakuEn](https://yakukan.jp/wp-content/uploads/2026/12/yakushimakotsu-timetable-20261201-en.pdf) — revision 2026-12-01
 - [fare](https://yakukan.jp/wp-content/uploads/2024/12/yakushimabus-map-unchin.pdf) — revision 2024-03-01
 - [notice](https://yakukan.jp/on-island.html)
 - [TaneYaku Jetfoil (Toppy/Rocket)](https://www.tykousoku.jp/fare_time/)
@@ -38,9 +38,8 @@ The bus homepage / is Japanese; use /?lang=zh or /?lang=en for Chinese or Englis
 
 These are dated source records, not live confirmation. An overdue review does not establish that a suspended route has reopened.
 
-- Some town roads close for bridge inspections Oct 16–28, including access toward Senpiro Falls. Check the official notice for each location, date and detour. Checked 2026-10-26; review due 2026-11-02; notice scope 2026-10-09 to 2026-10-28. Source: https://yakukan.jp/topics/19545.html
-- Shiratani has partially reopened. Hiryu Bridge, Hiryu Walkway and the section from the second-parking entrance to point 12 remain closed. The forest office also reported a temporary high-water closure of the Bugyosugi course on November 24; check its daily notice before travel. Checked 2026-11-24; review due 2026-11-25; notice scope 2026-10-18 to until further notice. Source: https://y-rekumori.com/
-- Matsubanda’s Shiratani timetable still shows suspension. This is a different operator from the reopened Taneyaku service and does not mean every Matsubanda route is suspended. Checked 2026-11-24; review due 2026-11-25; notice scope 2026-10-24 to until further notice. Source: https://yakushima.co.jp/route_bus/
+- Shiratani has partially reopened. Hiryu Bridge, Hiryu Walkway and part of the trail from the second-parking entrance to point 12 remain closed. Check the daily notice for high-water restrictions. Checked 2026-12-11; review due 2026-12-18; notice scope 2026-10-18 to until further notice. Source: https://y-rekumori.com/
+- Matsubanda’s Shiratani timetable still shows suspension. This is a different operator from the reopened Taneyaku service and does not mean every Matsubanda route is suspended. Checked 2026-12-11; review due 2026-12-24; notice scope 2026-10-24 to until further notice. Source: https://yakushima.co.jp/route_bus/
 
 ## Optional
 

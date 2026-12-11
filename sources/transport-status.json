@@ -1,7 +1,7 @@
 {
   "revision": "2026-10-24",
-  "checkedAt": "2026-10-26",
-  "reviewAfter": "2026-11-02",
+  "checkedAt": "2026-12-11",
+  "reviewAfter": "2026-12-24",
   "datePolicy": "validFrom on open-ended notices is the first verified observation used here, not a claim about the original incident date. An overdue review never reopens a suspended route.",
   "alerts": [
     {
@@ -83,25 +83,24 @@
       ],
       "validFrom": "2026-10-18",
       "validTo": null,
-      "checkedAt": "2026-11-24",
-      "reviewAfter": "2026-11-25",
+      "checkedAt": "2026-12-11",
+      "reviewAfter": "2026-12-18",
       "sourceUrl": "https://y-rekumori.com/",
       "corroboratingUrl": "https://www.iwasaki-corp.com/kagoshima_kotsu/",
       "message": {
-        "zh": "白谷已恢复部分开放，飞流桥、飞流步道及第二停车场入口至⑫的部分路段仍封闭。园方11月24日另报奉行杉路线因涨水临时封闭；出发前请核对当日公告。",
-        "en": "Shiratani has partially reopened. Hiryu Bridge, Hiryu Walkway and the section from the second-parking entrance to point 12 remain closed. The forest office also reported a temporary high-water closure of the Bugyosugi course on November 24; check its daily notice before travel.",
-        "ja": "白谷雲水峡は一部開園しています。飛流橋・飛流歩道と第2駐車場先入口から⑫までの一部区間は通行止めです。11月24日は増水による奉行杉コースの一時通行止めも発表されています。出発前に当日の案内をご確認ください。"
+        "ja": "白谷雲水峡は一部開園。飛流橋・飛流歩道と第2駐車場先入口から⑫までの一部区間は通行止めです。増水時の通行規制は当日の公式案内をご確認ください。",
+        "zh": "白谷已部分开放。飞流桥、飞流步道及第二停车场入口至⑫的部分路段仍封闭。涨水时的通行限制以园方当日公告为准。",
+        "en": "Shiratani has partially reopened. Hiryu Bridge, Hiryu Walkway and part of the trail from the second-parking entrance to point 12 remain closed. Check the daily notice for high-water restrictions."
       },
       "courseMessage": {
-        "ja": "一部歩道は通行止め。11月24日は増水により奉行杉コースも一時通行止めと発表されています。出発前に管理者の当日案内を確認してください。",
-        "zh": "部分步道仍封闭；园方11月24日公告奉行杉路线因涨水临时封闭，出发前请核对当日公告。",
-        "en": "Some trail sections remain closed. The forest office reported a temporary high-water closure of Bugyosugi on November 24; check its daily notice before travel."
+        "ja": "一部歩道は通行止め。増水時は当日の公式案内をご確認ください。",
+        "zh": "部分步道仍封闭。涨水时请查看园方当天的通行公告。",
+        "en": "Some trail sections remain closed. Check the forest office’s daily notice for high-water restrictions."
       },
       "sourceUrls": [
         "https://yakukan.jp/topics/19316.html",
         "https://y-rekumori.com/",
-        "https://www.iwasaki-corp.com/kagoshima_kotsu/",
-        "https://y-rekumori.com/shiratani/49790/"
+        "https://www.iwasaki-corp.com/kagoshima_kotsu/"
       ]
     },
     {
@@ -112,8 +111,8 @@
       ],
       "validFrom": "2026-10-24",
       "validTo": null,
-      "checkedAt": "2026-11-24",
-      "reviewAfter": "2026-11-25",
+      "checkedAt": "2026-12-11",
+      "reviewAfter": "2026-12-24",
       "sourceUrl": "https://yakushima.co.jp/route_bus/",
       "message": {
         "ja": "まつばんだ交通の白谷雲水峡線は公式時刻欄で運休表示。種子島・屋久島交通の再開案内とは別会社です。まつばんだ全路線の運休を意味しません。",

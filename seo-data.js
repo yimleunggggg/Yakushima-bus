@@ -31,18 +31,18 @@ window.SEO_PAGES = {
     ]
   },
   "/ferry/": {
-    "modified": "2026-11-24",
+    "modified": "2026-12-10",
     "ja": [
-      "屋久島の船券予約｜鹿児島発の高速船・時刻・特典 | YakuBus",
-      "鹿児島〜屋久島のトッピー・ロケット船券をKlookで手軽に予約、特典条件を確認。HIS予約先、公式の時刻・運賃資料、宮之浦・安房の港とバス接続を案内する非公式ガイドです。当日の運航は船会社へご確認ください。"
+      "鹿児島〜屋久島のフェリー・高速船｜時刻・運賃・予約 | YakuBus",
+      "鹿児島〜屋久島の高速船トッピー・ロケットとフェリー屋久島2の時刻・運賃・予約先を比較。宮之浦・安房の発着港を確認し、当日の運航は船会社へ。"
     ],
     "zh": [
-      "屋久岛船票预订｜鹿儿岛高速船·时刻与优惠 | YakuBus",
-      "便捷预订鹿儿岛往返屋久岛Toppy／Rocket高速船票，查看Klook优惠条件与HIS预约入口。整理船公司官方时刻、票价资料及宫之浦／安房港公交接驳。本站为非官方指南，当日运行以船公司公告为准。"
+      "鹿儿岛往返屋久岛船票｜高速船与渡轮时刻、票价和预订 | YakuBus",
+      "比较鹿儿岛往返屋久岛的 Toppy／Rocket 高速船与屋久岛 2 号渡轮时刻、票价和预订方式。核对宫之浦或安房港，当日运行以船公司公告为准。"
     ],
     "en": [
-      "Yakushima Ferry Tickets | Kagoshima Jetfoil Booking & Offers",
-      "Book Kagoshima–Yakushima Toppy/Rocket tickets on Klook, check offer terms or use HIS. Independent guide to official timetable and fare references, Miyanoura/Anbo ports and bus connections. Confirm same-day sailings with the operator."
+      "Kagoshima to Yakushima Ferry & Jetfoil: Timetable, Fares and Booking",
+      "Compare Kagoshima–Yakushima jetfoil and ferry timetables, fares and booking options. Check your Miyanoura or Anbo port and verify sailings with the operator."
     ],
     "bookingFaq": {
       "ja": [
@@ -52,7 +52,7 @@ window.SEO_PAGES = {
         ],
         [
           "宮之浦と安房、どちらの港を選べばよいですか？",
-          "屋久島側の到着港・出発港は便やプランにより異なります。宿と島内バスへの接続を見て選び、往復の場合は両区間の港・日時をご確認ください。"
+          "屋久島側の到着港・出発港は便やプランにより異なります。宿と島内バスへの接続を見て選び、Klookで往復する場合は片道ずつ選び、バウチャーを印刷してください。"
         ],
         [
           "特典や新規利用者向けクーポンは使えますか？",
@@ -66,7 +66,7 @@ window.SEO_PAGES = {
         ],
         [
           "宫之浦港和安房港怎么选？",
-          "屋久岛的到达港、出发港随班次和套餐而异。结合住宿及岛内公交接驳选择；购买往返行程时，分别核对去程与返程的港口、日期和时间。"
+          "屋久岛的到达港、出发港随班次和套餐而异。结合住宿及岛内公交接驳选择；在 Klook 买往返票时，分别选择去程和返程，并打印凭证。"
         ],
         [
           "优惠或新人券一定能用吗？",
@@ -80,7 +80,7 @@ window.SEO_PAGES = {
         ],
         [
           "Should I choose Miyanoura or Anbo?",
-          "The Yakushima arrival and departure port varies by sailing and package. Choose for your accommodation and bus connections. For a return journey, check both ports, dates and times separately."
+          "The Yakushima arrival and departure port varies by sailing and package. Choose for your accommodation and bus connections. For a Klook return trip, select each leg separately and print your voucher."
         ],
         [
           "Are offers or new-user coupons guaranteed?",

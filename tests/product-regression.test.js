@@ -33,9 +33,9 @@ test('separate runs sharing an arrival time are not merged', () => {
 });
 test('Arakawa query has real museum to trailhead service', () => {
   const {core}=runtime();
-  core.routeAvailable=()=>true;
+  core.japanParts = () => ({iso:'2026-12-11',weekday:5});
   const trips=core.findTrips('yakusugi_museum','arakawa_trailhead','weekday');
-  assert.ok(trips.length>0);
+  assert.deepEqual(Array.from(trips,t=>[t.route.operator,t.dep,t.arr]),[['matsubanda','4:48','5:23']]);
   assert.ok(trips.every(t=>t.depStop==='yakusugi_museum' && t.arrStop==='arakawa_trailhead'));
 });
 test('travel date changes seasons at boundaries, never falls back after expiry', () => {
@@ -159,7 +159,9 @@ test('historical Shiratani suspension hides scheduled trips without hiding Araka
   const c = runtime();
   c.core.japanParts = () => ({iso:'2026-10-09',weekday:5});
   const { core, bus } = c;
-  assert.equal(c.window.TransportStatus.timetableAvailable(), true);
+  // Restore the historical validity window only in this historical fixture.
+  Object.assign(c.window.TRANSPORT_DATA.timetable,{validFrom:'2026-10-01',validTo:'2026-11-30'});
+  assert.equal(c.window.TransportStatus.timetableAvailable('2026-10-09'), true);
   assert.equal(c.window.TransportStatus.blocked(bus.routes.find(r=>r.id==='shiratani'),'2026-10-09'), true);
   assert.equal(core.findTrips('shiratani', 'miyanoura_port', 'weekday').length, 0);
   assert.ok(core.findTrips('yakusugi_museum', 'arakawa_trailhead', 'weekday').length > 0);

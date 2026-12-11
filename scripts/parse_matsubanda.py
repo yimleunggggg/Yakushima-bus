@@ -29,10 +29,13 @@ MATSUBANDA_OUTBOUND = {
     "anbo": "4:42",
     "makino": "4:43",
     "yakusugi_museum": "4:48",
+    "arakawa_trailhead": "5:23",
 }
 
 MATSUBANDA_INBOUND = {
-    "yakusugi_museum": "16:45",
+    "arakawa_trailhead": "16:30",
+    "arakawa_sancho": "16:43",
+    "yakusugi_museum": "17:05",
     "makino": "↓",
     "anbo": "↓",
     "anbo_port": "↓",
@@ -65,9 +68,9 @@ INBOUND_STOPS = list(MATSUBANDA_INBOUND.keys())
 
 def build_matsubanda_routes() -> list[dict]:
     season_note = {
-        "ja": "冬季（12/1–2/28）運行。ゆったり満喫券・IC不可。",
-        "zh": "冬季运行，无券/IC。",
-        "en": "Winter (Dec 1–Feb 28). No day pass or IC.",
+        "ja": "2026/12/1–2027/1/5運行。ゆったり満喫券・IC不可。",
+        "zh": "2026/12/1–2027/1/5 运行，不支持通票或 IC 卡。",
+        "en": "Runs Dec 1, 2026–Jan 5, 2027. No day pass or IC.",
     }
     delay_note = {
         "ja": "下山時間の都合により出発が遅れる場合あり",
@@ -75,9 +78,9 @@ def build_matsubanda_routes() -> list[dict]:
         "en": "Departure may be delayed due to descent schedule",
     }
     shiratani_suspended = {
-        "ja": "2026/3/1–11/30 運休（まつばんだ便）",
-        "zh": "2026/3/1–11/30 停运（松叶班次）",
-        "en": "Suspended Mar 1–Nov 30, 2026 (Matsubanda)",
+        "ja": "2026/12/1–2027/1/5 運休（まつばんだ便）",
+        "zh": "2026/12/1–2027/1/5 停运（松叶班次）",
+        "en": "Suspended Dec 1, 2026–Jan 5, 2027 (Matsubanda)",
     }
 
     return [
@@ -89,12 +92,13 @@ def build_matsubanda_routes() -> list[dict]:
             "directions": [
                 {
                     "id": "out",
-                    "label": {"ja": "自然館行（早朝）", "zh": "往自然馆（早班）", "en": "To museum (early)"},
+                    "label": {"ja": "荒川登山口行（早朝）", "zh": "往荒川登山口（早班）", "en": "To Arakawa Trailhead (early)"},
                     "stops": OUTBOUND_STOPS,
+                    "verifiedTimes": True,
                     "trips": [{
                         "days": ["weekday", "saturday", "sunday_holiday"],
                         "times": MATSUBANDA_OUTBOUND,
-                        "dest": "yakusugi_museum",
+                        "dest": "arakawa_trailhead",
                         "note": season_note,
                     }],
                 },
@@ -102,9 +106,11 @@ def build_matsubanda_routes() -> list[dict]:
                     "id": "in",
                     "label": {"ja": "宮之浦港行（夕方）", "zh": "往宫之浦港（傍晚）", "en": "To Miyanoura Port (evening)"},
                     "stops": INBOUND_STOPS,
+                    "verifiedTimes": True,
                     "trips": [{
                         "days": ["weekday", "saturday", "sunday_holiday"],
                         "times": MATSUBANDA_INBOUND,
+                        "boardOnlyAt": ["arakawa_trailhead", "arakawa_sancho", "yakusugi_museum"],
                         "dest": "miyanoura_port",
                         "note": delay_note,
                     }],

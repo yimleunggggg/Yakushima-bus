@@ -217,6 +217,8 @@ const AppCore = {
     const last = chain[chain.length - 1];
     if (!last || last.idx !== toIdx || lastM <= depM) return null;
     const seg = { dep, arr: last.time, fi: fromIdx, ti: toIdx, chain };
+    // Published point-to-point times can span long gaps between named stops.
+    if (dir.verifiedTimes === true) return lastM - depM <= this.ABS_SEGMENT_MAX ? seg : null;
     if (!this.isPlausibleSegment(dep, last.time, fromIdx, toIdx, { chain, terminalOnly: dir.stops.length === 2 })) return null;
     return seg;
   },

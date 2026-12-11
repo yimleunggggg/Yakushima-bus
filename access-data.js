@@ -903,9 +903,9 @@ const ACCESS_DATA = {
           "en": "Jetfoil (Toppy / Rocket)"
         },
         "body": {
-          "ja": "鹿児島〜屋久島（宮之浦・安房）の片道・往復券をオンラインで予約。港・便・往復の組合せを選び、印刷したバウチャーをご用意ください。特典の適用は決済画面でご確認ください。",
-          "zh": "在线预订鹿儿岛往返屋久岛（宫之浦／安房）的单程或往返船票。请核对港口、班次及去返程套餐，并打印凭证；优惠适用以结算页为准。",
-          "en": "Book one-way or return tickets between Kagoshima and Yakushima (Miyanoura or Anbo). Check your ports, sailings and return options, and print your voucher. Offer eligibility is shown at checkout."
+          "ja": "宮之浦・安房の発着港を確認。Klookで往復する場合は片道ずつ選び、バウチャーを印刷してください。",
+          "zh": "先确认宫之浦或安房港。在 Klook 买往返票时，去程和返程分开选，并提前打印凭证。",
+          "en": "Check your port: Miyanoura or Anbo. For a return trip on Klook, select each leg separately and print your voucher."
         },
         "ctaUrl": "https://hisvisitjapan.com/en-US/product/A-0609",
         "ctaLabel": {
@@ -974,9 +974,9 @@ const ACCESS_DATA = {
       },
       {
         "validFrom": "2026-12-01",
-        "validTo": "2027-01-31",
+        "validTo": "2027-02-28",
         "announcedAt": "2026-10-08",
-        "checkedAt": "2026-10-26",
+        "checkedAt": "2026-12-10",
         "sourceUrl": "https://ferryyakusima2.com/news/15420",
         "dates": [
           "2026-12-06",
@@ -988,7 +988,7 @@ const ACCESS_DATA = {
           "2027-01-17",
           "2027-01-24"
         ],
-        "sourceNote": "原文1月の列挙は「1日17日」と誤記。前後の列挙と日曜日表記に基づき2027-01-17に正規化。出航前に公式へ再確認。"
+        "sourceNote": "原文1月の列挙は「1日17日」と誤記。前後の列挙と日曜日表記に基づき2027-01-17に正規化。公式案内では2月の計画運休なし。出航前に公式へ再確認。"
       }
     ]
   },

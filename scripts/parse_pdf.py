@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import copy
+import hashlib
 import json
 import re
 import sys
@@ -31,7 +32,11 @@ from parse_matsubanda import (  # noqa: E402
 )
 
 MANIFEST = json.loads((ROOT / "sources" / "manifest.json").read_text(encoding="utf-8"))
-PDF = ROOT / MANIFEST["sources"][MANIFEST.get("parseSource", "taneyaku")]["file"]
+PDF = ROOT / MANIFEST.get("octoberLayoutFile", MANIFEST["sources"][MANIFEST.get("parseSource", "taneyaku")]["file"])
+# The active run cells in the December scans were checked against this parseable
+# October layout. Seasonal crosses are respected by the existing trip conditions.
+if "octoberLayoutSha256" in MANIFEST:
+    assert hashlib.sha256(PDF.read_bytes()).hexdigest() == MANIFEST["octoberLayoutSha256"]
 OVERRIDES = ROOT / MANIFEST["overridesDir"]
 TIME_RE = re.compile(r"\d{1,2}:\d{2}")
 

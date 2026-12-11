@@ -2,7 +2,7 @@
 const META_DATA = {
   "revision": "2026",
   "updatedAt": "2026-05-20",
-  "builtAt": "2026-11-24",
+  "builtAt": "2026-12-11",
   "holidays": [
     "2026-01-01",
     "2026-01-12",
@@ -32,10 +32,10 @@ const META_DATA = {
   "expiryWarnDays": 14,
   "datasets": {
     "timetable": {
-      "revision": "2026-10-01",
-      "validFrom": "2026-10-01",
-      "validTo": "2026-11-30",
-      "updatedAt": "2026-10-24"
+      "revision": "2026-12-01",
+      "validFrom": "2026-12-01",
+      "validTo": "2027-01-05",
+      "updatedAt": "2026-12-11"
     },
     "access": {
       "revision": "2026-10-09",
@@ -45,9 +45,7 @@ const META_DATA = {
       "seasonTo": "2027-02-28"
     }
   },
-  "warnings": [
-    "公交时刻表将于 2026-11-30 到期（剩 6 天）"
-  ],
+  "warnings": [],
   "errors": [],
   "stopSearchClusters": {
     "miyanoura_port": [

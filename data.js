@@ -1,14 +1,14 @@
 /** 屋久岛公交 — scripts/build_all.py 生成 */
 const BUS_DATA = {
   "meta": {
-    "version": "2026-10-01",
-    "validFrom": "2026-10-01",
-    "validTo": "2026-11-30",
-    "updatedAt": "2026-10-24",
+    "version": "2026-12-01",
+    "validFrom": "2026-12-01",
+    "validTo": "2027-01-05",
+    "updatedAt": "2026-12-11",
     "sources": {
-      "taneyaku": "https://yakukan.jp/wp-content/uploads/2026/09/2b161555d2a768da24648735b71d8390.pdf",
-      "taneyakuEn": "https://yakukan.jp/wp-content/uploads/2026/09/3791b74916c1e22726378f29c90f1568.pdf",
-      "matsubanda": "https://yakukan.jp/wp-content/uploads/2026/03/matsubanda-timetable-20260301.pdf",
+      "taneyaku": "https://yakukan.jp/wp-content/uploads/2026/12/d381d2cbe33dac07f2581c9ced111da9.pdf",
+      "taneyakuEn": "https://yakukan.jp/wp-content/uploads/2026/12/yakushimakotsu-timetable-20261201-en.pdf",
+      "matsubanda": "https://yakukan.jp/wp-content/uploads/2026/12/matsubanda-timetable-20261201.pdf",
       "fare": "https://yakukan.jp/wp-content/uploads/2024/12/yakushimabus-map-unchin.pdf",
       "fareEn": "https://yakukan.jp/wp-content/uploads/2024/12/yakushimabus-map-unchin-en.pdf",
       "notice": "https://yakukan.jp/on-island.html",
@@ -4326,9 +4326,9 @@ const BUS_DATA = {
         {
           "id": "out",
           "label": {
-            "ja": "自然館行（早朝）",
-            "zh": "往自然馆（早班）",
-            "en": "To museum (early)"
+            "ja": "荒川登山口行（早朝）",
+            "zh": "往荒川登山口（早班）",
+            "en": "To Arakawa Trailhead (early)"
           },
           "stops": [
             "miyanoura_port",
@@ -4355,8 +4355,10 @@ const BUS_DATA = {
             "naka_iin_mae",
             "anbo",
             "makino",
-            "yakusugi_museum"
+            "yakusugi_museum",
+            "arakawa_trailhead"
           ],
+          "verifiedTimes": true,
           "trips": [
             {
               "days": [
@@ -4389,13 +4391,14 @@ const BUS_DATA = {
                 "naka_iin_mae": "4:41",
                 "anbo": "4:42",
                 "makino": "4:43",
-                "yakusugi_museum": "4:48"
+                "yakusugi_museum": "4:48",
+                "arakawa_trailhead": "5:23"
               },
-              "dest": "yakusugi_museum",
+              "dest": "arakawa_trailhead",
               "note": {
-                "ja": "冬季（12/1–2/28）運行。ゆったり満喫券・IC不可。",
-                "zh": "冬季运行，无券/IC。",
-                "en": "Winter (Dec 1–Feb 28). No day pass or IC."
+                "ja": "2026/12/1–2027/1/5運行。ゆったり満喫券・IC不可。",
+                "zh": "2026/12/1–2027/1/5 运行，不支持通票或 IC 卡。",
+                "en": "Runs Dec 1, 2026–Jan 5, 2027. No day pass or IC."
               }
             }
           ],
@@ -4431,13 +4434,14 @@ const BUS_DATA = {
                 "naka_iin_mae": "4:41",
                 "anbo": "4:42",
                 "makino": "4:43",
-                "yakusugi_museum": "4:48"
+                "yakusugi_museum": "4:48",
+                "arakawa_trailhead": "5:23"
               },
-              "dest": "yakusugi_museum",
+              "dest": "arakawa_trailhead",
               "note": {
-                "ja": "冬季（12/1–2/28）運行。ゆったり満喫券・IC不可。",
-                "zh": "冬季运行，无券/IC。",
-                "en": "Winter (Dec 1–Feb 28). No day pass or IC."
+                "ja": "2026/12/1–2027/1/5運行。ゆったり満喫券・IC不可。",
+                "zh": "2026/12/1–2027/1/5 运行，不支持通票或 IC 卡。",
+                "en": "Runs Dec 1, 2026–Jan 5, 2027. No day pass or IC."
               }
             }
           ]
@@ -4450,6 +4454,8 @@ const BUS_DATA = {
             "en": "To Miyanoura Port (evening)"
           },
           "stops": [
+            "arakawa_trailhead",
+            "arakawa_sancho",
             "yakusugi_museum",
             "makino",
             "anbo",
@@ -4476,6 +4482,7 @@ const BUS_DATA = {
             "miyanoura_port_entrance",
             "miyanoura_port"
           ],
+          "verifiedTimes": true,
           "trips": [
             {
               "days": [
@@ -4484,7 +4491,9 @@ const BUS_DATA = {
                 "sunday_holiday"
               ],
               "times": {
-                "yakusugi_museum": "16:45",
+                "arakawa_trailhead": "16:30",
+                "arakawa_sancho": "16:43",
+                "yakusugi_museum": "17:05",
                 "makino": "↓",
                 "anbo": "↓",
                 "anbo_port": "↓",
@@ -4510,6 +4519,11 @@ const BUS_DATA = {
                 "miyanoura_port_entrance": "↓",
                 "miyanoura_port": "↓"
               },
+              "boardOnlyAt": [
+                "arakawa_trailhead",
+                "arakawa_sancho",
+                "yakusugi_museum"
+              ],
               "dest": "miyanoura_port",
               "note": {
                 "ja": "下山時間の都合により出発が遅れる場合あり",
@@ -4526,7 +4540,9 @@ const BUS_DATA = {
                 "sunday_holiday"
               ],
               "times": {
-                "yakusugi_museum": "16:45",
+                "arakawa_trailhead": "16:30",
+                "arakawa_sancho": "16:43",
+                "yakusugi_museum": "17:05",
                 "makino": "↓",
                 "anbo": "↓",
                 "anbo_port": "↓",
@@ -4552,6 +4568,11 @@ const BUS_DATA = {
                 "miyanoura_port_entrance": "↓",
                 "miyanoura_port": "↓"
               },
+              "boardOnlyAt": [
+                "arakawa_trailhead",
+                "arakawa_sancho",
+                "yakusugi_museum"
+              ],
               "dest": "miyanoura_port",
               "note": {
                 "ja": "下山時間の都合により出発が遅れる場合あり",
@@ -4597,9 +4618,9 @@ const BUS_DATA = {
               "times": {},
               "suspended": true,
               "note": {
-                "ja": "2026/3/1–11/30 運休（まつばんだ便）",
-                "zh": "2026/3/1–11/30 停运（松叶班次）",
-                "en": "Suspended Mar 1–Nov 30, 2026 (Matsubanda)"
+                "ja": "2026/12/1–2027/1/5 運休（まつばんだ便）",
+                "zh": "2026/12/1–2027/1/5 停运（松叶班次）",
+                "en": "Suspended Dec 1, 2026–Jan 5, 2027 (Matsubanda)"
               }
             }
           ],
@@ -4613,9 +4634,9 @@ const BUS_DATA = {
               "times": {},
               "suspended": true,
               "note": {
-                "ja": "2026/3/1–11/30 運休（まつばんだ便）",
-                "zh": "2026/3/1–11/30 停运（松叶班次）",
-                "en": "Suspended Mar 1–Nov 30, 2026 (Matsubanda)"
+                "ja": "2026/12/1–2027/1/5 運休（まつばんだ便）",
+                "zh": "2026/12/1–2027/1/5 停运（松叶班次）",
+                "en": "Suspended Dec 1, 2026–Jan 5, 2027 (Matsubanda)"
               }
             }
           ]
@@ -4645,9 +4666,9 @@ const BUS_DATA = {
               "times": {},
               "suspended": true,
               "note": {
-                "ja": "2026/3/1–11/30 運休（まつばんだ便）",
-                "zh": "2026/3/1–11/30 停运（松叶班次）",
-                "en": "Suspended Mar 1–Nov 30, 2026 (Matsubanda)"
+                "ja": "2026/12/1–2027/1/5 運休（まつばんだ便）",
+                "zh": "2026/12/1–2027/1/5 停运（松叶班次）",
+                "en": "Suspended Dec 1, 2026–Jan 5, 2027 (Matsubanda)"
               }
             }
           ],
@@ -4661,9 +4682,9 @@ const BUS_DATA = {
               "times": {},
               "suspended": true,
               "note": {
-                "ja": "2026/3/1–11/30 運休（まつばんだ便）",
-                "zh": "2026/3/1–11/30 停运（松叶班次）",
-                "en": "Suspended Mar 1–Nov 30, 2026 (Matsubanda)"
+                "ja": "2026/12/1–2027/1/5 運休（まつばんだ便）",
+                "zh": "2026/12/1–2027/1/5 停运（松叶班次）",
+                "en": "Suspended Dec 1, 2026–Jan 5, 2027 (Matsubanda)"
               }
             }
           ]

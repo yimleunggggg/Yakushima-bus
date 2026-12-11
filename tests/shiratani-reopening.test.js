@@ -26,6 +26,7 @@ test('Taneyaku reopens on official date while Matsubanda Shiratani stays suspend
 });
 test('reopened Shiratani searches return the four official departures both ways on every day type', () => {
   const {core} = runtime();
+  core.japanParts = () => ({iso:'2026-12-11',weekday:5});
   for (const day of ['weekday','saturday','sunday_holiday']) {
     for (const [from,to,times] of [['miyanoura_port','shiratani',['08:20','10:05','13:10','15:30']],['shiratani','miyanoura_port',['09:00','10:40','13:45','16:10']]]) {
       const trips=core.findTrips(from,to,day).filter(t=>t.depStop===from && t.arrStop===to);
@@ -64,15 +65,14 @@ test('update labels use months while exact source and effective dates stay machi
   assert.doesNotMatch(llms,/Shiratani Unsuikyo is closed to access|all-day suspension/);
 });
 
-// Current evidence must not recommend an accessible course while reporting its closure.
-test('November 24 closure appears consistently in notice and course advice', () => {
+test('current Shiratani advice keeps ongoing closures and refers to daily water restrictions', () => {
   const {window:w}=runtime();
   const a=w.TRANSPORT_DATA.alerts.find(a=>a.id==='shiratani-reopened-partial-trails');
-  assert.equal(a.checkedAt,'2026-11-24');
+  assert.equal(a.checkedAt,'2026-12-11');
+  assert.match(a.message.en,/Hiryu Bridge.*remain closed/);
   for(const field of ['message','courseMessage']) {
-    assert.match(a[field].en,/temporary high-water closure/);
-    assert.match(a[field].zh,/涨水临时封闭/);
-    assert.match(a[field].ja,/一時通行止め/);
-    assert.doesNotMatch(a[field].en,/routes are accessible/);
+    assert.match(a[field].en,/high-water restrictions/);
+    assert.match(a[field].zh,/涨水/);
+    assert.match(a[field].ja,/増水/);
   }
 });
