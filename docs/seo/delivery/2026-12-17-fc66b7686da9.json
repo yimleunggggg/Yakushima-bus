@@ -1,0 +1,10 @@
+{
+  "business_date": "2026-12-17",
+  "slot": "10:00",
+  "recipient_fingerprint": "fc66b7686da9eda3f576978016cb19bc67f08d6dd888b29d5d365294a1a7eabe",
+  "accepted_at": "2026-12-17T15:54:17.154191+08:00",
+  "message_id": "om_x100b7d0d1c44f4acb14e494df2af99f",
+  "report_fetched_at": "2026-12-17T15:50:38.219193+08:00",
+  "run_id": "50003526327",
+  "event": "schedule"
+}
