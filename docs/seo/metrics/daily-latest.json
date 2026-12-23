@@ -1,6 +1,6 @@
 {
   "fetched_at": "2026-12-23",
-  "fetched_at_iso": "2026-12-23T15:50:14.482619+08:00",
+  "fetched_at_iso": "2026-12-23T15:54:45.695619+08:00",
   "gsc_7d": {
     "error": "OAuth refresh 失败: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
   },
@@ -1802,7 +1802,7 @@
   },
   "aligned_period": false,
   "diagnostics": {
-    "collected_at": "2026-12-23T15:50:20.557541+08:00",
+    "collected_at": "2026-12-23T15:54:46.940769+08:00",
     "ga4_landing": {
       "current": {
         "period": {
@@ -2834,6 +2834,18 @@
         "delta": -6
       },
       {
+        "key": "/ ← openai / organic",
+        "current": 7,
+        "previous": 9,
+        "delta": -2
+      },
+      {
+        "key": "/intro ← (direct) / (none)",
+        "current": 0,
+        "previous": 2,
+        "delta": -2
+      },
+      {
         "key": "/ ← map_popup / (not set)",
         "current": 0,
         "previous": 2,
@@ -2846,15 +2858,9 @@
         "delta": -2
       },
       {
-        "key": "/intro ← (direct) / (none)",
+        "key": "(not set) ← duckduckgo / organic",
         "current": 0,
         "previous": 2,
-        "delta": -2
-      },
-      {
-        "key": "/ ← openai / organic",
-        "current": 7,
-        "previous": 9,
         "delta": -2
       },
       {
@@ -2864,31 +2870,31 @@
         "delta": -2
       },
       {
-        "key": "(not set) ← duckduckgo / organic",
+        "key": "/ ← bing / organic",
+        "current": 11,
+        "previous": 12,
+        "delta": -1
+      },
+      {
+        "key": "/ferry ← tw.search.yahoo.com / referral",
         "current": 0,
+        "previous": 1,
+        "delta": -1
+      },
+      {
+        "key": "/ferry ← yahoo / organic",
+        "current": 1,
         "previous": 2,
-        "delta": -2
+        "delta": -1
       },
       {
-        "key": "/ ← search.fenrir-inc.com / referral",
+        "key": "/fare ← chatgpt.com / ai-assistant",
         "current": 0,
         "previous": 1,
         "delta": -1
       },
       {
-        "key": "/ferry ← bing / organic",
-        "current": 5,
-        "previous": 6,
-        "delta": -1
-      },
-      {
-        "key": "/resources ← yahoo / organic",
-        "current": 0,
-        "previous": 1,
-        "delta": -1
-      },
-      {
-        "key": "(not set) ← chatgpt.com / ai-assistant",
+        "key": "(not set) ← bing / organic",
         "current": 0,
         "previous": 1,
         "delta": -1
@@ -2900,19 +2906,13 @@
         "delta": -1
       },
       {
-        "key": "(not set) ← google / organic",
-        "current": 9,
-        "previous": 10,
+        "key": "/map ← google / organic",
+        "current": 3,
+        "previous": 4,
         "delta": -1
       },
       {
-        "key": "/ferry ← yahoo / organic",
-        "current": 1,
-        "previous": 2,
-        "delta": -1
-      },
-      {
-        "key": "(not set) ← bing / organic",
+        "key": "(not set) ← chatgpt.com / ai-assistant",
         "current": 0,
         "previous": 1,
         "delta": -1
@@ -2924,28 +2924,40 @@
         "delta": -1
       },
       {
-        "key": "/ ← bing / organic",
-        "current": 11,
-        "previous": 12,
-        "delta": -1
-      },
-      {
-        "key": "/fare ← chatgpt.com / ai-assistant",
+        "key": "/resources ← yahoo / organic",
         "current": 0,
         "previous": 1,
         "delta": -1
       },
       {
-        "key": "/map ← google / organic",
-        "current": 3,
-        "previous": 4,
+        "key": "/ferry ← bing / organic",
+        "current": 5,
+        "previous": 6,
         "delta": -1
       },
       {
-        "key": "/ferry ← tw.search.yahoo.com / referral",
+        "key": "(not set) ← google / organic",
+        "current": 9,
+        "previous": 10,
+        "delta": -1
+      },
+      {
+        "key": "/ ← search.fenrir-inc.com / referral",
         "current": 0,
         "previous": 1,
         "delta": -1
+      },
+      {
+        "key": "/ferry ← duckduckgo / organic",
+        "current": 1,
+        "previous": 1,
+        "delta": 0
+      },
+      {
+        "key": "(not set) ← (not set)",
+        "current": 2,
+        "previous": 2,
+        "delta": 0
       },
       {
         "key": "/about ← (direct) / (none)",
@@ -2966,34 +2978,16 @@
         "delta": 0
       },
       {
-        "key": "/ ← (not set)",
-        "current": 1,
-        "previous": 1,
-        "delta": 0
-      },
-      {
-        "key": "/ferry ← duckduckgo / organic",
-        "current": 1,
-        "previous": 1,
-        "delta": 0
-      },
-      {
-        "key": "(not set) ← (not set)",
-        "current": 2,
-        "previous": 2,
-        "delta": 0
-      },
-      {
         "key": "/trekking ← (direct) / (none)",
         "current": 1,
         "previous": 1,
         "delta": 0
       },
       {
-        "key": "/fare ← service.smt.docomo.ne.jp / referral",
+        "key": "/ ← (not set)",
         "current": 1,
-        "previous": 0,
-        "delta": 1
+        "previous": 1,
+        "delta": 0
       },
       {
         "key": "/ ← chatgpt.com / ai-assistant",
@@ -3002,7 +2996,13 @@
         "delta": 1
       },
       {
-        "key": "/ ← service.smt.docomo.ne.jp / referral",
+        "key": "/map ← chatgpt.com / ai-assistant",
+        "current": 1,
+        "previous": 0,
+        "delta": 1
+      },
+      {
+        "key": "/fare ← service.smt.docomo.ne.jp / referral",
         "current": 1,
         "previous": 0,
         "delta": 1
@@ -3014,27 +3014,27 @@
         "delta": 1
       },
       {
+        "key": "/ ← service.smt.docomo.ne.jp / referral",
+        "current": 1,
+        "previous": 0,
+        "delta": 1
+      },
+      {
         "key": "/about ← google / organic",
         "current": 1,
         "previous": 0,
         "delta": 1
       },
       {
-        "key": "/map ← chatgpt.com / ai-assistant",
-        "current": 1,
+        "key": "/map ← (direct) / (none)",
+        "current": 2,
         "previous": 0,
-        "delta": 1
+        "delta": 2
       },
       {
         "key": "/ferry ← (direct) / (none)",
         "current": 6,
         "previous": 4,
-        "delta": 2
-      },
-      {
-        "key": "/map ← (direct) / (none)",
-        "current": 2,
-        "previous": 0,
         "delta": 2
       },
       {
@@ -3044,7 +3044,7 @@
         "delta": 2
       },
       {
-        "key": "/ ← websearch.rakuten.co.jp / referral",
+        "key": "/guides/yakushima-rainy-day ← (direct) / (none)",
         "current": 3,
         "previous": 0,
         "delta": 3
@@ -3056,7 +3056,7 @@
         "delta": 3
       },
       {
-        "key": "/guides/yakushima-rainy-day ← (direct) / (none)",
+        "key": "/ ← websearch.rakuten.co.jp / referral",
         "current": 3,
         "previous": 0,
         "delta": 3
@@ -3203,15 +3203,15 @@
         "delta": -2
       },
       {
-        "key": "map_popup / (not set)",
-        "current": 0,
-        "previous": 2,
-        "delta": -2
-      },
-      {
         "key": "openai / organic",
         "current": 7,
         "previous": 9,
+        "delta": -2
+      },
+      {
+        "key": "map_popup / (not set)",
+        "current": 0,
+        "previous": 2,
         "delta": -2
       },
       {
