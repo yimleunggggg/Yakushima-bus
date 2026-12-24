@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-23",
-  "fetched_at_iso": "2026-12-23T15:54:45.695619+08:00",
+  "fetched_at": "2026-12-24",
+  "fetched_at_iso": "2026-12-24T15:52:17.065651+08:00",
   "gsc_7d": {
     "error": "OAuth refresh 失败: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
   },
@@ -12,45 +12,45 @@
     "error": null,
     "timezone": "America/Los_Angeles",
     "previous_7d": {
-      "active_users": 285,
-      "new_users": 263,
+      "active_users": 280,
+      "new_users": 256,
       "sessions": 371,
-      "engaged_sessions": 225,
-      "engagement_rate": 60.6,
-      "avg_session_sec": 231.0,
-      "pageviews": 594
+      "engaged_sessions": 222,
+      "engagement_rate": 59.8,
+      "avg_session_sec": 224.0,
+      "pageviews": 596
     },
     "channels_previous_7d": [
       {
-        "active_users": 201,
-        "new_users": 182,
-        "sessions": 279,
-        "engaged_sessions": 193,
-        "engagement_rate": 69.2,
-        "avg_session_sec": 292.1,
-        "pageviews": 480,
+        "active_users": 198,
+        "new_users": 177,
+        "sessions": 281,
+        "engaged_sessions": 192,
+        "engagement_rate": 68.3,
+        "avg_session_sec": 275.3,
+        "pageviews": 484,
         "sessionDefaultChannelGroup": "Organic Search",
         "dimension": "Organic Search"
       },
       {
-        "active_users": 76,
-        "new_users": 75,
-        "sessions": 78,
-        "engaged_sessions": 24,
-        "engagement_rate": 30.8,
-        "avg_session_sec": 28.7,
-        "pageviews": 94,
+        "active_users": 71,
+        "new_users": 70,
+        "sessions": 72,
+        "engaged_sessions": 20,
+        "engagement_rate": 27.8,
+        "avg_session_sec": 20.7,
+        "pageviews": 83,
         "sessionDefaultChannelGroup": "Direct",
         "dimension": "Direct"
       },
       {
-        "active_users": 6,
-        "new_users": 5,
-        "sessions": 8,
-        "engaged_sessions": 8,
-        "engagement_rate": 100.0,
-        "avg_session_sec": 241.5,
-        "pageviews": 16,
+        "active_users": 8,
+        "new_users": 7,
+        "sessions": 11,
+        "engaged_sessions": 9,
+        "engagement_rate": 81.8,
+        "avg_session_sec": 339.2,
+        "pageviews": 20,
         "sessionDefaultChannelGroup": "AI Assistant",
         "dimension": "AI Assistant"
       },
@@ -66,13 +66,13 @@
         "dimension": "Unassigned"
       },
       {
-        "active_users": 1,
-        "new_users": 1,
-        "sessions": 1,
-        "engaged_sessions": 0,
-        "engagement_rate": 0.0,
-        "avg_session_sec": 1.7,
-        "pageviews": 1,
+        "active_users": 2,
+        "new_users": 2,
+        "sessions": 2,
+        "engaged_sessions": 1,
+        "engagement_rate": 50.0,
+        "avg_session_sec": 256.0,
+        "pageviews": 6,
         "sessionDefaultChannelGroup": "Referral",
         "dimension": "Referral"
       }
@@ -80,98 +80,86 @@
     "events_yesterday": [
       {
         "event_name": "timetable_search",
-        "event_count": 163
+        "event_count": 142
       },
       {
         "event_name": "page_view",
-        "event_count": 63
+        "event_count": 99
       },
       {
         "event_name": "session_start",
-        "event_count": 45
-      },
-      {
-        "event_name": "user_engagement",
-        "event_count": 36
-      },
-      {
-        "event_name": "first_visit",
-        "event_count": 35
-      },
-      {
-        "event_name": "newsletter_impression",
-        "event_count": 27
-      },
-      {
-        "event_name": "timetable_preset",
-        "event_count": 26
-      },
-      {
-        "event_name": "timetable_swap",
-        "event_count": 19
-      },
-      {
-        "event_name": "scroll",
-        "event_count": 17
+        "event_count": 68
       },
       {
         "event_name": "fare_lookup",
-        "event_count": 15
+        "event_count": 58
       },
       {
-        "event_name": "newsletter_view",
-        "event_count": 15
+        "event_name": "first_visit",
+        "event_count": 57
       },
       {
-        "event_name": "timetable_upcoming_toggle",
-        "event_count": 13
+        "event_name": "user_engagement",
+        "event_count": 38
       },
       {
-        "event_name": "timetable_day_tab",
-        "event_count": 10
-      },
-      {
-        "event_name": "lang_switch",
-        "event_count": 6
-      },
-      {
-        "event_name": "click",
-        "event_count": 5
+        "event_name": "newsletter_impression",
+        "event_count": 34
       },
       {
         "event_name": "nav_click",
-        "event_count": 5
+        "event_count": 20
       },
       {
-        "event_name": "timetable_time_open",
-        "event_count": 4
+        "event_name": "scroll",
+        "event_count": 20
       },
       {
-        "event_name": "guide_filter",
-        "event_count": 3
+        "event_name": "newsletter_view",
+        "event_count": 19
       },
       {
-        "event_name": "internal_link",
-        "event_count": 3
+        "event_name": "timetable_day_tab",
+        "event_count": 18
       },
       {
-        "event_name": "file_download",
-        "event_count": 2
+        "event_name": "timetable_swap",
+        "event_count": 16
       },
       {
-        "event_name": "open_maps",
-        "event_count": 2
+        "event_name": "click",
+        "event_count": 11
+      },
+      {
+        "event_name": "timetable_preset",
+        "event_count": 8
       },
       {
         "event_name": "section_open",
-        "event_count": 2
+        "event_count": 7
+      },
+      {
+        "event_name": "timetable_time_open",
+        "event_count": 7
+      },
+      {
+        "event_name": "open_timetable",
+        "event_count": 5
       },
       {
         "event_name": "affiliate_click",
-        "event_count": 1
+        "event_count": 4
       },
       {
-        "event_name": "footer_click",
+        "event_name": "file_download",
+        "event_count": 4
+      },
+      {
+        "event_name": "timetable_upcoming_toggle",
+        "event_count": 3
+      },
+      {
+        "event_name": "guide_filter",
         "event_count": 1
       },
       {
@@ -179,11 +167,24 @@
         "event_count": 1
       },
       {
-        "event_name": "newsletter_dismiss",
+        "event_name": "internal_link",
+        "event_count": 1
+      },
+      {
+        "event_name": "nav_more_open",
         "event_count": 1
       }
     ],
     "yesterday": {
+      "active_users": 60,
+      "new_users": 57,
+      "sessions": 68,
+      "engaged_sessions": 31,
+      "engagement_rate": 45.6,
+      "avg_session_sec": 152.4,
+      "pageviews": 99
+    },
+    "day_before": {
       "active_users": 39,
       "new_users": 35,
       "sessions": 45,
@@ -192,92 +193,116 @@
       "avg_session_sec": 147.8,
       "pageviews": 63
     },
-    "day_before": {
-      "active_users": 48,
-      "new_users": 40,
-      "sessions": 68,
-      "engaged_sessions": 43,
-      "engagement_rate": 63.2,
-      "avg_session_sec": 154.0,
-      "pageviews": 92
-    },
     "last_7d": {
-      "active_users": 293,
-      "new_users": 267,
-      "sessions": 388,
+      "active_users": 318,
+      "new_users": 291,
+      "sessions": 402,
       "engaged_sessions": 223,
-      "engagement_rate": 57.5,
-      "avg_session_sec": 183.8,
-      "pageviews": 562
+      "engagement_rate": 55.5,
+      "avg_session_sec": 171.3,
+      "pageviews": 570
     },
     "channels_yesterday": [
       {
-        "active_users": 32,
-        "new_users": 28,
-        "sessions": 38,
-        "engaged_sessions": 28,
-        "engagement_rate": 73.7,
-        "avg_session_sec": 174.0,
-        "pageviews": 56,
+        "active_users": 36,
+        "new_users": 33,
+        "sessions": 43,
+        "engaged_sessions": 30,
+        "engagement_rate": 69.8,
+        "avg_session_sec": 221.4,
+        "pageviews": 72,
         "sessionDefaultChannelGroup": "Organic Search",
         "dimension": "Organic Search"
       },
       {
-        "active_users": 7,
-        "new_users": 7,
-        "sessions": 7,
+        "active_users": 24,
+        "new_users": 24,
+        "sessions": 24,
         "engaged_sessions": 0,
         "engagement_rate": 0.0,
-        "avg_session_sec": 5.3,
-        "pageviews": 7,
+        "avg_session_sec": 1.0,
+        "pageviews": 24,
         "sessionDefaultChannelGroup": "Direct",
         "dimension": "Direct"
+      },
+      {
+        "active_users": 1,
+        "new_users": 0,
+        "sessions": 1,
+        "engaged_sessions": 1,
+        "engagement_rate": 100.0,
+        "avg_session_sec": 819.8,
+        "pageviews": 3,
+        "sessionDefaultChannelGroup": "Unassigned",
+        "dimension": "Unassigned"
       }
     ],
     "countries_yesterday": [
       {
-        "active_users": 28,
-        "new_users": 24,
+        "active_users": 27,
+        "new_users": 25,
         "sessions": 32,
-        "engaged_sessions": 24,
-        "engagement_rate": 75.0,
-        "avg_session_sec": 184.4,
-        "pageviews": 48,
+        "engaged_sessions": 19,
+        "engagement_rate": 59.4,
+        "avg_session_sec": 201.1,
+        "pageviews": 53,
         "country": "Japan",
         "dimension": "Japan"
       },
       {
-        "active_users": 3,
-        "new_users": 2,
-        "sessions": 3,
-        "engaged_sessions": 0,
-        "engagement_rate": 0.0,
-        "avg_session_sec": 4.7,
-        "pageviews": 2,
+        "active_users": 13,
+        "new_users": 13,
+        "sessions": 15,
+        "engaged_sessions": 5,
+        "engagement_rate": 33.3,
+        "avg_session_sec": 93.4,
+        "pageviews": 19,
         "country": "United States",
         "dimension": "United States"
       },
       {
-        "active_users": 2,
-        "new_users": 2,
-        "sessions": 2,
-        "engaged_sessions": 1,
-        "engagement_rate": 50.0,
-        "avg_session_sec": 165.9,
-        "pageviews": 5,
-        "country": "Hong Kong",
-        "dimension": "Hong Kong"
+        "active_users": 3,
+        "new_users": 3,
+        "sessions": 3,
+        "engaged_sessions": 0,
+        "engagement_rate": 0.0,
+        "avg_session_sec": 0.0,
+        "pageviews": 3,
+        "country": "Germany",
+        "dimension": "Germany"
       },
       {
-        "active_users": 1,
+        "active_users": 3,
+        "new_users": 3,
+        "sessions": 3,
+        "engaged_sessions": 0,
+        "engagement_rate": 0.0,
+        "avg_session_sec": 0.0,
+        "pageviews": 3,
+        "country": "Singapore",
+        "dimension": "Singapore"
+      },
+      {
+        "active_users": 3,
+        "new_users": 3,
+        "sessions": 3,
+        "engaged_sessions": 2,
+        "engagement_rate": 66.7,
+        "avg_session_sec": 105.1,
+        "pageviews": 3,
+        "country": "United Kingdom",
+        "dimension": "United Kingdom"
+      },
+      {
+        "active_users": 2,
         "new_users": 1,
-        "sessions": 2,
-        "engaged_sessions": 1,
-        "engagement_rate": 50.0,
-        "avg_session_sec": 20.0,
-        "pageviews": 1,
-        "country": "Switzerland",
-        "dimension": "Switzerland"
+        "sessions": 3,
+        "engaged_sessions": 2,
+        "engagement_rate": 66.7,
+        "avg_session_sec": 29.4,
+        "pageviews": 4,
+        "country": "Finland",
+        "dimension": "Finland"
       },
       {
         "active_users": 1,
@@ -287,8 +312,8 @@
         "engagement_rate": 0.0,
         "avg_session_sec": 0.0,
         "pageviews": 1,
-        "country": "Ecuador",
-        "dimension": "Ecuador"
+        "country": "China",
+        "dimension": "China"
       },
       {
         "active_users": 1,
@@ -296,10 +321,10 @@
         "sessions": 1,
         "engaged_sessions": 1,
         "engagement_rate": 100.0,
-        "avg_session_sec": 297.4,
+        "avg_session_sec": 389.2,
         "pageviews": 1,
-        "country": "Germany",
-        "dimension": "Germany"
+        "country": "Croatia",
+        "dimension": "Croatia"
       },
       {
         "active_users": 1,
@@ -307,10 +332,21 @@
         "sessions": 1,
         "engaged_sessions": 0,
         "engagement_rate": 0.0,
-        "avg_session_sec": 9.1,
+        "avg_session_sec": 4.8,
         "pageviews": 1,
-        "country": "Greece",
-        "dimension": "Greece"
+        "country": "France",
+        "dimension": "France"
+      },
+      {
+        "active_users": 1,
+        "new_users": 1,
+        "sessions": 1,
+        "engaged_sessions": 0,
+        "engagement_rate": 0.0,
+        "avg_session_sec": 2.6,
+        "pageviews": 1,
+        "country": "Hong Kong",
+        "dimension": "Hong Kong"
       },
       {
         "active_users": 1,
@@ -320,19 +356,8 @@
         "engagement_rate": 0.0,
         "avg_session_sec": 1.1,
         "pageviews": 1,
-        "country": "Singapore",
-        "dimension": "Singapore"
-      },
-      {
-        "active_users": 1,
-        "new_users": 1,
-        "sessions": 1,
-        "engaged_sessions": 0,
-        "engagement_rate": 0.0,
-        "avg_session_sec": 8.4,
-        "pageviews": 1,
-        "country": "South Korea",
-        "dimension": "South Korea"
+        "country": "India",
+        "dimension": "India"
       },
       {
         "active_users": 1,
@@ -340,118 +365,140 @@
         "sessions": 1,
         "engaged_sessions": 1,
         "engagement_rate": 100.0,
-        "avg_session_sec": 48.7,
+        "avg_session_sec": 172.1,
         "pageviews": 1,
-        "country": "Sweden",
-        "dimension": "Sweden"
+        "country": "Ireland",
+        "dimension": "Ireland"
       },
       {
-        "active_users": 0,
-        "new_users": 0,
+        "active_users": 1,
+        "new_users": 1,
         "sessions": 1,
         "engaged_sessions": 0,
         "engagement_rate": 0.0,
-        "avg_session_sec": 0.0,
+        "avg_session_sec": 1.9,
         "pageviews": 1,
-        "country": "China",
-        "dimension": "China"
+        "country": "Nepal",
+        "dimension": "Nepal"
+      },
+      {
+        "active_users": 1,
+        "new_users": 1,
+        "sessions": 1,
+        "engaged_sessions": 0,
+        "engagement_rate": 0.0,
+        "avg_session_sec": 5.2,
+        "pageviews": 1,
+        "country": "Saudi Arabia",
+        "dimension": "Saudi Arabia"
+      },
+      {
+        "active_users": 1,
+        "new_users": 1,
+        "sessions": 1,
+        "engaged_sessions": 1,
+        "engagement_rate": 100.0,
+        "avg_session_sec": 1547.8,
+        "pageviews": 6,
+        "country": "Taiwan",
+        "dimension": "Taiwan"
       }
     ],
     "source_medium_yesterday": [
       {
-        "active_users": 23,
-        "new_users": 20,
-        "sessions": 28,
-        "engaged_sessions": 22,
-        "engagement_rate": 78.6,
-        "avg_session_sec": 147.5,
-        "pageviews": 41,
+        "active_users": 32,
+        "new_users": 29,
+        "sessions": 39,
+        "engaged_sessions": 26,
+        "engagement_rate": 66.7,
+        "avg_session_sec": 177.3,
+        "pageviews": 56,
         "sessionSourceMedium": "google / organic",
         "dimension": "google / organic"
       },
       {
-        "active_users": 7,
-        "new_users": 7,
-        "sessions": 7,
+        "active_users": 24,
+        "new_users": 24,
+        "sessions": 24,
         "engaged_sessions": 0,
         "engagement_rate": 0.0,
-        "avg_session_sec": 5.3,
-        "pageviews": 7,
+        "avg_session_sec": 1.0,
+        "pageviews": 24,
         "sessionSourceMedium": "(direct) / (none)",
         "dimension": "(direct) / (none)"
       },
       {
-        "active_users": 6,
-        "new_users": 5,
-        "sessions": 6,
-        "engaged_sessions": 4,
-        "engagement_rate": 66.7,
-        "avg_session_sec": 403.8,
-        "pageviews": 11,
-        "sessionSourceMedium": "yahoo / organic",
-        "dimension": "yahoo / organic"
-      },
-      {
-        "active_users": 2,
-        "new_users": 2,
-        "sessions": 2,
-        "engaged_sessions": 2,
+        "active_users": 3,
+        "new_users": 3,
+        "sessions": 3,
+        "engaged_sessions": 3,
         "engagement_rate": 100.0,
-        "avg_session_sec": 29.7,
-        "pageviews": 2,
+        "avg_session_sec": 748.7,
+        "pageviews": 13,
         "sessionSourceMedium": "bing / organic",
         "dimension": "bing / organic"
       },
       {
         "active_users": 1,
+        "new_users": 0,
+        "sessions": 1,
+        "engaged_sessions": 1,
+        "engagement_rate": 100.0,
+        "avg_session_sec": 819.8,
+        "pageviews": 3,
+        "sessionSourceMedium": "map_popup / (not set)",
+        "dimension": "map_popup / (not set)"
+      },
+      {
+        "active_users": 1,
         "new_users": 1,
-        "sessions": 2,
-        "engaged_sessions": 0,
-        "engagement_rate": 0.0,
-        "avg_session_sec": 0.0,
-        "pageviews": 2,
-        "sessionSourceMedium": "openai / organic",
-        "dimension": "openai / organic"
+        "sessions": 1,
+        "engaged_sessions": 1,
+        "engagement_rate": 100.0,
+        "avg_session_sec": 363.2,
+        "pageviews": 3,
+        "sessionSourceMedium": "yahoo / organic",
+        "dimension": "yahoo / organic"
       }
     ],
     "landing_pages_yesterday": [
       {
-        "active_users": 29,
-        "new_users": 25,
-        "sessions": 32,
-        "engaged_sessions": 20,
-        "engagement_rate": 62.5,
-        "avg_session_sec": 180.8,
-        "pageviews": 50,
+        "active_users": 32,
+        "new_users": 30,
+        "sessions": 36,
+        "engaged_sessions": 19,
+        "engagement_rate": 52.8,
+        "avg_session_sec": 212.2,
+        "pageviews": 65,
         "landingPage": "/",
         "dimension": "/"
       },
       {
-        "active_users": 5,
-        "new_users": 5,
-        "sessions": 6,
-        "engaged_sessions": 3,
-        "engagement_rate": 50.0,
-        "avg_session_sec": 66.4,
-        "pageviews": 6,
+        "active_users": 23,
+        "new_users": 22,
+        "sessions": 23,
+        "engaged_sessions": 7,
+        "engagement_rate": 30.4,
+        "avg_session_sec": 44.0,
+        "pageviews": 24,
         "landingPage": "/ferry",
         "dimension": "/ferry"
       },
       {
-        "active_users": 5,
-        "new_users": 4,
-        "sessions": 5,
-        "engaged_sessions": 5,
+        "active_users": 4,
+        "new_users": 3,
+        "sessions": 4,
+        "engaged_sessions": 4,
         "engagement_rate": 100.0,
-        "avg_session_sec": 92.1,
+        "avg_session_sec": 418.3,
         "pageviews": 6,
         "landingPage": "/fare",
         "dimension": "/fare"
       },
       {
-        "active_users": 1,
+        "active_users": 3,
         "new_users": 0,
-        "sessions": 1,
+        "sessions": 3,
         "engaged_sessions": 0,
         "engagement_rate": 0.0,
         "avg_session_sec": 0.0,
@@ -463,66 +510,77 @@
         "active_users": 1,
         "new_users": 1,
         "sessions": 1,
-        "engaged_sessions": 0,
-        "engagement_rate": 0.0,
-        "avg_session_sec": 5.7,
-        "pageviews": 1,
+        "engaged_sessions": 1,
+        "engagement_rate": 100.0,
+        "avg_session_sec": 40.0,
+        "pageviews": 3,
         "landingPage": "/map",
         "dimension": "/map"
+      },
+      {
+        "active_users": 1,
+        "new_users": 1,
+        "sessions": 1,
+        "engaged_sessions": 0,
+        "engagement_rate": 0.0,
+        "avg_session_sec": 0.0,
+        "pageviews": 1,
+        "landingPage": "/without-car",
+        "dimension": "/without-car"
       }
     ],
     "pages_yesterday": [
       {
-        "active_users": 30,
-        "new_users": 25,
-        "sessions": 33,
-        "engaged_sessions": 21,
-        "engagement_rate": 63.6,
-        "avg_session_sec": 161.7,
-        "pageviews": 46,
+        "active_users": 32,
+        "new_users": 30,
+        "sessions": 37,
+        "engaged_sessions": 19,
+        "engagement_rate": 51.4,
+        "avg_session_sec": 187.3,
+        "pageviews": 50,
         "pagePath": "/",
         "dimension": "/"
       },
       {
-        "active_users": 6,
-        "new_users": 4,
-        "sessions": 7,
+        "active_users": 23,
+        "new_users": 22,
+        "sessions": 25,
         "engaged_sessions": 7,
-        "engagement_rate": 100.0,
-        "avg_session_sec": 36.7,
-        "pageviews": 6,
-        "pagePath": "/fare/",
-        "dimension": "/fare/"
-      },
-      {
-        "active_users": 5,
-        "new_users": 5,
-        "sessions": 7,
-        "engaged_sessions": 3,
-        "engagement_rate": 42.9,
-        "avg_session_sec": 57.0,
-        "pageviews": 6,
+        "engagement_rate": 28.0,
+        "avg_session_sec": 40.5,
+        "pageviews": 24,
         "pagePath": "/ferry/",
         "dimension": "/ferry/"
       },
       {
-        "active_users": 4,
+        "active_users": 10,
+        "new_users": 3,
+        "sessions": 11,
+        "engaged_sessions": 11,
+        "engagement_rate": 100.0,
+        "avg_session_sec": 178.8,
+        "pageviews": 16,
+        "pagePath": "/fare/",
+        "dimension": "/fare/"
+      },
+      {
+        "active_users": 6,
         "new_users": 1,
-        "sessions": 4,
-        "engaged_sessions": 3,
-        "engagement_rate": 75.0,
-        "avg_session_sec": 128.6,
-        "pageviews": 4,
+        "sessions": 7,
+        "engaged_sessions": 7,
+        "engagement_rate": 100.0,
+        "avg_session_sec": 64.9,
+        "pageviews": 8,
         "pagePath": "/map/",
         "dimension": "/map/"
       },
       {
         "active_users": 1,
-        "new_users": 0,
+        "new_users": 1,
         "sessions": 1,
-        "engaged_sessions": 1,
-        "engagement_rate": 100.0,
-        "avg_session_sec": 143.5,
+        "engaged_sessions": 0,
+        "engagement_rate": 0.0,
+        "avg_session_sec": 0.0,
         "pageviews": 1,
         "pagePath": "/without-car/",
         "dimension": "/without-car/"
@@ -530,34 +588,34 @@
     ],
     "devices_yesterday": [
       {
-        "active_users": 21,
-        "new_users": 19,
-        "sessions": 24,
+        "active_users": 34,
+        "new_users": 32,
+        "sessions": 40,
         "engaged_sessions": 17,
-        "engagement_rate": 70.8,
-        "avg_session_sec": 151.8,
-        "pageviews": 38,
+        "engagement_rate": 42.5,
+        "avg_session_sec": 110.8,
+        "pageviews": 52,
         "deviceCategory": "mobile",
         "dimension": "mobile"
       },
       {
-        "active_users": 17,
-        "new_users": 16,
-        "sessions": 20,
-        "engaged_sessions": 10,
-        "engagement_rate": 50.0,
-        "avg_session_sec": 69.4,
-        "pageviews": 21,
+        "active_users": 25,
+        "new_users": 24,
+        "sessions": 27,
+        "engaged_sessions": 13,
+        "engagement_rate": 48.1,
+        "avg_session_sec": 206.9,
+        "pageviews": 43,
         "deviceCategory": "desktop",
         "dimension": "desktop"
       },
       {
         "active_users": 1,
-        "new_users": 0,
+        "new_users": 1,
         "sessions": 1,
         "engaged_sessions": 1,
         "engagement_rate": 100.0,
-        "avg_session_sec": 1618.5,
+        "avg_session_sec": 345.1,
         "pageviews": 4,
         "deviceCategory": "tablet",
         "dimension": "tablet"
@@ -565,36 +623,91 @@
     ],
     "country_channel_yesterday": [
       {
-        "active_users": 28,
-        "new_users": 24,
-        "sessions": 32,
-        "engaged_sessions": 24,
-        "engagement_rate": 75.0,
-        "avg_session_sec": 184.4,
-        "pageviews": 48,
+        "active_users": 25,
+        "new_users": 23,
+        "sessions": 30,
+        "engaged_sessions": 19,
+        "engagement_rate": 63.3,
+        "avg_session_sec": 214.6,
+        "pageviews": 51,
         "country": "Japan",
         "sessionDefaultChannelGroup": "Organic Search"
       },
       {
-        "active_users": 3,
-        "new_users": 2,
-        "sessions": 3,
+        "active_users": 9,
+        "new_users": 9,
+        "sessions": 9,
         "engaged_sessions": 0,
         "engagement_rate": 0.0,
-        "avg_session_sec": 4.7,
-        "pageviews": 2,
+        "avg_session_sec": 0.8,
+        "pageviews": 9,
         "country": "United States",
         "sessionDefaultChannelGroup": "Direct"
       },
       {
-        "active_users": 1,
+        "active_users": 4,
+        "new_users": 4,
+        "sessions": 5,
+        "engaged_sessions": 4,
+        "engagement_rate": 80.0,
+        "avg_session_sec": 114.6,
+        "pageviews": 7,
+        "country": "United States",
+        "sessionDefaultChannelGroup": "Organic Search"
+      },
+      {
+        "active_users": 3,
+        "new_users": 3,
+        "sessions": 3,
+        "engaged_sessions": 0,
+        "engagement_rate": 0.0,
+        "avg_session_sec": 0.0,
+        "pageviews": 3,
+        "country": "Germany",
+        "sessionDefaultChannelGroup": "Direct"
+      },
+      {
+        "active_users": 3,
+        "new_users": 3,
+        "sessions": 3,
+        "engaged_sessions": 0,
+        "engagement_rate": 0.0,
+        "avg_session_sec": 0.0,
+        "pageviews": 3,
+        "country": "Singapore",
+        "sessionDefaultChannelGroup": "Direct"
+      },
+      {
+        "active_users": 2,
         "new_users": 1,
+        "sessions": 3,
+        "engaged_sessions": 2,
+        "engagement_rate": 66.7,
+        "avg_session_sec": 29.4,
+        "pageviews": 4,
+        "country": "Finland",
+        "sessionDefaultChannelGroup": "Organic Search"
+      },
+      {
+        "active_users": 2,
+        "new_users": 2,
         "sessions": 2,
-        "engaged_sessions": 1,
-        "engagement_rate": 50.0,
-        "avg_session_sec": 20.0,
-        "pageviews": 1,
-        "country": "Switzerland",
+        "engaged_sessions": 0,
+        "engagement_rate": 0.0,
+        "avg_session_sec": 0.0,
+        "pageviews": 2,
+        "country": "Japan",
+        "sessionDefaultChannelGroup": "Direct"
+      },
+      {
+        "active_users": 2,
+        "new_users": 2,
+        "sessions": 2,
+        "engaged_sessions": 2,
+        "engagement_rate": 100.0,
+        "avg_session_sec": 157.7,
+        "pageviews": 2,
+        "country": "United Kingdom",
         "sessionDefaultChannelGroup": "Organic Search"
       },
       {
@@ -605,7 +718,7 @@
         "engagement_rate": 0.0,
         "avg_session_sec": 0.0,
         "pageviews": 1,
-        "country": "Ecuador",
+        "country": "China",
         "sessionDefaultChannelGroup": "Direct"
       },
       {
@@ -614,9 +727,9 @@
         "sessions": 1,
         "engaged_sessions": 1,
         "engagement_rate": 100.0,
-        "avg_session_sec": 297.4,
+        "avg_session_sec": 389.2,
         "pageviews": 1,
-        "country": "Germany",
+        "country": "Croatia",
         "sessionDefaultChannelGroup": "Organic Search"
       },
       {
@@ -625,9 +738,9 @@
         "sessions": 1,
         "engaged_sessions": 0,
         "engagement_rate": 0.0,
-        "avg_session_sec": 9.1,
+        "avg_session_sec": 4.8,
         "pageviews": 1,
-        "country": "Greece",
+        "country": "France",
         "sessionDefaultChannelGroup": "Direct"
       },
       {
@@ -636,21 +749,10 @@
         "sessions": 1,
         "engaged_sessions": 0,
         "engagement_rate": 0.0,
-        "avg_session_sec": 4.6,
+        "avg_session_sec": 2.6,
         "pageviews": 1,
         "country": "Hong Kong",
         "sessionDefaultChannelGroup": "Direct"
-      },
-      {
-        "active_users": 1,
-        "new_users": 1,
-        "sessions": 1,
-        "engaged_sessions": 1,
-        "engagement_rate": 100.0,
-        "avg_session_sec": 327.1,
-        "pageviews": 4,
-        "country": "Hong Kong",
-        "sessionDefaultChannelGroup": "Organic Search"
       },
       {
         "active_users": 1,
@@ -660,18 +762,7 @@
         "engagement_rate": 0.0,
         "avg_session_sec": 1.1,
         "pageviews": 1,
-        "country": "Singapore",
-        "sessionDefaultChannelGroup": "Direct"
-      },
-      {
-        "active_users": 1,
-        "new_users": 1,
-        "sessions": 1,
-        "engaged_sessions": 0,
-        "engagement_rate": 0.0,
-        "avg_session_sec": 8.4,
-        "pageviews": 1,
-        "country": "South Korea",
+        "country": "India",
         "sessionDefaultChannelGroup": "Direct"
       },
       {
@@ -680,146 +771,179 @@
         "sessions": 1,
         "engaged_sessions": 1,
         "engagement_rate": 100.0,
-        "avg_session_sec": 48.7,
+        "avg_session_sec": 172.1,
         "pageviews": 1,
-        "country": "Sweden",
+        "country": "Ireland",
         "sessionDefaultChannelGroup": "Organic Search"
       },
       {
-        "active_users": 0,
-        "new_users": 0,
+        "active_users": 1,
+        "new_users": 1,
+        "sessions": 1,
+        "engaged_sessions": 0,
+        "engagement_rate": 0.0,
+        "avg_session_sec": 1.9,
+        "pageviews": 1,
+        "country": "Nepal",
+        "sessionDefaultChannelGroup": "Direct"
+      },
+      {
+        "active_users": 1,
+        "new_users": 1,
+        "sessions": 1,
+        "engaged_sessions": 0,
+        "engagement_rate": 0.0,
+        "avg_session_sec": 5.2,
+        "pageviews": 1,
+        "country": "Saudi Arabia",
+        "sessionDefaultChannelGroup": "Direct"
+      },
+      {
+        "active_users": 1,
+        "new_users": 1,
+        "sessions": 1,
+        "engaged_sessions": 1,
+        "engagement_rate": 100.0,
+        "avg_session_sec": 1547.8,
+        "pageviews": 6,
+        "country": "Taiwan",
+        "sessionDefaultChannelGroup": "Organic Search"
+      },
+      {
+        "active_users": 1,
+        "new_users": 1,
         "sessions": 1,
         "engaged_sessions": 0,
         "engagement_rate": 0.0,
         "avg_session_sec": 0.0,
         "pageviews": 1,
-        "country": "China",
-        "sessionDefaultChannelGroup": "Organic Search"
+        "country": "United Kingdom",
+        "sessionDefaultChannelGroup": "Direct"
+      },
+      {
+        "active_users": 1,
+        "new_users": 0,
+        "sessions": 1,
+        "engaged_sessions": 1,
+        "engagement_rate": 100.0,
+        "avg_session_sec": 819.8,
+        "pageviews": 3,
+        "country": "United States",
+        "sessionDefaultChannelGroup": "Unassigned"
       }
     ],
     "channels_7d": [
       {
-        "active_users": 222,
-        "new_users": 198,
+        "active_users": 232,
+        "new_users": 208,
         "sessions": 308,
-        "engaged_sessions": 205,
-        "engagement_rate": 66.6,
-        "avg_session_sec": 218.8,
-        "pageviews": 472,
+        "engaged_sessions": 206,
+        "engagement_rate": 66.9,
+        "avg_session_sec": 215.6,
+        "pageviews": 469,
         "sessionDefaultChannelGroup": "Organic Search",
         "dimension": "Organic Search"
       },
       {
-        "active_users": 65,
-        "new_users": 65,
-        "sessions": 67,
+        "active_users": 82,
+        "new_users": 82,
+        "sessions": 84,
         "engaged_sessions": 14,
-        "engagement_rate": 20.9,
-        "avg_session_sec": 21.9,
-        "pageviews": 74,
+        "engagement_rate": 16.7,
+        "avg_session_sec": 17.5,
+        "pageviews": 91,
         "sessionDefaultChannelGroup": "Direct",
         "dimension": "Direct"
       },
       {
-        "active_users": 2,
-        "new_users": 2,
-        "sessions": 6,
-        "engaged_sessions": 2,
-        "engagement_rate": 33.3,
-        "avg_session_sec": 316.0,
-        "pageviews": 7,
-        "sessionDefaultChannelGroup": "AI Assistant",
-        "dimension": "AI Assistant"
-      },
-      {
-        "active_users": 3,
+        "active_users": 4,
         "new_users": 0,
-        "sessions": 4,
-        "engaged_sessions": 0,
-        "engagement_rate": 0.0,
-        "avg_session_sec": 12.3,
-        "pageviews": 3,
+        "sessions": 5,
+        "engaged_sessions": 1,
+        "engagement_rate": 20.0,
+        "avg_session_sec": 173.8,
+        "pageviews": 6,
         "sessionDefaultChannelGroup": "Unassigned",
         "dimension": "Unassigned"
       },
       {
-        "active_users": 2,
-        "new_users": 2,
-        "sessions": 2,
-        "engaged_sessions": 2,
+        "active_users": 1,
+        "new_users": 0,
+        "sessions": 3,
+        "engaged_sessions": 1,
+        "engagement_rate": 33.3,
+        "avg_session_sec": 32.4,
+        "pageviews": 3,
+        "sessionDefaultChannelGroup": "AI Assistant",
+        "dimension": "AI Assistant"
+      },
+      {
+        "active_users": 1,
+        "new_users": 1,
+        "sessions": 1,
+        "engaged_sessions": 1,
         "engagement_rate": 100.0,
-        "avg_session_sec": 258.4,
-        "pageviews": 6,
+        "avg_session_sec": 6.6,
+        "pageviews": 1,
         "sessionDefaultChannelGroup": "Referral",
         "dimension": "Referral"
       }
     ],
     "sources_7d": [
       {
-        "active_users": 170,
-        "new_users": 150,
-        "sessions": 242,
-        "engaged_sessions": 160,
-        "engagement_rate": 66.1,
-        "avg_session_sec": 205.8,
-        "pageviews": 351,
+        "active_users": 183,
+        "new_users": 162,
+        "sessions": 248,
+        "engaged_sessions": 165,
+        "engagement_rate": 66.5,
+        "avg_session_sec": 195.2,
+        "pageviews": 361,
         "sessionSource": "google",
         "dimension": "google"
       },
       {
-        "active_users": 65,
-        "new_users": 65,
-        "sessions": 67,
+        "active_users": 82,
+        "new_users": 82,
+        "sessions": 84,
         "engaged_sessions": 14,
-        "engagement_rate": 20.9,
-        "avg_session_sec": 21.9,
-        "pageviews": 74,
+        "engagement_rate": 16.7,
+        "avg_session_sec": 17.5,
+        "pageviews": 91,
         "sessionSource": "(direct)",
         "dimension": "(direct)"
       },
       {
-        "active_users": 34,
-        "new_users": 29,
-        "sessions": 39,
-        "engaged_sessions": 31,
-        "engagement_rate": 79.5,
-        "avg_session_sec": 339.2,
-        "pageviews": 82,
+        "active_users": 29,
+        "new_users": 26,
+        "sessions": 32,
+        "engaged_sessions": 24,
+        "engagement_rate": 75.0,
+        "avg_session_sec": 358.2,
+        "pageviews": 60,
         "sessionSource": "yahoo",
         "dimension": "yahoo"
       },
       {
-        "active_users": 16,
-        "new_users": 16,
-        "sessions": 16,
-        "engaged_sessions": 13,
-        "engagement_rate": 81.2,
-        "avg_session_sec": 264.4,
-        "pageviews": 28,
+        "active_users": 18,
+        "new_users": 17,
+        "sessions": 18,
+        "engaged_sessions": 16,
+        "engagement_rate": 88.9,
+        "avg_session_sec": 356.9,
+        "pageviews": 38,
         "sessionSource": "bing",
         "dimension": "bing"
       },
       {
         "active_users": 1,
         "new_users": 1,
-        "sessions": 8,
+        "sessions": 7,
         "engaged_sessions": 0,
         "engagement_rate": 0.0,
         "avg_session_sec": 0.0,
-        "pageviews": 8,
+        "pageviews": 7,
         "sessionSource": "openai",
         "dimension": "openai"
-      },
-      {
-        "active_users": 2,
-        "new_users": 2,
-        "sessions": 6,
-        "engaged_sessions": 2,
-        "engagement_rate": 33.3,
-        "avg_session_sec": 316.0,
-        "pageviews": 7,
-        "sessionSource": "chatgpt.com",
-        "dimension": "chatgpt.com"
       },
       {
         "active_users": 3,
@@ -834,6 +958,17 @@
       },
       {
         "active_users": 1,
+        "new_users": 0,
+        "sessions": 3,
+        "engaged_sessions": 1,
+        "engagement_rate": 33.3,
+        "avg_session_sec": 32.4,
+        "pageviews": 3,
+        "sessionSource": "chatgpt.com",
+        "dimension": "chatgpt.com"
+      },
+      {
+        "active_users": 1,
         "new_users": 1,
         "sessions": 3,
         "engaged_sessions": 1,
@@ -842,17 +977,6 @@
         "pageviews": 3,
         "sessionSource": "websearch.rakuten.co.jp",
         "dimension": "websearch.rakuten.co.jp"
-      },
-      {
-        "active_users": 2,
-        "new_users": 2,
-        "sessions": 2,
-        "engaged_sessions": 2,
-        "engagement_rate": 100.0,
-        "avg_session_sec": 258.4,
-        "pageviews": 6,
-        "sessionSource": "service.smt.docomo.ne.jp",
-        "dimension": "service.smt.docomo.ne.jp"
       },
       {
         "active_users": 1,
@@ -864,74 +988,85 @@
         "pageviews": 1,
         "sessionSource": "duckduckgo",
         "dimension": "duckduckgo"
+      },
+      {
+        "active_users": 1,
+        "new_users": 0,
+        "sessions": 1,
+        "engaged_sessions": 1,
+        "engagement_rate": 100.0,
+        "avg_session_sec": 819.8,
+        "pageviews": 3,
+        "sessionSource": "map_popup",
+        "dimension": "map_popup"
+      },
+      {
+        "active_users": 1,
+        "new_users": 1,
+        "sessions": 1,
+        "engaged_sessions": 1,
+        "engagement_rate": 100.0,
+        "avg_session_sec": 6.6,
+        "pageviews": 1,
+        "sessionSource": "service.smt.docomo.ne.jp",
+        "dimension": "service.smt.docomo.ne.jp"
       }
     ],
     "source_medium_7d": [
       {
-        "active_users": 170,
-        "new_users": 150,
-        "sessions": 242,
-        "engaged_sessions": 160,
-        "engagement_rate": 66.1,
-        "avg_session_sec": 205.8,
-        "pageviews": 351,
+        "active_users": 183,
+        "new_users": 162,
+        "sessions": 248,
+        "engaged_sessions": 165,
+        "engagement_rate": 66.5,
+        "avg_session_sec": 195.2,
+        "pageviews": 361,
         "sessionSourceMedium": "google / organic",
         "dimension": "google / organic"
       },
       {
-        "active_users": 65,
-        "new_users": 65,
-        "sessions": 67,
+        "active_users": 82,
+        "new_users": 82,
+        "sessions": 84,
         "engaged_sessions": 14,
-        "engagement_rate": 20.9,
-        "avg_session_sec": 21.9,
-        "pageviews": 74,
+        "engagement_rate": 16.7,
+        "avg_session_sec": 17.5,
+        "pageviews": 91,
         "sessionSourceMedium": "(direct) / (none)",
         "dimension": "(direct) / (none)"
       },
       {
-        "active_users": 34,
-        "new_users": 29,
-        "sessions": 39,
-        "engaged_sessions": 31,
-        "engagement_rate": 79.5,
-        "avg_session_sec": 339.2,
-        "pageviews": 82,
+        "active_users": 29,
+        "new_users": 26,
+        "sessions": 32,
+        "engaged_sessions": 24,
+        "engagement_rate": 75.0,
+        "avg_session_sec": 358.2,
+        "pageviews": 60,
         "sessionSourceMedium": "yahoo / organic",
         "dimension": "yahoo / organic"
       },
       {
-        "active_users": 16,
-        "new_users": 16,
-        "sessions": 16,
-        "engaged_sessions": 13,
-        "engagement_rate": 81.2,
-        "avg_session_sec": 264.4,
-        "pageviews": 28,
+        "active_users": 18,
+        "new_users": 17,
+        "sessions": 18,
+        "engaged_sessions": 16,
+        "engagement_rate": 88.9,
+        "avg_session_sec": 356.9,
+        "pageviews": 38,
         "sessionSourceMedium": "bing / organic",
         "dimension": "bing / organic"
       },
       {
         "active_users": 1,
         "new_users": 1,
-        "sessions": 7,
+        "sessions": 6,
         "engaged_sessions": 0,
         "engagement_rate": 0.0,
         "avg_session_sec": 0.0,
-        "pageviews": 7,
+        "pageviews": 6,
         "sessionSourceMedium": "openai / organic",
         "dimension": "openai / organic"
-      },
-      {
-        "active_users": 2,
-        "new_users": 2,
-        "sessions": 6,
-        "engaged_sessions": 2,
-        "engagement_rate": 33.3,
-        "avg_session_sec": 316.0,
-        "pageviews": 7,
-        "sessionSourceMedium": "chatgpt.com / ai-assistant",
-        "dimension": "chatgpt.com / ai-assistant"
       },
       {
         "active_users": 3,
@@ -946,6 +1081,17 @@
       },
       {
         "active_users": 1,
+        "new_users": 0,
+        "sessions": 3,
+        "engaged_sessions": 1,
+        "engagement_rate": 33.3,
+        "avg_session_sec": 32.4,
+        "pageviews": 3,
+        "sessionSourceMedium": "chatgpt.com / ai-assistant",
+        "dimension": "chatgpt.com / ai-assistant"
+      },
+      {
+        "active_users": 1,
         "new_users": 1,
         "sessions": 3,
         "engaged_sessions": 1,
@@ -954,17 +1100,6 @@
         "pageviews": 3,
         "sessionSourceMedium": "websearch.rakuten.co.jp / referral",
         "dimension": "websearch.rakuten.co.jp / referral"
-      },
-      {
-        "active_users": 2,
-        "new_users": 2,
-        "sessions": 2,
-        "engaged_sessions": 2,
-        "engagement_rate": 100.0,
-        "avg_session_sec": 258.4,
-        "pageviews": 6,
-        "sessionSourceMedium": "service.smt.docomo.ne.jp / referral",
-        "dimension": "service.smt.docomo.ne.jp / referral"
       },
       {
         "active_users": 1,
@@ -976,6 +1111,28 @@
         "pageviews": 1,
         "sessionSourceMedium": "duckduckgo / organic",
         "dimension": "duckduckgo / organic"
+      },
+      {
+        "active_users": 1,
+        "new_users": 0,
+        "sessions": 1,
+        "engaged_sessions": 1,
+        "engagement_rate": 100.0,
+        "avg_session_sec": 819.8,
+        "pageviews": 3,
+        "sessionSourceMedium": "map_popup / (not set)",
+        "dimension": "map_popup / (not set)"
+      },
+      {
+        "active_users": 1,
+        "new_users": 1,
+        "sessions": 1,
+        "engaged_sessions": 1,
+        "engagement_rate": 100.0,
+        "avg_session_sec": 6.6,
+        "pageviews": 1,
+        "sessionSourceMedium": "service.smt.docomo.ne.jp / referral",
+        "dimension": "service.smt.docomo.ne.jp / referral"
       },
       {
         "active_users": 0,
@@ -991,42 +1148,42 @@
     ],
     "landing_pages_7d": [
       {
-        "active_users": 204,
-        "new_users": 185,
-        "sessions": 266,
+        "active_users": 212,
+        "new_users": 191,
+        "sessions": 264,
         "engaged_sessions": 142,
-        "engagement_rate": 53.4,
-        "avg_session_sec": 201.7,
-        "pageviews": 413,
+        "engagement_rate": 53.8,
+        "avg_session_sec": 196.4,
+        "pageviews": 417,
         "landingPage": "/",
         "dimension": "/"
       },
       {
-        "active_users": 45,
-        "new_users": 34,
-        "sessions": 50,
-        "engaged_sessions": 50,
-        "engagement_rate": 100.0,
-        "avg_session_sec": 155.1,
-        "pageviews": 80,
-        "landingPage": "/fare",
-        "dimension": "/fare"
-      },
-      {
-        "active_users": 31,
-        "new_users": 31,
-        "sessions": 40,
-        "engaged_sessions": 25,
-        "engagement_rate": 62.5,
-        "avg_session_sec": 214.6,
-        "pageviews": 46,
+        "active_users": 50,
+        "new_users": 49,
+        "sessions": 58,
+        "engaged_sessions": 28,
+        "engagement_rate": 48.3,
+        "avg_session_sec": 157.9,
+        "pageviews": 65,
         "landingPage": "/ferry",
         "dimension": "/ferry"
       },
       {
-        "active_users": 9,
+        "active_users": 44,
+        "new_users": 34,
+        "sessions": 47,
+        "engaged_sessions": 47,
+        "engagement_rate": 100.0,
+        "avg_session_sec": 139.5,
+        "pageviews": 64,
+        "landingPage": "/fare",
+        "dimension": "/fare"
+      },
+      {
+        "active_users": 11,
         "new_users": 0,
-        "sessions": 12,
+        "sessions": 14,
         "engaged_sessions": 0,
         "engagement_rate": 0.0,
         "avg_session_sec": 0.0,
@@ -1035,13 +1192,13 @@
         "dimension": "(not set)"
       },
       {
-        "active_users": 5,
+        "active_users": 4,
         "new_users": 4,
-        "sessions": 6,
-        "engaged_sessions": 2,
-        "engagement_rate": 33.3,
-        "avg_session_sec": 138.6,
-        "pageviews": 9,
+        "sessions": 5,
+        "engaged_sessions": 3,
+        "engagement_rate": 60.0,
+        "avg_session_sec": 173.1,
+        "pageviews": 10,
         "landingPage": "/map",
         "dimension": "/map"
       },
@@ -1049,9 +1206,9 @@
         "active_users": 4,
         "new_users": 4,
         "sessions": 4,
-        "engaged_sessions": 2,
-        "engagement_rate": 50.0,
-        "avg_session_sec": 18.1,
+        "engaged_sessions": 1,
+        "engagement_rate": 25.0,
+        "avg_session_sec": 3.4,
         "pageviews": 4,
         "landingPage": "/without-car",
         "dimension": "/without-car"
@@ -1103,57 +1260,57 @@
     ],
     "pages_7d": [
       {
-        "active_users": 210,
-        "new_users": 185,
-        "sessions": 279,
-        "engaged_sessions": 149,
-        "engagement_rate": 53.4,
-        "avg_session_sec": 160.3,
-        "pageviews": 362,
+        "active_users": 216,
+        "new_users": 191,
+        "sessions": 274,
+        "engaged_sessions": 146,
+        "engagement_rate": 53.3,
+        "avg_session_sec": 159.4,
+        "pageviews": 359,
         "pagePath": "/",
         "dimension": "/"
       },
       {
-        "active_users": 65,
+        "active_users": 68,
         "new_users": 34,
-        "sessions": 82,
-        "engaged_sessions": 78,
-        "engagement_rate": 95.1,
-        "avg_session_sec": 149.6,
-        "pageviews": 103,
+        "sessions": 84,
+        "engaged_sessions": 80,
+        "engagement_rate": 95.2,
+        "avg_session_sec": 147.6,
+        "pageviews": 100,
         "pagePath": "/fare/",
         "dimension": "/fare/"
       },
       {
-        "active_users": 33,
-        "new_users": 31,
-        "sessions": 43,
-        "engaged_sessions": 26,
-        "engagement_rate": 60.5,
-        "avg_session_sec": 199.0,
-        "pageviews": 44,
+        "active_users": 52,
+        "new_users": 49,
+        "sessions": 63,
+        "engaged_sessions": 29,
+        "engagement_rate": 46.0,
+        "avg_session_sec": 144.9,
+        "pageviews": 63,
         "pagePath": "/ferry/",
         "dimension": "/ferry/"
       },
       {
-        "active_users": 26,
+        "active_users": 24,
         "new_users": 4,
-        "sessions": 29,
+        "sessions": 27,
         "engaged_sessions": 24,
-        "engagement_rate": 82.8,
-        "avg_session_sec": 174.2,
-        "pageviews": 36,
+        "engagement_rate": 88.9,
+        "avg_session_sec": 110.4,
+        "pageviews": 32,
         "pagePath": "/map/",
         "dimension": "/map/"
       },
       {
-        "active_users": 7,
+        "active_users": 6,
         "new_users": 4,
-        "sessions": 7,
-        "engaged_sessions": 5,
-        "engagement_rate": 71.4,
-        "avg_session_sec": 43.3,
-        "pageviews": 7,
+        "sessions": 6,
+        "engaged_sessions": 3,
+        "engagement_rate": 50.0,
+        "avg_session_sec": 40.1,
+        "pageviews": 6,
         "pagePath": "/without-car/",
         "dimension": "/without-car/"
       },
@@ -1204,59 +1361,81 @@
     ],
     "countries_7d": [
       {
-        "active_users": 202,
-        "new_users": 177,
-        "sessions": 279,
-        "engaged_sessions": 177,
-        "engagement_rate": 63.4,
-        "avg_session_sec": 204.3,
-        "pageviews": 439,
+        "active_users": 208,
+        "new_users": 184,
+        "sessions": 274,
+        "engaged_sessions": 173,
+        "engagement_rate": 63.1,
+        "avg_session_sec": 200.0,
+        "pageviews": 421,
         "country": "Japan",
         "dimension": "Japan"
       },
       {
-        "active_users": 30,
-        "new_users": 29,
-        "sessions": 39,
-        "engaged_sessions": 18,
-        "engagement_rate": 46.2,
-        "avg_session_sec": 177.4,
-        "pageviews": 41,
+        "active_users": 38,
+        "new_users": 36,
+        "sessions": 47,
+        "engaged_sessions": 21,
+        "engagement_rate": 44.7,
+        "avg_session_sec": 114.0,
+        "pageviews": 52,
         "country": "United States",
         "dimension": "United States"
       },
       {
-        "active_users": 15,
-        "new_users": 13,
-        "sessions": 16,
+        "active_users": 16,
+        "new_users": 14,
+        "sessions": 17,
         "engaged_sessions": 1,
-        "engagement_rate": 6.2,
-        "avg_session_sec": 49.6,
-        "pageviews": 16,
+        "engagement_rate": 5.9,
+        "avg_session_sec": 46.7,
+        "pageviews": 17,
         "country": "China",
         "dimension": "China"
       },
       {
         "active_users": 7,
+        "new_users": 6,
+        "sessions": 9,
+        "engaged_sessions": 3,
+        "engagement_rate": 33.3,
+        "avg_session_sec": 36.7,
+        "pageviews": 8,
+        "country": "Germany",
+        "dimension": "Germany"
+      },
+      {
+        "active_users": 7,
         "new_users": 7,
         "sessions": 7,
-        "engaged_sessions": 4,
-        "engagement_rate": 57.1,
-        "avg_session_sec": 101.6,
+        "engaged_sessions": 3,
+        "engagement_rate": 42.9,
+        "avg_session_sec": 63.3,
         "pageviews": 12,
         "country": "Hong Kong",
         "dimension": "Hong Kong"
       },
       {
-        "active_users": 4,
-        "new_users": 3,
+        "active_users": 5,
+        "new_users": 5,
         "sessions": 6,
-        "engaged_sessions": 3,
-        "engagement_rate": 50.0,
-        "avg_session_sec": 55.1,
+        "engaged_sessions": 2,
+        "engagement_rate": 33.3,
+        "avg_session_sec": 54.0,
+        "pageviews": 6,
+        "country": "United Kingdom",
+        "dimension": "United Kingdom"
+      },
+      {
+        "active_users": 5,
+        "new_users": 5,
+        "sessions": 5,
+        "engaged_sessions": 1,
+        "engagement_rate": 20.0,
+        "avg_session_sec": 0.2,
         "pageviews": 5,
-        "country": "Germany",
-        "dimension": "Germany"
+        "country": "Singapore",
+        "dimension": "Singapore"
       },
       {
         "active_users": 4,
@@ -1272,57 +1451,35 @@
       {
         "active_users": 3,
         "new_users": 3,
-        "sessions": 4,
-        "engaged_sessions": 0,
-        "engagement_rate": 0.0,
-        "avg_session_sec": 3.2,
-        "pageviews": 4,
-        "country": "United Kingdom",
-        "dimension": "United Kingdom"
-      },
-      {
-        "active_users": 3,
-        "new_users": 3,
-        "sessions": 3,
-        "engaged_sessions": 3,
-        "engagement_rate": 100.0,
-        "avg_session_sec": 314.4,
-        "pageviews": 6,
-        "country": "Canada",
-        "dimension": "Canada"
-      },
-      {
-        "active_users": 3,
-        "new_users": 3,
         "sessions": 3,
         "engaged_sessions": 1,
         "engagement_rate": 33.3,
-        "avg_session_sec": 2.3,
+        "avg_session_sec": 6.5,
         "pageviews": 3,
-        "country": "Singapore",
-        "dimension": "Singapore"
+        "country": "France",
+        "dimension": "France"
       },
       {
-        "active_users": 3,
-        "new_users": 3,
+        "active_users": 2,
+        "new_users": 1,
         "sessions": 3,
         "engaged_sessions": 2,
         "engagement_rate": 66.7,
-        "avg_session_sec": 282.1,
-        "pageviews": 5,
-        "country": "Thailand",
-        "dimension": "Thailand"
+        "avg_session_sec": 29.4,
+        "pageviews": 4,
+        "country": "Finland",
+        "dimension": "Finland"
       },
       {
         "active_users": 2,
         "new_users": 2,
-        "sessions": 3,
-        "engaged_sessions": 3,
+        "sessions": 2,
+        "engaged_sessions": 2,
         "engagement_rate": 100.0,
-        "avg_session_sec": 103.7,
-        "pageviews": 3,
-        "country": "Belgium",
-        "dimension": "Belgium"
+        "avg_session_sec": 410.0,
+        "pageviews": 5,
+        "country": "Canada",
+        "dimension": "Canada"
       },
       {
         "active_users": 2,
@@ -1330,10 +1487,10 @@
         "sessions": 2,
         "engaged_sessions": 1,
         "engagement_rate": 50.0,
-        "avg_session_sec": 7.4,
+        "avg_session_sec": 88.8,
         "pageviews": 2,
-        "country": "France",
-        "dimension": "France"
+        "country": "Ireland",
+        "dimension": "Ireland"
       },
       {
         "active_users": 2,
@@ -1356,6 +1513,17 @@
         "pageviews": 2,
         "country": "Sweden",
         "dimension": "Sweden"
+      },
+      {
+        "active_users": 2,
+        "new_users": 2,
+        "sessions": 2,
+        "engaged_sessions": 1,
+        "engagement_rate": 50.0,
+        "avg_session_sec": 186.3,
+        "pageviews": 2,
+        "country": "Thailand",
+        "dimension": "Thailand"
       },
       {
         "active_users": 1,
@@ -1383,12 +1551,23 @@
         "active_users": 1,
         "new_users": 1,
         "sessions": 1,
-        "engaged_sessions": 0,
-        "engagement_rate": 0.0,
-        "avg_session_sec": 0.5,
+        "engaged_sessions": 1,
+        "engagement_rate": 100.0,
+        "avg_session_sec": 14.6,
         "pageviews": 1,
-        "country": "(not set)",
-        "dimension": "(not set)"
+        "country": "Belgium",
+        "dimension": "Belgium"
+      },
+      {
+        "active_users": 1,
+        "new_users": 1,
+        "sessions": 1,
+        "engaged_sessions": 1,
+        "engagement_rate": 100.0,
+        "avg_session_sec": 389.2,
+        "pageviews": 1,
+        "country": "Croatia",
+        "dimension": "Croatia"
       },
       {
         "active_users": 1,
@@ -1400,60 +1579,38 @@
         "pageviews": 1,
         "country": "Ecuador",
         "dimension": "Ecuador"
-      },
-      {
-        "active_users": 1,
-        "new_users": 1,
-        "sessions": 1,
-        "engaged_sessions": 0,
-        "engagement_rate": 0.0,
-        "avg_session_sec": 3.8,
-        "pageviews": 1,
-        "country": "Egypt",
-        "dimension": "Egypt"
-      },
-      {
-        "active_users": 1,
-        "new_users": 1,
-        "sessions": 1,
-        "engaged_sessions": 0,
-        "engagement_rate": 0.0,
-        "avg_session_sec": 9.1,
-        "pageviews": 1,
-        "country": "Greece",
-        "dimension": "Greece"
       }
     ],
     "devices_7d": [
       {
-        "active_users": 158,
-        "new_users": 142,
-        "sessions": 228,
-        "engaged_sessions": 133,
-        "engagement_rate": 58.3,
-        "avg_session_sec": 205.5,
-        "pageviews": 351,
+        "active_users": 177,
+        "new_users": 160,
+        "sessions": 238,
+        "engaged_sessions": 132,
+        "engagement_rate": 55.5,
+        "avg_session_sec": 179.9,
+        "pageviews": 356,
         "deviceCategory": "mobile",
         "dimension": "mobile"
       },
       {
-        "active_users": 130,
-        "new_users": 121,
-        "sessions": 153,
-        "engaged_sessions": 87,
-        "engagement_rate": 56.9,
-        "avg_session_sec": 147.9,
-        "pageviews": 200,
+        "active_users": 136,
+        "new_users": 127,
+        "sessions": 158,
+        "engaged_sessions": 88,
+        "engagement_rate": 55.7,
+        "avg_session_sec": 151.9,
+        "pageviews": 203,
         "deviceCategory": "desktop",
         "dimension": "desktop"
       },
       {
         "active_users": 5,
         "new_users": 4,
-        "sessions": 6,
+        "sessions": 5,
         "engaged_sessions": 3,
-        "engagement_rate": 50.0,
-        "avg_session_sec": 307.8,
+        "engagement_rate": 60.0,
+        "avg_session_sec": 409.6,
         "pageviews": 11,
         "deviceCategory": "tablet",
         "dimension": "tablet"
@@ -1461,70 +1618,81 @@
     ],
     "country_channel_7d": [
       {
-        "active_users": 192,
-        "new_users": 167,
-        "sessions": 265,
-        "engaged_sessions": 173,
-        "engagement_rate": 65.3,
-        "avg_session_sec": 208.2,
-        "pageviews": 413,
+        "active_users": 197,
+        "new_users": 173,
+        "sessions": 259,
+        "engaged_sessions": 170,
+        "engagement_rate": 65.6,
+        "avg_session_sec": 206.5,
+        "pageviews": 398,
         "country": "Japan",
         "sessionDefaultChannelGroup": "Organic Search"
       },
       {
-        "active_users": 22,
-        "new_users": 21,
-        "sessions": 22,
+        "active_users": 28,
+        "new_users": 27,
+        "sessions": 28,
         "engaged_sessions": 7,
-        "engagement_rate": 31.8,
-        "avg_session_sec": 4.2,
-        "pageviews": 21,
+        "engagement_rate": 25.0,
+        "avg_session_sec": 3.1,
+        "pageviews": 27,
         "country": "United States",
         "sessionDefaultChannelGroup": "Direct"
       },
       {
-        "active_users": 13,
-        "new_users": 13,
-        "sessions": 13,
+        "active_users": 9,
+        "new_users": 9,
+        "sessions": 16,
+        "engaged_sessions": 12,
+        "engagement_rate": 75.0,
+        "avg_session_sec": 272.0,
+        "pageviews": 20,
+        "country": "United States",
+        "sessionDefaultChannelGroup": "Organic Search"
+      },
+      {
+        "active_users": 14,
+        "new_users": 14,
+        "sessions": 14,
         "engaged_sessions": 0,
         "engagement_rate": 0.0,
         "avg_session_sec": 0.4,
-        "pageviews": 13,
+        "pageviews": 14,
         "country": "China",
         "sessionDefaultChannelGroup": "Direct"
       },
       {
-        "active_users": 6,
-        "new_users": 6,
-        "sessions": 12,
-        "engaged_sessions": 9,
-        "engagement_rate": 75.0,
-        "avg_session_sec": 410.7,
-        "pageviews": 14,
-        "country": "United States",
-        "sessionDefaultChannelGroup": "Organic Search"
-      },
-      {
-        "active_users": 8,
-        "new_users": 8,
-        "sessions": 9,
+        "active_users": 10,
+        "new_users": 10,
+        "sessions": 11,
         "engaged_sessions": 2,
-        "engagement_rate": 22.2,
-        "avg_session_sec": 139.4,
-        "pageviews": 16,
+        "engagement_rate": 18.2,
+        "avg_session_sec": 114.0,
+        "pageviews": 18,
         "country": "Japan",
         "sessionDefaultChannelGroup": "Direct"
       },
       {
-        "active_users": 2,
-        "new_users": 2,
-        "sessions": 5,
+        "active_users": 5,
+        "new_users": 5,
+        "sessions": 6,
         "engaged_sessions": 2,
-        "engagement_rate": 40.0,
-        "avg_session_sec": 379.2,
+        "engagement_rate": 33.3,
+        "avg_session_sec": 5.5,
         "pageviews": 6,
-        "country": "United States",
-        "sessionDefaultChannelGroup": "AI Assistant"
+        "country": "Germany",
+        "sessionDefaultChannelGroup": "Direct"
+      },
+      {
+        "active_users": 5,
+        "new_users": 5,
+        "sessions": 5,
+        "engaged_sessions": 1,
+        "engagement_rate": 20.0,
+        "avg_session_sec": 0.2,
+        "pageviews": 5,
+        "country": "Singapore",
+        "sessionDefaultChannelGroup": "Direct"
       },
       {
         "active_users": 4,
@@ -1541,32 +1709,10 @@
         "active_users": 4,
         "new_users": 4,
         "sessions": 4,
-        "engaged_sessions": 3,
-        "engagement_rate": 75.0,
-        "avg_session_sec": 173.8,
-        "pageviews": 9,
-        "country": "Hong Kong",
-        "sessionDefaultChannelGroup": "Organic Search"
-      },
-      {
-        "active_users": 3,
-        "new_users": 3,
-        "sessions": 3,
-        "engaged_sessions": 3,
-        "engagement_rate": 100.0,
-        "avg_session_sec": 314.4,
-        "pageviews": 6,
-        "country": "Canada",
-        "sessionDefaultChannelGroup": "Organic Search"
-      },
-      {
-        "active_users": 3,
-        "new_users": 3,
-        "sessions": 3,
         "engaged_sessions": 1,
-        "engagement_rate": 33.3,
-        "avg_session_sec": 5.2,
-        "pageviews": 3,
+        "engagement_rate": 25.0,
+        "avg_session_sec": 4.5,
+        "pageviews": 4,
         "country": "Hong Kong",
         "sessionDefaultChannelGroup": "Direct"
       },
@@ -1576,9 +1722,9 @@
         "sessions": 3,
         "engaged_sessions": 1,
         "engagement_rate": 33.3,
-        "avg_session_sec": 2.3,
+        "avg_session_sec": 6.5,
         "pageviews": 3,
-        "country": "Singapore",
+        "country": "France",
         "sessionDefaultChannelGroup": "Direct"
       },
       {
@@ -1587,9 +1733,9 @@
         "sessions": 3,
         "engaged_sessions": 2,
         "engagement_rate": 66.7,
-        "avg_session_sec": 282.1,
-        "pageviews": 5,
-        "country": "Thailand",
+        "avg_session_sec": 141.7,
+        "pageviews": 8,
+        "country": "Hong Kong",
         "sessionDefaultChannelGroup": "Organic Search"
       },
       {
@@ -1598,20 +1744,20 @@
         "sessions": 3,
         "engaged_sessions": 0,
         "engagement_rate": 0.0,
-        "avg_session_sec": 4.3,
+        "avg_session_sec": 2.9,
         "pageviews": 3,
         "country": "United Kingdom",
         "sessionDefaultChannelGroup": "Direct"
       },
       {
         "active_users": 2,
-        "new_users": 2,
+        "new_users": 1,
         "sessions": 3,
-        "engaged_sessions": 3,
-        "engagement_rate": 100.0,
-        "avg_session_sec": 103.7,
-        "pageviews": 3,
-        "country": "Belgium",
+        "engaged_sessions": 2,
+        "engagement_rate": 66.7,
+        "avg_session_sec": 29.4,
+        "pageviews": 4,
+        "country": "Finland",
         "sessionDefaultChannelGroup": "Organic Search"
       },
       {
@@ -1620,21 +1766,10 @@
         "sessions": 3,
         "engaged_sessions": 2,
         "engagement_rate": 66.7,
-        "avg_session_sec": 11.0,
+        "avg_session_sec": 105.1,
         "pageviews": 3,
-        "country": "Germany",
-        "sessionDefaultChannelGroup": "Direct"
-      },
-      {
-        "active_users": 2,
-        "new_users": 2,
-        "sessions": 2,
-        "engaged_sessions": 1,
-        "engagement_rate": 50.0,
-        "avg_session_sec": 7.4,
-        "pageviews": 2,
-        "country": "France",
-        "sessionDefaultChannelGroup": "Direct"
+        "country": "United Kingdom",
+        "sessionDefaultChannelGroup": "Organic Search"
       },
       {
         "active_users": 2,
@@ -1642,10 +1777,10 @@
         "sessions": 2,
         "engaged_sessions": 2,
         "engagement_rate": 100.0,
-        "avg_session_sec": 258.4,
-        "pageviews": 6,
-        "country": "Japan",
-        "sessionDefaultChannelGroup": "Referral"
+        "avg_session_sec": 410.0,
+        "pageviews": 5,
+        "country": "Canada",
+        "sessionDefaultChannelGroup": "Organic Search"
       },
       {
         "active_users": 2,
@@ -1667,6 +1802,17 @@
         "avg_session_sec": 735.4,
         "pageviews": 2,
         "country": "Sweden",
+        "sessionDefaultChannelGroup": "Organic Search"
+      },
+      {
+        "active_users": 2,
+        "new_users": 2,
+        "sessions": 2,
+        "engaged_sessions": 1,
+        "engagement_rate": 50.0,
+        "avg_session_sec": 186.3,
+        "pageviews": 2,
+        "country": "Thailand",
         "sessionDefaultChannelGroup": "Organic Search"
       },
       {
@@ -1726,14 +1872,25 @@
       },
       {
         "active_users": 1,
+        "new_users": 0,
+        "sessions": 2,
+        "engaged_sessions": 1,
+        "engagement_rate": 50.0,
+        "avg_session_sec": 48.7,
+        "pageviews": 2,
+        "country": "United States",
+        "sessionDefaultChannelGroup": "AI Assistant"
+      },
+      {
+        "active_users": 1,
         "new_users": 1,
         "sessions": 1,
-        "engaged_sessions": 0,
-        "engagement_rate": 0.0,
-        "avg_session_sec": 0.5,
+        "engaged_sessions": 1,
+        "engagement_rate": 100.0,
+        "avg_session_sec": 14.6,
         "pageviews": 1,
-        "country": "(not set)",
-        "sessionDefaultChannelGroup": "Direct"
+        "country": "Belgium",
+        "sessionDefaultChannelGroup": "Organic Search"
       },
       {
         "active_users": 1,
@@ -1745,6 +1902,17 @@
         "pageviews": 0,
         "country": "China",
         "sessionDefaultChannelGroup": "Unassigned"
+      },
+      {
+        "active_users": 1,
+        "new_users": 1,
+        "sessions": 1,
+        "engaged_sessions": 1,
+        "engagement_rate": 100.0,
+        "avg_session_sec": 389.2,
+        "pageviews": 1,
+        "country": "Croatia",
+        "sessionDefaultChannelGroup": "Organic Search"
       },
       {
         "active_users": 1,
@@ -1778,36 +1946,25 @@
         "pageviews": 0,
         "country": "Germany",
         "sessionDefaultChannelGroup": "Unassigned"
-      },
-      {
-        "active_users": 1,
-        "new_users": 1,
-        "sessions": 1,
-        "engaged_sessions": 0,
-        "engagement_rate": 0.0,
-        "avg_session_sec": 9.1,
-        "pageviews": 1,
-        "country": "Greece",
-        "sessionDefaultChannelGroup": "Direct"
       }
     ],
     "period": {
-      "yesterday": "2026-12-21",
-      "previous_7d": "2026-12-08~2026-12-14",
-      "day_before": "2026-12-20",
-      "last_7d_start": "2026-12-15",
-      "last_7d_end": "2026-12-21",
-      "last_7d": "2026-12-15~2026-12-21"
+      "yesterday": "2026-12-22",
+      "previous_7d": "2026-12-09~2026-12-15",
+      "day_before": "2026-12-21",
+      "last_7d_start": "2026-12-16",
+      "last_7d_end": "2026-12-22",
+      "last_7d": "2026-12-16~2026-12-22"
     }
   },
   "aligned_period": false,
   "diagnostics": {
-    "collected_at": "2026-12-23T15:54:46.940769+08:00",
+    "collected_at": "2026-12-24T15:52:23.546608+08:00",
     "ga4_landing": {
       "current": {
         "period": {
-          "start": "2026-12-15",
-          "end": "2026-12-21"
+          "start": "2026-12-16",
+          "end": "2026-12-22"
         },
         "complete": true,
         "rows": [
@@ -1815,31 +1972,31 @@
             "keys": [
               "/"
             ],
-            "sessions": 266
-          },
-          {
-            "keys": [
-              "/fare"
-            ],
-            "sessions": 50
+            "sessions": 264
           },
           {
             "keys": [
               "/ferry"
             ],
-            "sessions": 40
+            "sessions": 58
+          },
+          {
+            "keys": [
+              "/fare"
+            ],
+            "sessions": 47
           },
           {
             "keys": [
               "(not set)"
             ],
-            "sessions": 12
+            "sessions": 14
           },
           {
             "keys": [
               "/map"
             ],
-            "sessions": 6
+            "sessions": 5
           },
           {
             "keys": [
@@ -1875,8 +2032,8 @@
       },
       "previous": {
         "period": {
-          "start": "2026-12-08",
-          "end": "2026-12-14"
+          "start": "2026-12-09",
+          "end": "2026-12-15"
         },
         "complete": true,
         "rows": [
@@ -1884,37 +2041,37 @@
             "keys": [
               "/"
             ],
-            "sessions": 254
+            "sessions": 260
           },
           {
             "keys": [
               "/fare"
             ],
-            "sessions": 46
+            "sessions": 41
           },
           {
             "keys": [
               "/ferry"
             ],
-            "sessions": 39
+            "sessions": 36
           },
           {
             "keys": [
               "(not set)"
             ],
-            "sessions": 17
+            "sessions": 16
           },
           {
             "keys": [
               "/without-car"
             ],
-            "sessions": 6
+            "sessions": 7
           },
           {
             "keys": [
               "/map"
             ],
-            "sessions": 4
+            "sessions": 6
           },
           {
             "keys": [
@@ -1952,8 +2109,8 @@
     "ga4_source": {
       "current": {
         "period": {
-          "start": "2026-12-15",
-          "end": "2026-12-21"
+          "start": "2026-12-16",
+          "end": "2026-12-22"
         },
         "complete": true,
         "rows": [
@@ -1961,35 +2118,29 @@
             "keys": [
               "google / organic"
             ],
-            "sessions": 242
+            "sessions": 248
           },
           {
             "keys": [
               "(direct) / (none)"
             ],
-            "sessions": 67
+            "sessions": 84
           },
           {
             "keys": [
               "yahoo / organic"
             ],
-            "sessions": 39
+            "sessions": 32
           },
           {
             "keys": [
               "bing / organic"
             ],
-            "sessions": 16
+            "sessions": 18
           },
           {
             "keys": [
               "openai / organic"
-            ],
-            "sessions": 7
-          },
-          {
-            "keys": [
-              "chatgpt.com / ai-assistant"
             ],
             "sessions": 6
           },
@@ -2001,15 +2152,15 @@
           },
           {
             "keys": [
-              "websearch.rakuten.co.jp / referral"
+              "chatgpt.com / ai-assistant"
             ],
             "sessions": 3
           },
           {
             "keys": [
-              "service.smt.docomo.ne.jp / referral"
+              "websearch.rakuten.co.jp / referral"
             ],
-            "sessions": 2
+            "sessions": 3
           },
           {
             "keys": [
@@ -2019,7 +2170,19 @@
           },
           {
             "keys": [
+              "map_popup / (not set)"
+            ],
+            "sessions": 1
+          },
+          {
+            "keys": [
               "openai / (not set)"
+            ],
+            "sessions": 1
+          },
+          {
+            "keys": [
+              "service.smt.docomo.ne.jp / referral"
             ],
             "sessions": 1
           }
@@ -2027,8 +2190,8 @@
       },
       "previous": {
         "period": {
-          "start": "2026-12-08",
-          "end": "2026-12-14"
+          "start": "2026-12-09",
+          "end": "2026-12-15"
         },
         "complete": true,
         "rows": [
@@ -2036,37 +2199,37 @@
             "keys": [
               "google / organic"
             ],
-            "sessions": 201
+            "sessions": 199
           },
           {
             "keys": [
               "(direct) / (none)"
             ],
-            "sessions": 78
+            "sessions": 72
           },
           {
             "keys": [
               "yahoo / organic"
             ],
-            "sessions": 46
+            "sessions": 51
           },
           {
             "keys": [
               "bing / organic"
             ],
-            "sessions": 19
+            "sessions": 18
+          },
+          {
+            "keys": [
+              "chatgpt.com / ai-assistant"
+            ],
+            "sessions": 11
           },
           {
             "keys": [
               "openai / organic"
             ],
             "sessions": 9
-          },
-          {
-            "keys": [
-              "chatgpt.com / ai-assistant"
-            ],
-            "sessions": 8
           },
           {
             "keys": [
@@ -2094,6 +2257,12 @@
           },
           {
             "keys": [
+              "service.smt.docomo.ne.jp / referral"
+            ],
+            "sessions": 1
+          },
+          {
+            "keys": [
               "tw.search.yahoo.com / referral"
             ],
             "sessions": 1
@@ -2104,8 +2273,8 @@
     "ga4_source_landing": {
       "current": {
         "period": {
-          "start": "2026-12-15",
-          "end": "2026-12-21"
+          "start": "2026-12-16",
+          "end": "2026-12-22"
         },
         "complete": true,
         "rows": [
@@ -2114,63 +2283,63 @@
               "/",
               "google / organic"
             ],
-            "sessions": 162
+            "sessions": 164
           },
           {
             "keys": [
               "/",
               "(direct) / (none)"
             ],
-            "sessions": 46
+            "sessions": 48
           },
           {
             "keys": [
               "/fare",
               "google / organic"
             ],
-            "sessions": 35
-          },
-          {
-            "keys": [
-              "/",
-              "yahoo / organic"
-            ],
-            "sessions": 29
+            "sessions": 34
           },
           {
             "keys": [
               "/ferry",
               "google / organic"
             ],
-            "sessions": 27
+            "sessions": 30
+          },
+          {
+            "keys": [
+              "/",
+              "yahoo / organic"
+            ],
+            "sessions": 25
+          },
+          {
+            "keys": [
+              "/ferry",
+              "(direct) / (none)"
+            ],
+            "sessions": 21
           },
           {
             "keys": [
               "/",
               "bing / organic"
             ],
-            "sessions": 11
+            "sessions": 13
           },
           {
             "keys": [
               "(not set)",
               "google / organic"
             ],
-            "sessions": 9
-          },
-          {
-            "keys": [
-              "/fare",
-              "yahoo / organic"
-            ],
-            "sessions": 8
+            "sessions": 11
           },
           {
             "keys": [
               "/",
               "openai / organic"
             ],
-            "sessions": 7
+            "sessions": 6
           },
           {
             "keys": [
@@ -2181,15 +2350,8 @@
           },
           {
             "keys": [
-              "/ferry",
-              "(direct) / (none)"
-            ],
-            "sessions": 6
-          },
-          {
-            "keys": [
-              "/",
-              "chatgpt.com / ai-assistant"
+              "/fare",
+              "yahoo / organic"
             ],
             "sessions": 5
           },
@@ -2199,6 +2361,20 @@
               "bing / organic"
             ],
             "sessions": 5
+          },
+          {
+            "keys": [
+              "/map",
+              "google / organic"
+            ],
+            "sessions": 4
+          },
+          {
+            "keys": [
+              "/",
+              "chatgpt.com / ai-assistant"
+            ],
+            "sessions": 3
           },
           {
             "keys": [
@@ -2223,8 +2399,8 @@
           },
           {
             "keys": [
-              "/map",
-              "google / organic"
+              "/without-car",
+              "(direct) / (none)"
             ],
             "sessions": 3
           },
@@ -2232,27 +2408,6 @@
             "keys": [
               "(not set)",
               "(not set)"
-            ],
-            "sessions": 2
-          },
-          {
-            "keys": [
-              "/map",
-              "(direct) / (none)"
-            ],
-            "sessions": 2
-          },
-          {
-            "keys": [
-              "/without-car",
-              "(direct) / (none)"
-            ],
-            "sessions": 2
-          },
-          {
-            "keys": [
-              "/without-car",
-              "google / organic"
             ],
             "sessions": 2
           },
@@ -2279,13 +2434,6 @@
           },
           {
             "keys": [
-              "/",
-              "service.smt.docomo.ne.jp / referral"
-            ],
-            "sessions": 1
-          },
-          {
-            "keys": [
               "/about",
               "(direct) / (none)"
             ],
@@ -2295,6 +2443,13 @@
             "keys": [
               "/about",
               "google / organic"
+            ],
+            "sessions": 1
+          },
+          {
+            "keys": [
+              "/fare",
+              "map_popup / (not set)"
             ],
             "sessions": 1
           },
@@ -2322,7 +2477,7 @@
           {
             "keys": [
               "/map",
-              "chatgpt.com / ai-assistant"
+              "(direct) / (none)"
             ],
             "sessions": 1
           },
@@ -2332,13 +2487,20 @@
               "(direct) / (none)"
             ],
             "sessions": 1
+          },
+          {
+            "keys": [
+              "/without-car",
+              "google / organic"
+            ],
+            "sessions": 1
           }
         ]
       },
       "previous": {
         "period": {
-          "start": "2026-12-08",
-          "end": "2026-12-14"
+          "start": "2026-12-09",
+          "end": "2026-12-15"
         },
         "complete": true,
         "rows": [
@@ -2347,56 +2509,56 @@
               "/",
               "google / organic"
             ],
-            "sessions": 133
+            "sessions": 138
           },
           {
             "keys": [
               "/",
               "(direct) / (none)"
             ],
-            "sessions": 55
+            "sessions": 50
           },
           {
             "keys": [
               "/",
               "yahoo / organic"
             ],
-            "sessions": 36
+            "sessions": 40
           },
           {
             "keys": [
               "/fare",
-              "google / organic"
-            ],
-            "sessions": 27
-          },
-          {
-            "keys": [
-              "/ferry",
               "google / organic"
             ],
             "sessions": 23
           },
           {
             "keys": [
+              "/ferry",
+              "google / organic"
+            ],
+            "sessions": 20
+          },
+          {
+            "keys": [
               "/",
               "bing / organic"
             ],
-            "sessions": 12
+            "sessions": 11
           },
           {
             "keys": [
               "/fare",
               "(direct) / (none)"
             ],
-            "sessions": 12
+            "sessions": 10
           },
           {
             "keys": [
               "(not set)",
               "google / organic"
             ],
-            "sessions": 10
+            "sessions": 9
           },
           {
             "keys": [
@@ -2410,6 +2572,13 @@
               "/fare",
               "yahoo / organic"
             ],
+            "sessions": 7
+          },
+          {
+            "keys": [
+              "/",
+              "chatgpt.com / ai-assistant"
+            ],
             "sessions": 6
           },
           {
@@ -2421,10 +2590,10 @@
           },
           {
             "keys": [
-              "/",
-              "chatgpt.com / ai-assistant"
+              "/without-car",
+              "google / organic"
             ],
-            "sessions": 4
+            "sessions": 5
           },
           {
             "keys": [
@@ -2436,13 +2605,6 @@
           {
             "keys": [
               "/map",
-              "google / organic"
-            ],
-            "sessions": 4
-          },
-          {
-            "keys": [
-              "/without-car",
               "google / organic"
             ],
             "sessions": 4
@@ -2540,6 +2702,13 @@
           },
           {
             "keys": [
+              "/",
+              "service.smt.docomo.ne.jp / referral"
+            ],
+            "sessions": 1
+          },
+          {
+            "keys": [
               "/about",
               "(direct) / (none)"
             ],
@@ -2570,6 +2739,20 @@
             "keys": [
               "/guides",
               "(direct) / (none)"
+            ],
+            "sessions": 1
+          },
+          {
+            "keys": [
+              "/map",
+              "(direct) / (none)"
+            ],
+            "sessions": 1
+          },
+          {
+            "keys": [
+              "/map",
+              "chatgpt.com / ai-assistant"
             ],
             "sessions": 1
           },
@@ -2611,73 +2794,73 @@
     {
       "source": "GA4",
       "metric": "活跃用户·日环比",
-      "current": 39,
-      "previous": 48,
-      "change": "-18.8%",
-      "window": "2026-12-21 对 2026-12-20（America/Los_Angeles）",
+      "current": 60,
+      "previous": 39,
+      "change": "+53.8%",
+      "window": "2026-12-22 对 2026-12-21（America/Los_Angeles）",
       "status": "可比较"
     },
     {
       "source": "GA4",
       "metric": "会话·日环比",
-      "current": 45,
-      "previous": 68,
-      "change": "-33.8%",
-      "window": "2026-12-21 对 2026-12-20（America/Los_Angeles）",
+      "current": 68,
+      "previous": 45,
+      "change": "+51.1%",
+      "window": "2026-12-22 对 2026-12-21（America/Los_Angeles）",
       "status": "可比较"
     },
     {
       "source": "GA4",
       "metric": "页面浏览·日环比",
-      "current": 63,
-      "previous": 92,
-      "change": "-31.5%",
-      "window": "2026-12-21 对 2026-12-20（America/Los_Angeles）",
+      "current": 99,
+      "previous": 63,
+      "change": "+57.1%",
+      "window": "2026-12-22 对 2026-12-21（America/Los_Angeles）",
       "status": "可比较"
     },
     {
       "source": "GA4",
       "metric": "参与率·日环比",
-      "current": 62.2,
-      "previous": 63.2,
-      "change": "-1.00个百分点",
-      "window": "2026-12-21 对 2026-12-20（America/Los_Angeles）",
+      "current": 45.6,
+      "previous": 62.2,
+      "change": "-16.60个百分点",
+      "window": "2026-12-22 对 2026-12-21（America/Los_Angeles）",
       "status": "可比较"
     },
     {
       "source": "GA4",
       "metric": "活跃用户·周环比",
-      "current": 293,
-      "previous": 285,
-      "change": "+2.8%",
-      "window": "2026-12-15~2026-12-21 对 2026-12-08~2026-12-14",
+      "current": 318,
+      "previous": 280,
+      "change": "+13.6%",
+      "window": "2026-12-16~2026-12-22 对 2026-12-09~2026-12-15",
       "status": "可比较"
     },
     {
       "source": "GA4",
       "metric": "会话·周环比",
-      "current": 388,
+      "current": 402,
       "previous": 371,
-      "change": "+4.6%",
-      "window": "2026-12-15~2026-12-21 对 2026-12-08~2026-12-14",
+      "change": "+8.4%",
+      "window": "2026-12-16~2026-12-22 对 2026-12-09~2026-12-15",
       "status": "可比较"
     },
     {
       "source": "GA4",
       "metric": "自然搜索会话·周环比",
       "current": 308,
-      "previous": 279,
-      "change": "+10.4%",
-      "window": "2026-12-15~2026-12-21 对 2026-12-08~2026-12-14",
+      "previous": 281,
+      "change": "+9.6%",
+      "window": "2026-12-16~2026-12-22 对 2026-12-09~2026-12-15",
       "status": "可比较"
     },
     {
       "source": "GA4",
       "metric": "AI渠道活跃用户·周环比",
-      "current": 2,
-      "previous": 6,
-      "change": "-66.7%",
-      "window": "2026-12-15~2026-12-21 对 2026-12-08~2026-12-14",
+      "current": 1,
+      "previous": 8,
+      "change": "-87.5%",
+      "window": "2026-12-16~2026-12-22 对 2026-12-09~2026-12-15",
       "status": "可比较"
     },
     {
@@ -2739,7 +2922,7 @@
     {
       "service": "GA4",
       "status": "已取数",
-      "evidence": "属性538426834；时区America/Los_Angeles；完整日2026-12-21",
+      "evidence": "属性538426834；时区America/Los_Angeles；完整日2026-12-22",
       "action": "按完整周期比较，不把活跃用户直接称作真人"
     },
     {
@@ -2763,18 +2946,17 @@
     {
       "service": "Klook等分销",
       "status": "GA4点击可查；订单收益未接入",
-      "evidence": "最新完整日affiliate_click=1；不等同订单或佣金",
+      "evidence": "最新完整日affiliate_click=4；不等同订单或佣金",
       "action": "看分销点击变化；订单/佣金必须来自平台后台"
     }
   ],
   "analysis": {
     "card_findings": [
-      "减少集中在直接访问78→67次；这里比较访问次数，不把各渠道人数相加。"
+      "本周活跃访客280→318（+13.6%）。"
     ],
     "judgment": "尚不足以判定变化原因；我会继续自动补齐对比数据。",
     "findings": [
-      "本周活跃访客285→293（+2.8%）。",
-      "减少集中在直接访问78→67次；这里比较访问次数，不把各渠道人数相加。"
+      "本周活跃访客280→318（+13.6%）。"
     ],
     "agent_actions": [
       "已核验/without-car、/guides可打开，未见禁止收录标记。",
@@ -2783,16 +2965,7 @@
     "user_actions": [
       "Google只读授权已失效，需要你重新登录授权。"
     ],
-    "evidence": [
-      {
-        "key": "Direct",
-        "current": 67,
-        "previous": 78,
-        "delta": -11,
-        "source": "GA4 channel",
-        "metric": "sessions"
-      }
-    ],
+    "evidence": [],
     "gaps": [
       "gsc_pages",
       "gsc_queries",
@@ -2816,27 +2989,45 @@
     ],
     "landing_source_changes": [
       {
-        "key": "/ ← (direct) / (none)",
-        "current": 46,
-        "previous": 55,
-        "delta": -9
+        "key": "/ ← yahoo / organic",
+        "current": 25,
+        "previous": 40,
+        "delta": -15
       },
       {
-        "key": "/ ← yahoo / organic",
-        "current": 29,
-        "previous": 36,
-        "delta": -7
+        "key": "/without-car ← google / organic",
+        "current": 1,
+        "previous": 5,
+        "delta": -4
       },
       {
         "key": "/fare ← (direct) / (none)",
         "current": 6,
-        "previous": 12,
-        "delta": -6
+        "previous": 10,
+        "delta": -4
+      },
+      {
+        "key": "/ ← chatgpt.com / ai-assistant",
+        "current": 3,
+        "previous": 6,
+        "delta": -3
       },
       {
         "key": "/ ← openai / organic",
-        "current": 7,
+        "current": 6,
         "previous": 9,
+        "delta": -3
+      },
+      {
+        "key": "(not set) ← duckduckgo / organic",
+        "current": 0,
+        "previous": 2,
+        "delta": -2
+      },
+      {
+        "key": "/fare ← yahoo / organic",
+        "current": 5,
+        "previous": 7,
         "delta": -2
       },
       {
@@ -2852,76 +3043,16 @@
         "delta": -2
       },
       {
-        "key": "/without-car ← google / organic",
-        "current": 2,
-        "previous": 4,
-        "delta": -2
-      },
-      {
-        "key": "(not set) ← duckduckgo / organic",
-        "current": 0,
-        "previous": 2,
-        "delta": -2
-      },
-      {
         "key": "/ferry ← chatgpt.com / ai-assistant",
         "current": 0,
         "previous": 2,
         "delta": -2
       },
       {
-        "key": "/ ← bing / organic",
-        "current": 11,
-        "previous": 12,
-        "delta": -1
-      },
-      {
-        "key": "/ferry ← tw.search.yahoo.com / referral",
-        "current": 0,
-        "previous": 1,
-        "delta": -1
-      },
-      {
-        "key": "/ferry ← yahoo / organic",
-        "current": 1,
-        "previous": 2,
-        "delta": -1
-      },
-      {
-        "key": "/fare ← chatgpt.com / ai-assistant",
-        "current": 0,
-        "previous": 1,
-        "delta": -1
-      },
-      {
-        "key": "(not set) ← bing / organic",
-        "current": 0,
-        "previous": 1,
-        "delta": -1
-      },
-      {
-        "key": "/ ← duckduckgo / organic",
-        "current": 0,
-        "previous": 1,
-        "delta": -1
-      },
-      {
-        "key": "/map ← google / organic",
-        "current": 3,
-        "previous": 4,
-        "delta": -1
-      },
-      {
-        "key": "(not set) ← chatgpt.com / ai-assistant",
-        "current": 0,
-        "previous": 1,
-        "delta": -1
-      },
-      {
-        "key": "/guides ← (direct) / (none)",
-        "current": 0,
-        "previous": 1,
-        "delta": -1
+        "key": "/ ← (direct) / (none)",
+        "current": 48,
+        "previous": 50,
+        "delta": -2
       },
       {
         "key": "/resources ← yahoo / organic",
@@ -2936,9 +3067,45 @@
         "delta": -1
       },
       {
-        "key": "(not set) ← google / organic",
-        "current": 9,
-        "previous": 10,
+        "key": "(not set) ← chatgpt.com / ai-assistant",
+        "current": 0,
+        "previous": 1,
+        "delta": -1
+      },
+      {
+        "key": "/map ← chatgpt.com / ai-assistant",
+        "current": 0,
+        "previous": 1,
+        "delta": -1
+      },
+      {
+        "key": "/ferry ← yahoo / organic",
+        "current": 1,
+        "previous": 2,
+        "delta": -1
+      },
+      {
+        "key": "/ ← service.smt.docomo.ne.jp / referral",
+        "current": 0,
+        "previous": 1,
+        "delta": -1
+      },
+      {
+        "key": "/guides ← (direct) / (none)",
+        "current": 0,
+        "previous": 1,
+        "delta": -1
+      },
+      {
+        "key": "/fare ← chatgpt.com / ai-assistant",
+        "current": 0,
+        "previous": 1,
+        "delta": -1
+      },
+      {
+        "key": "/ ← duckduckgo / organic",
+        "current": 0,
+        "previous": 1,
         "delta": -1
       },
       {
@@ -2948,7 +3115,49 @@
         "delta": -1
       },
       {
+        "key": "(not set) ← bing / organic",
+        "current": 0,
+        "previous": 1,
+        "delta": -1
+      },
+      {
+        "key": "/ferry ← tw.search.yahoo.com / referral",
+        "current": 0,
+        "previous": 1,
+        "delta": -1
+      },
+      {
+        "key": "(not set) ← yahoo / organic",
+        "current": 1,
+        "previous": 1,
+        "delta": 0
+      },
+      {
+        "key": "/ ← (not set)",
+        "current": 1,
+        "previous": 1,
+        "delta": 0
+      },
+      {
+        "key": "/map ← (direct) / (none)",
+        "current": 1,
+        "previous": 1,
+        "delta": 0
+      },
+      {
+        "key": "/map ← google / organic",
+        "current": 4,
+        "previous": 4,
+        "delta": 0
+      },
+      {
         "key": "/ferry ← duckduckgo / organic",
+        "current": 1,
+        "previous": 1,
+        "delta": 0
+      },
+      {
+        "key": "/trekking ← (direct) / (none)",
         "current": 1,
         "previous": 1,
         "delta": 0
@@ -2966,43 +3175,7 @@
         "delta": 0
       },
       {
-        "key": "/without-car ← (direct) / (none)",
-        "current": 2,
-        "previous": 2,
-        "delta": 0
-      },
-      {
-        "key": "(not set) ← yahoo / organic",
-        "current": 1,
-        "previous": 1,
-        "delta": 0
-      },
-      {
-        "key": "/trekking ← (direct) / (none)",
-        "current": 1,
-        "previous": 1,
-        "delta": 0
-      },
-      {
-        "key": "/ ← (not set)",
-        "current": 1,
-        "previous": 1,
-        "delta": 0
-      },
-      {
-        "key": "/ ← chatgpt.com / ai-assistant",
-        "current": 5,
-        "previous": 4,
-        "delta": 1
-      },
-      {
-        "key": "/map ← chatgpt.com / ai-assistant",
-        "current": 1,
-        "previous": 0,
-        "delta": 1
-      },
-      {
-        "key": "/fare ← service.smt.docomo.ne.jp / referral",
+        "key": "/about ← google / organic",
         "current": 1,
         "previous": 0,
         "delta": 1
@@ -3014,43 +3187,37 @@
         "delta": 1
       },
       {
-        "key": "/ ← service.smt.docomo.ne.jp / referral",
+        "key": "/without-car ← (direct) / (none)",
+        "current": 3,
+        "previous": 2,
+        "delta": 1
+      },
+      {
+        "key": "/fare ← map_popup / (not set)",
         "current": 1,
         "previous": 0,
         "delta": 1
       },
       {
-        "key": "/about ← google / organic",
+        "key": "/fare ← service.smt.docomo.ne.jp / referral",
         "current": 1,
         "previous": 0,
         "delta": 1
       },
       {
-        "key": "/map ← (direct) / (none)",
-        "current": 2,
-        "previous": 0,
+        "key": "/ ← bing / organic",
+        "current": 13,
+        "previous": 11,
         "delta": 2
       },
       {
-        "key": "/ferry ← (direct) / (none)",
-        "current": 6,
-        "previous": 4,
-        "delta": 2
-      },
-      {
-        "key": "/fare ← yahoo / organic",
-        "current": 8,
-        "previous": 6,
+        "key": "(not set) ← google / organic",
+        "current": 11,
+        "previous": 9,
         "delta": 2
       },
       {
         "key": "/guides/yakushima-rainy-day ← (direct) / (none)",
-        "current": 3,
-        "previous": 0,
-        "delta": 3
-      },
-      {
-        "key": "/guides/yakushima-where-to-stay ← google / organic",
         "current": 3,
         "previous": 0,
         "delta": 3
@@ -3062,52 +3229,64 @@
         "delta": 3
       },
       {
+        "key": "/guides/yakushima-where-to-stay ← google / organic",
+        "current": 3,
+        "previous": 0,
+        "delta": 3
+      },
+      {
         "key": "/ferry ← google / organic",
-        "current": 27,
-        "previous": 23,
-        "delta": 4
+        "current": 30,
+        "previous": 20,
+        "delta": 10
       },
       {
         "key": "/fare ← google / organic",
-        "current": 35,
-        "previous": 27,
-        "delta": 8
+        "current": 34,
+        "previous": 23,
+        "delta": 11
+      },
+      {
+        "key": "/ferry ← (direct) / (none)",
+        "current": 21,
+        "previous": 4,
+        "delta": 17
       },
       {
         "key": "/ ← google / organic",
-        "current": 162,
-        "previous": 133,
-        "delta": 29
+        "current": 164,
+        "previous": 138,
+        "delta": 26
       }
     ],
     "periods": {
       "ga4": {
-        "yesterday": "2026-12-21",
-        "previous_7d": "2026-12-08~2026-12-14",
-        "day_before": "2026-12-20",
-        "last_7d_start": "2026-12-15",
-        "last_7d_end": "2026-12-21",
-        "last_7d": "2026-12-15~2026-12-21"
+        "yesterday": "2026-12-22",
+        "previous_7d": "2026-12-09~2026-12-15",
+        "day_before": "2026-12-21",
+        "last_7d_start": "2026-12-16",
+        "last_7d_end": "2026-12-22",
+        "last_7d": "2026-12-16~2026-12-22"
       },
       "gsc": {}
     },
     "landing_changes": [
       {
+        "key": "/without-car",
+        "current": 4,
+        "previous": 7,
+        "delta": -3
+      },
+      {
         "key": "(not set)",
-        "current": 12,
-        "previous": 17,
-        "delta": -5
+        "current": 14,
+        "previous": 16,
+        "delta": -2
       },
       {
         "key": "/intro",
         "current": 0,
         "previous": 2,
-        "delta": -2
-      },
-      {
-        "key": "/without-car",
-        "current": 4,
-        "previous": 6,
         "delta": -2
       },
       {
@@ -3123,28 +3302,22 @@
         "delta": -1
       },
       {
+        "key": "/map",
+        "current": 5,
+        "previous": 6,
+        "delta": -1
+      },
+      {
         "key": "/trekking",
         "current": 1,
         "previous": 1,
         "delta": 0
       },
       {
-        "key": "/ferry",
-        "current": 40,
-        "previous": 39,
-        "delta": 1
-      },
-      {
         "key": "/about",
         "current": 2,
         "previous": 1,
         "delta": 1
-      },
-      {
-        "key": "/map",
-        "current": 6,
-        "previous": 4,
-        "delta": 2
       },
       {
         "key": "/guides/yakushima-where-to-stay",
@@ -3159,30 +3332,36 @@
         "delta": 3
       },
       {
-        "key": "/fare",
-        "current": 50,
-        "previous": 46,
+        "key": "/",
+        "current": 264,
+        "previous": 260,
         "delta": 4
       },
       {
-        "key": "/",
-        "current": 266,
-        "previous": 254,
-        "delta": 12
+        "key": "/fare",
+        "current": 47,
+        "previous": 41,
+        "delta": 6
+      },
+      {
+        "key": "/ferry",
+        "current": 58,
+        "previous": 36,
+        "delta": 22
       }
     ],
     "source_changes": [
       {
-        "key": "(direct) / (none)",
-        "current": 67,
-        "previous": 78,
-        "delta": -11
+        "key": "yahoo / organic",
+        "current": 32,
+        "previous": 51,
+        "delta": -19
       },
       {
-        "key": "yahoo / organic",
-        "current": 39,
-        "previous": 46,
-        "delta": -7
+        "key": "chatgpt.com / ai-assistant",
+        "current": 3,
+        "previous": 11,
+        "delta": -8
       },
       {
         "key": "duckduckgo / organic",
@@ -3191,28 +3370,16 @@
         "delta": -3
       },
       {
-        "key": "bing / organic",
-        "current": 16,
-        "previous": 19,
+        "key": "openai / organic",
+        "current": 6,
+        "previous": 9,
         "delta": -3
       },
       {
-        "key": "chatgpt.com / ai-assistant",
-        "current": 6,
-        "previous": 8,
-        "delta": -2
-      },
-      {
-        "key": "openai / organic",
-        "current": 7,
-        "previous": 9,
-        "delta": -2
-      },
-      {
-        "key": "map_popup / (not set)",
+        "key": "tw.search.yahoo.com / referral",
         "current": 0,
-        "previous": 2,
-        "delta": -2
+        "previous": 1,
+        "delta": -1
       },
       {
         "key": "search.fenrir-inc.com / referral",
@@ -3221,10 +3388,22 @@
         "delta": -1
       },
       {
-        "key": "tw.search.yahoo.com / referral",
-        "current": 0,
-        "previous": 1,
+        "key": "map_popup / (not set)",
+        "current": 1,
+        "previous": 2,
         "delta": -1
+      },
+      {
+        "key": "bing / organic",
+        "current": 18,
+        "previous": 18,
+        "delta": 0
+      },
+      {
+        "key": "service.smt.docomo.ne.jp / referral",
+        "current": 1,
+        "previous": 1,
+        "delta": 0
       },
       {
         "key": "(not set)",
@@ -3239,29 +3418,29 @@
         "delta": 1
       },
       {
-        "key": "service.smt.docomo.ne.jp / referral",
-        "current": 2,
-        "previous": 0,
-        "delta": 2
-      },
-      {
         "key": "websearch.rakuten.co.jp / referral",
         "current": 3,
         "previous": 0,
         "delta": 3
       },
       {
+        "key": "(direct) / (none)",
+        "current": 84,
+        "previous": 72,
+        "delta": 12
+      },
+      {
         "key": "google / organic",
-        "current": 242,
-        "previous": 201,
-        "delta": 41
+        "current": 248,
+        "previous": 199,
+        "delta": 49
       }
     ],
     "gsc_page_changes": [],
     "gsc_visible_query_changes": []
   },
   "daily_actions": [
-    "减少集中在直接访问78→67次；这里比较访问次数，不把各渠道人数相加。",
+    "本周活跃访客280→318（+13.6%）。",
     "尚不足以判定变化原因；我会继续自动补齐对比数据。",
     "已核验/without-car、/guides可打开，未见禁止收录标记。",
     "页面/搜索词对比尚有缺项，已记录缺口；自动任务下轮继续采集，不需要你查表。"
