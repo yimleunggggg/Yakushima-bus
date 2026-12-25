@@ -1,6 +1,6 @@
 {
   "fetched_at": "2026-12-25",
-  "fetched_at_iso": "2026-12-25T16:05:13.387248+08:00",
+  "fetched_at_iso": "2026-12-25T16:09:47.339095+08:00",
   "gsc_7d": {
     "error": "OAuth refresh 失败: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
   },
@@ -1665,7 +1665,7 @@
   },
   "aligned_period": false,
   "diagnostics": {
-    "collected_at": "2026-12-25T16:05:22.448084+08:00",
+    "collected_at": "2026-12-25T16:09:52.071437+08:00",
     "ga4_landing": {
       "current": {
         "period": {
@@ -2731,12 +2731,6 @@
         "delta": -4
       },
       {
-        "key": "(not set) ← (not set)",
-        "current": 0,
-        "previous": 3,
-        "delta": -3
-      },
-      {
         "key": "/guides/yakushima-rainy-day ← (direct) / (none)",
         "current": 0,
         "previous": 3,
@@ -2749,19 +2743,31 @@
         "delta": -3
       },
       {
-        "key": "/ ← (not set)",
+        "key": "(not set) ← (not set)",
+        "current": 0,
+        "previous": 3,
+        "delta": -3
+      },
+      {
+        "key": "/ ← map_popup / (not set)",
         "current": 0,
         "previous": 2,
         "delta": -2
       },
       {
-        "key": "(not set) ← duckduckgo / organic",
+        "key": "/trekking ← (direct) / (none)",
         "current": 0,
         "previous": 2,
         "delta": -2
       },
       {
         "key": "/ferry ← duckduckgo / organic",
+        "current": 0,
+        "previous": 2,
+        "delta": -2
+      },
+      {
+        "key": "(not set) ← duckduckgo / organic",
         "current": 0,
         "previous": 2,
         "delta": -2
@@ -2779,19 +2785,31 @@
         "delta": -2
       },
       {
-        "key": "/trekking ← (direct) / (none)",
+        "key": "/ ← (not set)",
         "current": 0,
         "previous": 2,
         "delta": -2
       },
       {
-        "key": "/ ← map_popup / (not set)",
+        "key": "/ ← service.smt.docomo.ne.jp / referral",
         "current": 0,
-        "previous": 2,
-        "delta": -2
+        "previous": 1,
+        "delta": -1
       },
       {
-        "key": "/map ← chatgpt.com / ai-assistant",
+        "key": "/ ← bing / organic",
+        "current": 12,
+        "previous": 13,
+        "delta": -1
+      },
+      {
+        "key": "/guides/yakushima-where-to-stay ← google / organic",
+        "current": 1,
+        "previous": 2,
+        "delta": -1
+      },
+      {
+        "key": "/ ← duckduckgo / organic",
         "current": 0,
         "previous": 1,
         "delta": -1
@@ -2809,7 +2827,7 @@
         "delta": -1
       },
       {
-        "key": "/guides ← (direct) / (none)",
+        "key": "/map ← chatgpt.com / ai-assistant",
         "current": 0,
         "previous": 1,
         "delta": -1
@@ -2821,31 +2839,13 @@
         "delta": -1
       },
       {
-        "key": "/ ← service.smt.docomo.ne.jp / referral",
+        "key": "/guides ← (direct) / (none)",
         "current": 0,
         "previous": 1,
-        "delta": -1
-      },
-      {
-        "key": "/guides/yakushima-where-to-stay ← google / organic",
-        "current": 1,
-        "previous": 2,
         "delta": -1
       },
       {
         "key": "/ ← search.fenrir-inc.com / referral",
-        "current": 0,
-        "previous": 1,
-        "delta": -1
-      },
-      {
-        "key": "/ ← bing / organic",
-        "current": 12,
-        "previous": 13,
-        "delta": -1
-      },
-      {
-        "key": "/ ← duckduckgo / organic",
         "current": 0,
         "previous": 1,
         "delta": -1
@@ -2863,7 +2863,13 @@
         "delta": 0
       },
       {
-        "key": "/about ← google / organic",
+        "key": "/fare ← (direct) / (none)",
+        "current": 4,
+        "previous": 3,
+        "delta": 1
+      },
+      {
+        "key": "/fare ← bing / organic",
         "current": 1,
         "previous": 0,
         "delta": 1
@@ -2875,33 +2881,45 @@
         "delta": 1
       },
       {
-        "key": "/fare ← map_popup / (not set)",
-        "current": 1,
-        "previous": 0,
-        "delta": 1
-      },
-      {
         "key": "/about ← (direct) / (none)",
         "current": 2,
         "previous": 1,
         "delta": 1
       },
       {
-        "key": " ← google / organic",
+        "key": "/ferry ← ecosia.org / organic",
         "current": 1,
         "previous": 0,
         "delta": 1
       },
       {
-        "key": "/fare ← bing / organic",
+        "key": "/ferry ← (not set)",
         "current": 1,
         "previous": 0,
         "delta": 1
       },
       {
-        "key": "/fare ← (direct) / (none)",
-        "current": 4,
-        "previous": 3,
+        "key": "(not set) ← google / organic",
+        "current": 11,
+        "previous": 10,
+        "delta": 1
+      },
+      {
+        "key": "/fare ← service.smt.docomo.ne.jp / referral",
+        "current": 1,
+        "previous": 0,
+        "delta": 1
+      },
+      {
+        "key": "/about ← google / organic",
+        "current": 1,
+        "previous": 0,
+        "delta": 1
+      },
+      {
+        "key": "/ferry ← bing / organic",
+        "current": 5,
+        "previous": 4,
         "delta": 1
       },
       {
@@ -2917,31 +2935,13 @@
         "delta": 1
       },
       {
-        "key": "/ferry ← ecosia.org / organic",
+        "key": " ← google / organic",
         "current": 1,
         "previous": 0,
         "delta": 1
       },
       {
-        "key": "(not set) ← google / organic",
-        "current": 11,
-        "previous": 10,
-        "delta": 1
-      },
-      {
-        "key": "/ferry ← (not set)",
-        "current": 1,
-        "previous": 0,
-        "delta": 1
-      },
-      {
-        "key": "/ferry ← bing / organic",
-        "current": 5,
-        "previous": 4,
-        "delta": 1
-      },
-      {
-        "key": "/fare ← service.smt.docomo.ne.jp / referral",
+        "key": "/fare ← map_popup / (not set)",
         "current": 1,
         "previous": 0,
         "delta": 1
@@ -3032,15 +3032,15 @@
         "delta": -2
       },
       {
-        "key": "/guides/yakushima-where-to-stay",
-        "current": 1,
-        "previous": 2,
+        "key": "/resources",
+        "current": 0,
+        "previous": 1,
         "delta": -1
       },
       {
-        "key": "/without-car",
-        "current": 4,
-        "previous": 5,
+        "key": "/guides/yakushima-where-to-stay",
+        "current": 1,
+        "previous": 2,
         "delta": -1
       },
       {
@@ -3050,13 +3050,13 @@
         "delta": -1
       },
       {
-        "key": "/intro",
-        "current": 0,
-        "previous": 1,
+        "key": "/without-car",
+        "current": 4,
+        "previous": 5,
         "delta": -1
       },
       {
-        "key": "/resources",
+        "key": "/intro",
         "current": 0,
         "previous": 1,
         "delta": -1
@@ -3124,12 +3124,6 @@
         "delta": -3
       },
       {
-        "key": "map_popup / (not set)",
-        "current": 1,
-        "previous": 2,
-        "delta": -1
-      },
-      {
         "key": "search.fenrir-inc.com / referral",
         "current": 0,
         "previous": 1,
@@ -3142,10 +3136,10 @@
         "delta": -1
       },
       {
-        "key": "(not set)",
-        "current": 5,
-        "previous": 5,
-        "delta": 0
+        "key": "map_popup / (not set)",
+        "current": 1,
+        "previous": 2,
+        "delta": -1
       },
       {
         "key": "service.smt.docomo.ne.jp / referral",
@@ -3154,9 +3148,15 @@
         "delta": 0
       },
       {
-        "key": "openai / (not set)",
-        "current": 1,
-        "previous": 0,
+        "key": "(not set)",
+        "current": 5,
+        "previous": 5,
+        "delta": 0
+      },
+      {
+        "key": "bing / organic",
+        "current": 18,
+        "previous": 17,
         "delta": 1
       },
       {
@@ -3166,9 +3166,9 @@
         "delta": 1
       },
       {
-        "key": "bing / organic",
-        "current": 18,
-        "previous": 17,
+        "key": "openai / (not set)",
+        "current": 1,
+        "previous": 0,
         "delta": 1
       },
       {
