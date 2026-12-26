@@ -1,6 +1,6 @@
 {
   "fetched_at": "2026-12-26",
-  "fetched_at_iso": "2026-12-26T15:48:50.346961+08:00",
+  "fetched_at_iso": "2026-12-26T15:52:57.125469+08:00",
   "gsc_7d": {
     "error": "OAuth refresh 失败: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
   },
@@ -1636,7 +1636,7 @@
   },
   "aligned_period": false,
   "diagnostics": {
-    "collected_at": "2026-12-26T15:48:58.521982+08:00",
+    "collected_at": "2026-12-26T15:53:01.323000+08:00",
     "ga4_landing": {
       "current": {
         "period": {
@@ -2649,6 +2649,12 @@
         "delta": -4
       },
       {
+        "key": "/guides/yakushima-rainy-day ← (direct) / (none)",
+        "current": 0,
+        "previous": 3,
+        "delta": -3
+      },
+      {
         "key": "(not set) ← (not set)",
         "current": 0,
         "previous": 3,
@@ -2661,25 +2667,7 @@
         "delta": -3
       },
       {
-        "key": "/guides/yakushima-rainy-day ← (direct) / (none)",
-        "current": 0,
-        "previous": 3,
-        "delta": -3
-      },
-      {
         "key": "/ ← (not set)",
-        "current": 0,
-        "previous": 2,
-        "delta": -2
-      },
-      {
-        "key": "/fare ← yahoo / organic",
-        "current": 4,
-        "previous": 6,
-        "delta": -2
-      },
-      {
-        "key": "/trekking ← (direct) / (none)",
         "current": 0,
         "previous": 2,
         "delta": -2
@@ -2691,9 +2679,9 @@
         "delta": -2
       },
       {
-        "key": "/ferry ← chatgpt.com / ai-assistant",
-        "current": 0,
-        "previous": 2,
+        "key": "/fare ← yahoo / organic",
+        "current": 4,
+        "previous": 6,
         "delta": -2
       },
       {
@@ -2709,13 +2697,49 @@
         "delta": -2
       },
       {
-        "key": "/ferry ← tw.search.yahoo.com / referral",
+        "key": "/ferry ← chatgpt.com / ai-assistant",
+        "current": 0,
+        "previous": 2,
+        "delta": -2
+      },
+      {
+        "key": "/trekking ← (direct) / (none)",
+        "current": 0,
+        "previous": 2,
+        "delta": -2
+      },
+      {
+        "key": "/intro ← (direct) / (none)",
+        "current": 0,
+        "previous": 1,
+        "delta": -1
+      },
+      {
+        "key": "/guides/yakushima-where-to-stay ← google / organic",
+        "current": 1,
+        "previous": 2,
+        "delta": -1
+      },
+      {
+        "key": "/ ← search.fenrir-inc.com / referral",
         "current": 0,
         "previous": 1,
         "delta": -1
       },
       {
         "key": "/map ← chatgpt.com / ai-assistant",
+        "current": 0,
+        "previous": 1,
+        "delta": -1
+      },
+      {
+        "key": "/ferry ← tw.search.yahoo.com / referral",
+        "current": 0,
+        "previous": 1,
+        "delta": -1
+      },
+      {
+        "key": "/ ← duckduckgo / organic",
         "current": 0,
         "previous": 1,
         "delta": -1
@@ -2739,40 +2763,10 @@
         "delta": -1
       },
       {
-        "key": "/ ← search.fenrir-inc.com / referral",
-        "current": 0,
-        "previous": 1,
-        "delta": -1
-      },
-      {
-        "key": "/intro ← (direct) / (none)",
-        "current": 0,
-        "previous": 1,
-        "delta": -1
-      },
-      {
-        "key": "/ ← duckduckgo / organic",
-        "current": 0,
-        "previous": 1,
-        "delta": -1
-      },
-      {
-        "key": "/guides/yakushima-where-to-stay ← google / organic",
-        "current": 1,
-        "previous": 2,
-        "delta": -1
-      },
-      {
         "key": "/guides ← (direct) / (none)",
         "current": 0,
         "previous": 1,
         "delta": -1
-      },
-      {
-        "key": "(not set) ← yahoo / organic",
-        "current": 1,
-        "previous": 1,
-        "delta": 0
       },
       {
         "key": "/ ← bing / organic",
@@ -2781,49 +2775,19 @@
         "delta": 0
       },
       {
-        "key": "/about ← (direct) / (none)",
-        "current": 2,
+        "key": "(not set) ← yahoo / organic",
+        "current": 1,
         "previous": 1,
+        "delta": 0
+      },
+      {
+        "key": "/about ← google / organic",
+        "current": 1,
+        "previous": 0,
         "delta": 1
       },
       {
         "key": "/fare ← map_popup / (not set)",
-        "current": 1,
-        "previous": 0,
-        "delta": 1
-      },
-      {
-        "key": "/fare ← bing / organic",
-        "current": 1,
-        "previous": 0,
-        "delta": 1
-      },
-      {
-        "key": "/ferry ← yahoo / organic",
-        "current": 1,
-        "previous": 0,
-        "delta": 1
-      },
-      {
-        "key": "/ferry ← bing / organic",
-        "current": 5,
-        "previous": 4,
-        "delta": 1
-      },
-      {
-        "key": "/map ← (direct) / (none)",
-        "current": 2,
-        "previous": 1,
-        "delta": 1
-      },
-      {
-        "key": "/ferry ← ecosia.org / organic",
-        "current": 1,
-        "previous": 0,
-        "delta": 1
-      },
-      {
-        "key": "/about ← google / organic",
         "current": 1,
         "previous": 0,
         "delta": 1
@@ -2835,21 +2799,57 @@
         "delta": 1
       },
       {
+        "key": "/ferry ← ecosia.org / organic",
+        "current": 1,
+        "previous": 0,
+        "delta": 1
+      },
+      {
+        "key": "/map ← (direct) / (none)",
+        "current": 2,
+        "previous": 1,
+        "delta": 1
+      },
+      {
+        "key": "/ferry ← yahoo / organic",
+        "current": 1,
+        "previous": 0,
+        "delta": 1
+      },
+      {
+        "key": "/fare ← bing / organic",
+        "current": 1,
+        "previous": 0,
+        "delta": 1
+      },
+      {
         "key": "/ ← openai / (not set)",
         "current": 1,
         "previous": 0,
         "delta": 1
       },
       {
-        "key": "(not set) ← google / organic",
-        "current": 12,
-        "previous": 10,
-        "delta": 2
+        "key": "/ferry ← bing / organic",
+        "current": 5,
+        "previous": 4,
+        "delta": 1
+      },
+      {
+        "key": "/about ← (direct) / (none)",
+        "current": 2,
+        "previous": 1,
+        "delta": 1
       },
       {
         "key": "/fare ← (direct) / (none)",
         "current": 5,
         "previous": 3,
+        "delta": 2
+      },
+      {
+        "key": "(not set) ← google / organic",
+        "current": 12,
+        "previous": 10,
         "delta": 2
       },
       {
@@ -2926,15 +2926,15 @@
         "delta": -2
       },
       {
-        "key": "/resources",
-        "current": 0,
-        "previous": 1,
-        "delta": -1
-      },
-      {
         "key": "/guides/yakushima-where-to-stay",
         "current": 1,
         "previous": 2,
+        "delta": -1
+      },
+      {
+        "key": "/resources",
+        "current": 0,
+        "previous": 1,
         "delta": -1
       },
       {
@@ -2944,13 +2944,13 @@
         "delta": -1
       },
       {
-        "key": "/intro",
+        "key": "/guides",
         "current": 0,
         "previous": 1,
         "delta": -1
       },
       {
-        "key": "/guides",
+        "key": "/intro",
         "current": 0,
         "previous": 1,
         "delta": -1
@@ -3000,9 +3000,9 @@
         "delta": -10
       },
       {
-        "key": "(not set)",
-        "current": 0,
-        "previous": 5,
+        "key": "openai / organic",
+        "current": 4,
+        "previous": 9,
         "delta": -5
       },
       {
@@ -3012,9 +3012,9 @@
         "delta": -5
       },
       {
-        "key": "openai / organic",
-        "current": 4,
-        "previous": 9,
+        "key": "(not set)",
+        "current": 0,
+        "previous": 5,
         "delta": -5
       },
       {
@@ -3030,15 +3030,15 @@
         "delta": -1
       },
       {
-        "key": "search.fenrir-inc.com / referral",
-        "current": 0,
-        "previous": 1,
-        "delta": -1
-      },
-      {
         "key": "map_popup / (not set)",
         "current": 1,
         "previous": 2,
+        "delta": -1
+      },
+      {
+        "key": "search.fenrir-inc.com / referral",
+        "current": 0,
+        "previous": 1,
         "delta": -1
       },
       {
@@ -3048,13 +3048,13 @@
         "delta": 0
       },
       {
-        "key": "openai / (not set)",
+        "key": "ecosia.org / organic",
         "current": 1,
         "previous": 0,
         "delta": 1
       },
       {
-        "key": "ecosia.org / organic",
+        "key": "openai / (not set)",
         "current": 1,
         "previous": 0,
         "delta": 1
