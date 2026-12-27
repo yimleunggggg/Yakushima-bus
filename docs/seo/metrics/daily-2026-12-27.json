@@ -1,6 +1,6 @@
 {
   "fetched_at": "2026-12-27",
-  "fetched_at_iso": "2026-12-27T15:46:08.712503+08:00",
+  "fetched_at_iso": "2026-12-27T15:50:15.065957+08:00",
   "gsc_7d": {
     "error": "OAuth refresh 失败: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
   },
@@ -1677,7 +1677,7 @@
   },
   "aligned_period": false,
   "diagnostics": {
-    "collected_at": "2026-12-27T15:46:14.534991+08:00",
+    "collected_at": "2026-12-27T15:50:16.380962+08:00",
     "ga4_landing": {
       "current": {
         "period": {
@@ -2699,25 +2699,19 @@
         "delta": -8
       },
       {
-        "key": "/ ← openai / organic",
-        "current": 4,
-        "previous": 8,
-        "delta": -4
-      },
-      {
         "key": "/fare ← yahoo / organic",
         "current": 3,
         "previous": 7,
         "delta": -4
       },
       {
-        "key": "/guides/yakushima-rainy-day ← (direct) / (none)",
-        "current": 0,
-        "previous": 3,
-        "delta": -3
+        "key": "/ ← openai / organic",
+        "current": 4,
+        "previous": 8,
+        "delta": -4
       },
       {
-        "key": "/ ← websearch.rakuten.co.jp / referral",
+        "key": "/guides/yakushima-rainy-day ← (direct) / (none)",
         "current": 0,
         "previous": 3,
         "delta": -3
@@ -2729,21 +2723,15 @@
         "delta": -3
       },
       {
-        "key": "/ ← map_popup / (not set)",
+        "key": "/ ← websearch.rakuten.co.jp / referral",
         "current": 0,
-        "previous": 2,
-        "delta": -2
+        "previous": 3,
+        "delta": -3
       },
       {
         "key": "/ferry ← chatgpt.com / ai-assistant",
         "current": 0,
         "previous": 2,
-        "delta": -2
-      },
-      {
-        "key": "/fare ← google / organic",
-        "current": 29,
-        "previous": 31,
         "delta": -2
       },
       {
@@ -2753,7 +2741,7 @@
         "delta": -2
       },
       {
-        "key": "/trekking ← (direct) / (none)",
+        "key": "/ ← map_popup / (not set)",
         "current": 0,
         "previous": 2,
         "delta": -2
@@ -2765,64 +2753,16 @@
         "delta": -2
       },
       {
-        "key": "/ ← service.smt.docomo.ne.jp / referral",
-        "current": 0,
-        "previous": 1,
-        "delta": -1
-      },
-      {
-        "key": "/about ← (direct) / (none)",
-        "current": 1,
-        "previous": 2,
-        "delta": -1
-      },
-      {
-        "key": "/ferry ← duckduckgo / organic",
-        "current": 0,
-        "previous": 1,
-        "delta": -1
-      },
-      {
-        "key": "/ ← yahoo / organic",
+        "key": "/fare ← google / organic",
         "current": 29,
-        "previous": 30,
-        "delta": -1
+        "previous": 31,
+        "delta": -2
       },
       {
-        "key": "/ ← search.fenrir-inc.com / referral",
+        "key": "/trekking ← (direct) / (none)",
         "current": 0,
-        "previous": 1,
-        "delta": -1
-      },
-      {
-        "key": "/map ← chatgpt.com / ai-assistant",
-        "current": 0,
-        "previous": 1,
-        "delta": -1
-      },
-      {
-        "key": "/ferry ← tw.search.yahoo.com / referral",
-        "current": 0,
-        "previous": 1,
-        "delta": -1
-      },
-      {
-        "key": "(not set) ← chatgpt.com / ai-assistant",
-        "current": 0,
-        "previous": 1,
-        "delta": -1
-      },
-      {
-        "key": "/guides/yakushima-where-to-stay ← google / organic",
-        "current": 1,
         "previous": 2,
-        "delta": -1
-      },
-      {
-        "key": "/guides ← (direct) / (none)",
-        "current": 0,
-        "previous": 1,
-        "delta": -1
+        "delta": -2
       },
       {
         "key": "/resources ← yahoo / organic",
@@ -2831,7 +2771,7 @@
         "delta": -1
       },
       {
-        "key": "/ ← duckduckgo / organic",
+        "key": "/ferry ← duckduckgo / organic",
         "current": 0,
         "previous": 1,
         "delta": -1
@@ -2849,10 +2789,76 @@
         "delta": -1
       },
       {
+        "key": "/about ← (direct) / (none)",
+        "current": 1,
+        "previous": 2,
+        "delta": -1
+      },
+      {
+        "key": "/ ← search.fenrir-inc.com / referral",
+        "current": 0,
+        "previous": 1,
+        "delta": -1
+      },
+      {
+        "key": "/ ← duckduckgo / organic",
+        "current": 0,
+        "previous": 1,
+        "delta": -1
+      },
+      {
+        "key": "/guides/yakushima-where-to-stay ← google / organic",
+        "current": 1,
+        "previous": 2,
+        "delta": -1
+      },
+      {
+        "key": "/map ← chatgpt.com / ai-assistant",
+        "current": 0,
+        "previous": 1,
+        "delta": -1
+      },
+      {
+        "key": "(not set) ← chatgpt.com / ai-assistant",
+        "current": 0,
+        "previous": 1,
+        "delta": -1
+      },
+      {
+        "key": "/ ← service.smt.docomo.ne.jp / referral",
+        "current": 0,
+        "previous": 1,
+        "delta": -1
+      },
+      {
         "key": "/about ← google / organic",
         "current": 0,
         "previous": 1,
         "delta": -1
+      },
+      {
+        "key": "/ ← yahoo / organic",
+        "current": 29,
+        "previous": 30,
+        "delta": -1
+      },
+      {
+        "key": "/ferry ← tw.search.yahoo.com / referral",
+        "current": 0,
+        "previous": 1,
+        "delta": -1
+      },
+      {
+        "key": "/guides ← (direct) / (none)",
+        "current": 0,
+        "previous": 1,
+        "delta": -1
+      },
+      {
+        "key": "(not set) ← yahoo / organic",
+        "current": 1,
+        "previous": 1,
+        "delta": 0
       },
       {
         "key": "/ferry ← bing / organic",
@@ -2867,25 +2873,19 @@
         "delta": 0
       },
       {
-        "key": "(not set) ← yahoo / organic",
-        "current": 1,
-        "previous": 1,
-        "delta": 0
-      },
-      {
         "key": "/map ← (direct) / (none)",
         "current": 2,
         "previous": 1,
         "delta": 1
       },
       {
-        "key": "/ferry ← yahoo / organic",
+        "key": "(not set) ← bing / organic",
         "current": 1,
         "previous": 0,
         "delta": 1
       },
       {
-        "key": "/ferry ← ecosia.org / organic",
+        "key": "/ferry ← yahoo / organic",
         "current": 1,
         "previous": 0,
         "delta": 1
@@ -2897,19 +2897,13 @@
         "delta": 1
       },
       {
-        "key": "/fare ← service.smt.docomo.ne.jp / referral",
-        "current": 1,
-        "previous": 0,
-        "delta": 1
-      },
-      {
         "key": "/fare ← bing / organic",
         "current": 1,
         "previous": 0,
         "delta": 1
       },
       {
-        "key": "/ ← openai / (not set)",
+        "key": "/fare ← service.smt.docomo.ne.jp / referral",
         "current": 1,
         "previous": 0,
         "delta": 1
@@ -2921,19 +2915,25 @@
         "delta": 1
       },
       {
-        "key": "/resources ← (direct) / (none)",
-        "current": 1,
-        "previous": 0,
-        "delta": 1
-      },
-      {
         "key": "/ ← search.portal.auone.jp / referral",
         "current": 1,
         "previous": 0,
         "delta": 1
       },
       {
-        "key": "(not set) ← bing / organic",
+        "key": "/resources ← (direct) / (none)",
+        "current": 1,
+        "previous": 0,
+        "delta": 1
+      },
+      {
+        "key": "/ferry ← ecosia.org / organic",
+        "current": 1,
+        "previous": 0,
+        "delta": 1
+      },
+      {
+        "key": "/ ← openai / (not set)",
         "current": 1,
         "previous": 0,
         "delta": 1
@@ -3024,6 +3024,12 @@
         "delta": -2
       },
       {
+        "key": "/guides/yakushima-where-to-stay",
+        "current": 1,
+        "previous": 2,
+        "delta": -1
+      },
+      {
         "key": "/guides",
         "current": 0,
         "previous": 1,
@@ -3036,21 +3042,15 @@
         "delta": -1
       },
       {
-        "key": "/guides/yakushima-where-to-stay",
-        "current": 1,
-        "previous": 2,
-        "delta": -1
+        "key": "(not set)",
+        "current": 15,
+        "previous": 15,
+        "delta": 0
       },
       {
         "key": "/resources",
         "current": 1,
         "previous": 1,
-        "delta": 0
-      },
-      {
-        "key": "(not set)",
-        "current": 15,
-        "previous": 15,
         "delta": 0
       },
       {
@@ -3092,6 +3092,12 @@
         "delta": -5
       },
       {
+        "key": "openai / organic",
+        "current": 4,
+        "previous": 8,
+        "delta": -4
+      },
+      {
         "key": "(not set)",
         "current": 0,
         "previous": 4,
@@ -3104,16 +3110,16 @@
         "delta": -4
       },
       {
-        "key": "openai / organic",
-        "current": 4,
-        "previous": 8,
-        "delta": -4
-      },
-      {
         "key": "websearch.rakuten.co.jp / referral",
         "current": 0,
         "previous": 3,
         "delta": -3
+      },
+      {
+        "key": "map_popup / (not set)",
+        "current": 1,
+        "previous": 2,
+        "delta": -1
       },
       {
         "key": "search.fenrir-inc.com / referral",
@@ -3128,22 +3134,10 @@
         "delta": -1
       },
       {
-        "key": "map_popup / (not set)",
-        "current": 1,
-        "previous": 2,
-        "delta": -1
-      },
-      {
         "key": "service.smt.docomo.ne.jp / referral",
         "current": 1,
         "previous": 1,
         "delta": 0
-      },
-      {
-        "key": "search.portal.auone.jp / referral",
-        "current": 1,
-        "previous": 0,
-        "delta": 1
       },
       {
         "key": "ecosia.org / organic",
@@ -3153,6 +3147,12 @@
       },
       {
         "key": "openai / (not set)",
+        "current": 1,
+        "previous": 0,
+        "delta": 1
+      },
+      {
+        "key": "search.portal.auone.jp / referral",
         "current": 1,
         "previous": 0,
         "delta": 1
