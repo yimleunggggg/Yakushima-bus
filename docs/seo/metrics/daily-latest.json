@@ -1,6 +1,6 @@
 {
   "fetched_at": "2026-12-29",
-  "fetched_at_iso": "2026-12-29T16:49:51.136663+08:00",
+  "fetched_at_iso": "2026-12-29T16:54:46.257769+08:00",
   "gsc_7d": {
     "error": "OAuth refresh 失败: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
   },
@@ -1794,7 +1794,7 @@
   },
   "aligned_period": false,
   "diagnostics": {
-    "collected_at": "2026-12-29T16:49:59.822076+08:00",
+    "collected_at": "2026-12-29T16:54:48.572818+08:00",
     "ga4_landing": {
       "current": {
         "period": {
@@ -2573,11 +2573,11 @@
         "canonical": "https://yakushimabus.com/fare/"
       },
       {
-        "page": "/guides/yakushima-rainy-day",
-        "url": "https://yakushimabus.com/guides/yakushima-rainy-day/",
+        "page": "/guides/yakushima-where-to-stay",
+        "url": "https://yakushimabus.com/guides/yakushima-where-to-stay/",
         "status": 200,
         "noindex": false,
-        "canonical": "https://yakushimabus.com/guides/yakushima-rainy-day/"
+        "canonical": "https://yakushimabus.com/guides/yakushima-where-to-stay/"
       }
     ]
   },
@@ -2753,7 +2753,7 @@
       "/fare的减少细分：Google搜索 35→28次。"
     ],
     "agent_actions": [
-      "已核验/fare、/guides/yakushima-rainy-day可打开，未见禁止收录标记。",
+      "已核验/fare、/guides/yakushima-where-to-stay可打开，未见禁止收录标记。",
       "页面/搜索词对比尚有缺项，已记录缺口；自动任务下轮继续采集，不需要你查表。"
     ],
     "user_actions": [
@@ -2791,11 +2791,11 @@
         "canonical": "https://yakushimabus.com/fare/"
       },
       {
-        "page": "/guides/yakushima-rainy-day",
-        "url": "https://yakushimabus.com/guides/yakushima-rainy-day/",
+        "page": "/guides/yakushima-where-to-stay",
+        "url": "https://yakushimabus.com/guides/yakushima-where-to-stay/",
         "status": 200,
         "noindex": false,
-        "canonical": "https://yakushimabus.com/guides/yakushima-rainy-day/"
+        "canonical": "https://yakushimabus.com/guides/yakushima-where-to-stay/"
       }
     ],
     "landing_source_changes": [
@@ -2806,28 +2806,16 @@
         "delta": -7
       },
       {
-        "key": "/ ← chatgpt.com / ai-assistant",
-        "current": 0,
-        "previous": 5,
-        "delta": -5
-      },
-      {
         "key": "/fare ← yahoo / organic",
         "current": 3,
         "previous": 8,
         "delta": -5
       },
       {
-        "key": "/guides/yakushima-rainy-day ← (direct) / (none)",
+        "key": "/ ← chatgpt.com / ai-assistant",
         "current": 0,
-        "previous": 3,
-        "delta": -3
-      },
-      {
-        "key": "/ ← openai / organic",
-        "current": 4,
-        "previous": 7,
-        "delta": -3
+        "previous": 5,
+        "delta": -5
       },
       {
         "key": "/ferry ← bing / organic",
@@ -2836,7 +2824,7 @@
         "delta": -3
       },
       {
-        "key": "/ ← websearch.rakuten.co.jp / referral",
+        "key": "/guides/yakushima-rainy-day ← (direct) / (none)",
         "current": 0,
         "previous": 3,
         "delta": -3
@@ -2848,25 +2836,25 @@
         "delta": -3
       },
       {
+        "key": "/ ← openai / organic",
+        "current": 4,
+        "previous": 7,
+        "delta": -3
+      },
+      {
+        "key": "/ ← websearch.rakuten.co.jp / referral",
+        "current": 0,
+        "previous": 3,
+        "delta": -3
+      },
+      {
         "key": "(not set) ← (not set)",
         "current": 0,
         "previous": 2,
         "delta": -2
       },
       {
-        "key": "/ ← service.smt.docomo.ne.jp / referral",
-        "current": 0,
-        "previous": 1,
-        "delta": -1
-      },
-      {
         "key": "/trekking ← (direct) / (none)",
-        "current": 0,
-        "previous": 1,
-        "delta": -1
-      },
-      {
-        "key": "/fare ← service.smt.docomo.ne.jp / referral",
         "current": 0,
         "previous": 1,
         "delta": -1
@@ -2884,13 +2872,25 @@
         "delta": -1
       },
       {
-        "key": "/about ← google / organic",
+        "key": "/fare ← service.smt.docomo.ne.jp / referral",
         "current": 0,
         "previous": 1,
         "delta": -1
       },
       {
         "key": "/map ← chatgpt.com / ai-assistant",
+        "current": 0,
+        "previous": 1,
+        "delta": -1
+      },
+      {
+        "key": "/about ← google / organic",
+        "current": 0,
+        "previous": 1,
+        "delta": -1
+      },
+      {
+        "key": "/ ← service.smt.docomo.ne.jp / referral",
         "current": 0,
         "previous": 1,
         "delta": -1
@@ -2908,7 +2908,7 @@
         "delta": 0
       },
       {
-        "key": "/about ← (direct) / (none)",
+        "key": "/ferry ← duckduckgo / organic",
         "current": 1,
         "previous": 1,
         "delta": 0
@@ -2920,25 +2920,19 @@
         "delta": 0
       },
       {
+        "key": "/about ← (direct) / (none)",
+        "current": 1,
+        "previous": 1,
+        "delta": 0
+      },
+      {
         "key": "/ferry ← yahoo / organic",
         "current": 1,
         "previous": 1,
         "delta": 0
       },
       {
-        "key": "/ferry ← duckduckgo / organic",
-        "current": 1,
-        "previous": 1,
-        "delta": 0
-      },
-      {
-        "key": "(not set) ← duckduckgo / organic",
-        "current": 1,
-        "previous": 0,
-        "delta": 1
-      },
-      {
-        "key": "(not set) ← (direct) / (none)",
+        "key": "/ ← duckduckgo / organic",
         "current": 1,
         "previous": 0,
         "delta": 1
@@ -2950,13 +2944,7 @@
         "delta": 1
       },
       {
-        "key": "/fare ← bing / organic",
-        "current": 1,
-        "previous": 0,
-        "delta": 1
-      },
-      {
-        "key": "/fare ← map_popup / (not set)",
+        "key": "(not set) ← bing / organic",
         "current": 1,
         "previous": 0,
         "delta": 1
@@ -2968,25 +2956,13 @@
         "delta": 1
       },
       {
-        "key": "/ferry ← openai / organic",
-        "current": 1,
-        "previous": 0,
-        "delta": 1
-      },
-      {
-        "key": "/ ← search.portal.auone.jp / referral",
-        "current": 1,
-        "previous": 0,
-        "delta": 1
-      },
-      {
-        "key": "/resources ← (direct) / (none)",
-        "current": 1,
-        "previous": 0,
-        "delta": 1
-      },
-      {
         "key": "/ferry ← (not set)",
+        "current": 1,
+        "previous": 0,
+        "delta": 1
+      },
+      {
+        "key": "/fare ← map_popup / (not set)",
         "current": 1,
         "previous": 0,
         "delta": 1
@@ -2998,27 +2974,51 @@
         "delta": 1
       },
       {
-        "key": "(not set) ← bing / organic",
+        "key": "/ ← search.portal.auone.jp / referral",
         "current": 1,
         "previous": 0,
         "delta": 1
       },
       {
-        "key": "/ ← duckduckgo / organic",
+        "key": "/fare ← bing / organic",
         "current": 1,
         "previous": 0,
         "delta": 1
       },
       {
-        "key": " ← (not set)",
-        "current": 2,
+        "key": "(not set) ← (direct) / (none)",
+        "current": 1,
         "previous": 0,
-        "delta": 2
+        "delta": 1
+      },
+      {
+        "key": "(not set) ← duckduckgo / organic",
+        "current": 1,
+        "previous": 0,
+        "delta": 1
+      },
+      {
+        "key": "/resources ← (direct) / (none)",
+        "current": 1,
+        "previous": 0,
+        "delta": 1
+      },
+      {
+        "key": "/ferry ← openai / organic",
+        "current": 1,
+        "previous": 0,
+        "delta": 1
       },
       {
         "key": "/ ← bing / organic",
         "current": 13,
         "previous": 11,
+        "delta": 2
+      },
+      {
+        "key": " ← (not set)",
+        "current": 2,
+        "previous": 0,
         "delta": 2
       },
       {
@@ -3095,27 +3095,27 @@
         "delta": -9
       },
       {
-        "key": "/guides/yakushima-rainy-day",
-        "current": 0,
-        "previous": 3,
-        "delta": -3
-      },
-      {
         "key": "/guides/yakushima-where-to-stay",
         "current": 0,
         "previous": 3,
         "delta": -3
       },
       {
-        "key": "/trekking",
+        "key": "/guides/yakushima-rainy-day",
         "current": 0,
-        "previous": 1,
-        "delta": -1
+        "previous": 3,
+        "delta": -3
       },
       {
         "key": "/about",
         "current": 1,
         "previous": 2,
+        "delta": -1
+      },
+      {
+        "key": "/trekking",
+        "current": 0,
+        "previous": 1,
         "delta": -1
       },
       {
@@ -3181,15 +3181,15 @@
         "delta": -3
       },
       {
-        "key": "openai / organic",
-        "current": 5,
-        "previous": 7,
-        "delta": -2
-      },
-      {
         "key": "service.smt.docomo.ne.jp / referral",
         "current": 0,
         "previous": 2,
+        "delta": -2
+      },
+      {
+        "key": "openai / organic",
+        "current": 5,
+        "previous": 7,
         "delta": -2
       },
       {
@@ -3199,7 +3199,7 @@
         "delta": -1
       },
       {
-        "key": "map_popup / (not set)",
+        "key": "ecosia.org / organic",
         "current": 1,
         "previous": 0,
         "delta": 1
@@ -3211,13 +3211,13 @@
         "delta": 1
       },
       {
-        "key": "ecosia.org / organic",
+        "key": "search.portal.auone.jp / referral",
         "current": 1,
         "previous": 0,
         "delta": 1
       },
       {
-        "key": "search.portal.auone.jp / referral",
+        "key": "map_popup / (not set)",
         "current": 1,
         "previous": 0,
         "delta": 1
@@ -3254,7 +3254,7 @@
     "/fare的减少细分：Google搜索 35→28次。",
     "入口页减少最多：/fare 50→41次。",
     "尚不足以判定变化原因；我会继续自动补齐对比数据。",
-    "已核验/fare、/guides/yakushima-rainy-day可打开，未见禁止收录标记。",
+    "已核验/fare、/guides/yakushima-where-to-stay可打开，未见禁止收录标记。",
     "页面/搜索词对比尚有缺项，已记录缺口；自动任务下轮继续采集，不需要你查表。"
   ]
 }
