@@ -1,6 +1,6 @@
 {
   "fetched_at": "2026-12-30",
-  "fetched_at_iso": "2026-12-30T16:38:23.385855+08:00",
+  "fetched_at_iso": "2026-12-30T16:43:01.458870+08:00",
   "gsc_7d": {
     "error": "OAuth refresh 失败: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})"
   },
@@ -1821,7 +1821,7 @@
   },
   "aligned_period": false,
   "diagnostics": {
-    "collected_at": "2026-12-30T16:38:28.967511+08:00",
+    "collected_at": "2026-12-30T16:43:02.862753+08:00",
     "ga4_landing": {
       "current": {
         "period": {
@@ -2818,15 +2818,9 @@
         "delta": -3
       },
       {
-        "key": "/ ← websearch.rakuten.co.jp / referral",
-        "current": 0,
-        "previous": 3,
-        "delta": -3
-      },
-      {
-        "key": "/ ← chatgpt.com / ai-assistant",
-        "current": 0,
-        "previous": 3,
+        "key": "/ ← bing / organic",
+        "current": 10,
+        "previous": 13,
         "delta": -3
       },
       {
@@ -2836,15 +2830,21 @@
         "delta": -3
       },
       {
+        "key": "/ ← websearch.rakuten.co.jp / referral",
+        "current": 0,
+        "previous": 3,
+        "delta": -3
+      },
+      {
         "key": "/guides/yakushima-rainy-day ← (direct) / (none)",
         "current": 0,
         "previous": 3,
         "delta": -3
       },
       {
-        "key": "/ ← bing / organic",
-        "current": 10,
-        "previous": 13,
+        "key": "/ ← chatgpt.com / ai-assistant",
+        "current": 0,
+        "previous": 3,
         "delta": -3
       },
       {
@@ -2866,16 +2866,22 @@
         "delta": -2
       },
       {
+        "key": "(not set) ← (not set)",
+        "current": 0,
+        "previous": 2,
+        "delta": -2
+      },
+      {
         "key": "/fare ← yahoo / organic",
         "current": 3,
         "previous": 5,
         "delta": -2
       },
       {
-        "key": "(not set) ← (not set)",
+        "key": "/ ← openai / (not set)",
         "current": 0,
-        "previous": 2,
-        "delta": -2
+        "previous": 1,
+        "delta": -1
       },
       {
         "key": "/about ← google / organic",
@@ -2890,19 +2896,13 @@
         "delta": -1
       },
       {
-        "key": "/ ← openai / (not set)",
-        "current": 0,
-        "previous": 1,
-        "delta": -1
-      },
-      {
         "key": "/fare ← service.smt.docomo.ne.jp / referral",
         "current": 0,
         "previous": 1,
         "delta": -1
       },
       {
-        "key": "/about ← (direct) / (none)",
+        "key": "/ferry ← duckduckgo / organic",
         "current": 1,
         "previous": 1,
         "delta": 0
@@ -2914,25 +2914,7 @@
         "delta": 0
       },
       {
-        "key": "(not set) ← google / organic",
-        "current": 11,
-        "previous": 11,
-        "delta": 0
-      },
-      {
         "key": "/ ← (not set)",
-        "current": 1,
-        "previous": 1,
-        "delta": 0
-      },
-      {
-        "key": "/trekking ← (direct) / (none)",
-        "current": 1,
-        "previous": 1,
-        "delta": 0
-      },
-      {
-        "key": "/ferry ← duckduckgo / organic",
         "current": 1,
         "previous": 1,
         "delta": 0
@@ -2944,25 +2926,25 @@
         "delta": 0
       },
       {
-        "key": "(not set) ← duckduckgo / organic",
+        "key": "/trekking ← (direct) / (none)",
         "current": 1,
-        "previous": 0,
-        "delta": 1
+        "previous": 1,
+        "delta": 0
       },
       {
-        "key": "/map ← google / organic",
-        "current": 5,
-        "previous": 4,
-        "delta": 1
-      },
-      {
-        "key": "/ ← duckduckgo / organic",
+        "key": "/about ← (direct) / (none)",
         "current": 1,
-        "previous": 0,
-        "delta": 1
+        "previous": 1,
+        "delta": 0
       },
       {
-        "key": "(not set) ← bing / organic",
+        "key": "(not set) ← google / organic",
+        "current": 11,
+        "previous": 11,
+        "delta": 0
+      },
+      {
+        "key": "(not set) ← (direct) / (none)",
         "current": 1,
         "previous": 0,
         "delta": 1
@@ -2974,13 +2956,37 @@
         "delta": 1
       },
       {
-        "key": "(not set) ← (direct) / (none)",
+        "key": "(not set) ← duckduckgo / organic",
+        "current": 1,
+        "previous": 0,
+        "delta": 1
+      },
+      {
+        "key": "/fare ← bing / organic",
+        "current": 1,
+        "previous": 0,
+        "delta": 1
+      },
+      {
+        "key": "/without-car ← yahoo / organic",
+        "current": 1,
+        "previous": 0,
+        "delta": 1
+      },
+      {
+        "key": "(not set) ← bing / organic",
         "current": 1,
         "previous": 0,
         "delta": 1
       },
       {
         "key": " ← google / organic",
+        "current": 1,
+        "previous": 0,
+        "delta": 1
+      },
+      {
+        "key": "/ferry ← ecosia.org / organic",
         "current": 1,
         "previous": 0,
         "delta": 1
@@ -2998,13 +3004,19 @@
         "delta": 1
       },
       {
-        "key": "/without-car ← yahoo / organic",
+        "key": "/map ← google / organic",
+        "current": 5,
+        "previous": 4,
+        "delta": 1
+      },
+      {
+        "key": "/ ← search.portal.auone.jp / referral",
         "current": 1,
         "previous": 0,
         "delta": 1
       },
       {
-        "key": "/fare ← bing / organic",
+        "key": "/ ← duckduckgo / organic",
         "current": 1,
         "previous": 0,
         "delta": 1
@@ -3017,18 +3029,6 @@
       },
       {
         "key": "/ ← ecosia.org / organic",
-        "current": 1,
-        "previous": 0,
-        "delta": 1
-      },
-      {
-        "key": "/ ← search.portal.auone.jp / referral",
-        "current": 1,
-        "previous": 0,
-        "delta": 1
-      },
-      {
-        "key": "/ferry ← ecosia.org / organic",
         "current": 1,
         "previous": 0,
         "delta": 1
@@ -3113,9 +3113,9 @@
         "delta": 0
       },
       {
-        "key": "/without-car",
-        "current": 5,
-        "previous": 4,
+        "key": "(not set)",
+        "current": 15,
+        "previous": 14,
         "delta": 1
       },
       {
@@ -3125,9 +3125,9 @@
         "delta": 1
       },
       {
-        "key": "(not set)",
-        "current": 15,
-        "previous": 14,
+        "key": "/without-car",
+        "current": 5,
+        "previous": 4,
         "delta": 1
       },
       {
@@ -3137,15 +3137,15 @@
         "delta": 2
       },
       {
-        "key": "/map",
-        "current": 12,
-        "previous": 5,
-        "delta": 7
-      },
-      {
         "key": "/ferry",
         "current": 65,
         "previous": 58,
+        "delta": 7
+      },
+      {
+        "key": "/map",
+        "current": 12,
+        "previous": 5,
         "delta": 7
       },
       {
@@ -3193,22 +3193,16 @@
         "delta": -1
       },
       {
-        "key": "service.smt.docomo.ne.jp / referral",
-        "current": 0,
-        "previous": 1,
-        "delta": -1
-      },
-      {
         "key": "openai / organic",
         "current": 5,
         "previous": 6,
         "delta": -1
       },
       {
-        "key": "search.portal.auone.jp / referral",
-        "current": 1,
-        "previous": 0,
-        "delta": 1
+        "key": "service.smt.docomo.ne.jp / referral",
+        "current": 0,
+        "previous": 1,
+        "delta": -1
       },
       {
         "key": "google / organic",
@@ -3217,15 +3211,21 @@
         "delta": 1
       },
       {
-        "key": "ecosia.org / organic",
-        "current": 2,
+        "key": "search.portal.auone.jp / referral",
+        "current": 1,
         "previous": 0,
-        "delta": 2
+        "delta": 1
       },
       {
         "key": "duckduckgo / organic",
         "current": 3,
         "previous": 1,
+        "delta": 2
+      },
+      {
+        "key": "ecosia.org / organic",
+        "current": 2,
+        "previous": 0,
         "delta": 2
       },
       {
